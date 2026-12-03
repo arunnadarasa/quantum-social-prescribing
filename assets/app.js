@@ -339,6 +339,17 @@ async function initPdfReader() {
         { label: "p.7 · Hellinger H=0.0615 & Jev 4.50/5", page: 7 },
         { label: "p.9 · 37 Verified References", page: 9 }
       ]
+    },
+    exec_brief: {
+      pdfUrl: "downloads/Social_Prescribing_Quantum_Advantage_Executive_Brief_1Pager.pdf",
+      pdfFilename: "Social_Prescribing_Quantum_Advantage_Executive_Brief_1Pager.pdf",
+      pagesDir: "pages_exec_brief",
+      totalPages: 1,
+      altTitle: "1-Page Non-Technical Executive Summary: NHS Social Prescribing Quantum Advantage (Sussex & Cheshire #5,127)",
+      samskriftUrl: "https://samskrift.com/view/095e879d-1bfd-4311-9b1f-166bb0c8a180/c35329b6-a6a8-42f2-8c3e-24317c90f98c",
+      bookmarks: [
+        { label: "p.1 · 1-Page Executive Summary (NHS & Innovation Brief)", page: 1 }
+      ]
     }
   };
 
