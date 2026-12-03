@@ -327,7 +327,7 @@ async function initPdfReader() {
       pdfFilename: "Dyson_5127_IBM_Heron_Social_Prescribing_Advantage.pdf",
       pagesDir: "pages_dyson_heron",
       totalPages: 9,
-      altTitle: "Prototype #5,127: 4-Nation UK (68 Boards, 7,814 GPs) & Dual 156q IBM Heron r2 Study",
+      altTitle: "Social Prescribing Quantum Advantage (Prototype #5,127): 4-Nation UK (68 Boards, 7,814 GPs) & Dual 156q IBM Heron r2 Study",
       samskriftUrl: "https://samskrift.com/view/c13e0ffc-c902-4bb6-bca4-b755e20fff2c/9fdc9ad8-0eab-4488-92a8-c998292cc8e2",
       bookmarks: [
         { label: "p.1 · Abstract & Gate G4 Box", page: 1 },
