@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "dyson_5127_heron_advantage_receipt.json",
+      "sha256": "ada59c0f4d014f59bd4130221692eb50864629bae0b5a38deeda35af12b2b621",
+      "platforms": "Dyson `#5,127`: 4-Nation UK (`68` Statutory Boards, `7,814` GP Practices, `73.76M` Patients) & 5-Continent Search + Dual `156q` `IBM Heron r2` (`ibm_kingston` \u00d7 `ibm_fez`) (`QSP-WM v0.8`, SHA-256 `ada59c0f`) + 4 Live Physical `156q` QPU Jobs (`dc8nb84u51gc73d3j27g`, `dc8nb8euqakc73dqmung`, `dc8nba44hfqc73cir2l0`, `dc8nbc4u51gc73d3j2eg`; `122,880` shots in `40.0s` Free-Tier Open Plan <= `90s`, `$0.00`, `0` SWAPs) + Google DeepMind `Dataset Curator` (`97` PDF-box records across `26` papers)",
+      "metrics": "Stage-1 Sieve (0.0s QPU): 5,126 classical spoilers eliminated across 100.0% of 7,814 UK GPs, crowning NHS Cheshire & Merseyside (M=+0.2228, 3.46x MSE) & NHS Sussex ICB exact 156:156 zero-padding GP bijection (E54000053, M=+0.0731); Track A (32-hop diameter q0<->q140): 14-geodesic Group-MV+SUTURE achieves +0.4402 across 100% of 4,096 shots (28.2 sigma) and +0.7474 on 0-defect 21-hex shots on ibm_kingston vs -0.0068 unitary cone (ibm_fez q0 TLS T1=39.2 us disclosed); Track B (1,760 fractional RZZ at d=10 + Spin-Echo QuEPP): #5,127 replicates to 0.0019 across chips (0.5522 vs 0.5541), Sussex 156:156 hits 0.5894 vs 0.5809, Whole-UK 68-Board macro control collapses to Gibbs floor (0.3235/0.3491); Hellinger 4q hub H=0.0615 (certified=True); live jev-1.14.0 7/7 PASS & Rigor 4.50/5.0",
+      "floor": "1.8 ms K\u00f6nig HiGHS / 420 ms 2^24 Patch / 5,126 Spoilers Eliminated"
+    },
+    {
       "file": "ibm_heron_qiskit_skills_qsp_receipt.json",
       "sha256": "5cc36243b9b7e64c26445eb1d5434d16d391bdf2b6f9c61098421d720fe7a4cb",
       "platforms": "Physical `156q` `IBM Heron r2` (`ibm_kingston`) `Qiskit/skills` Mitigation + Google DeepMind Antigravity Dataset Curator & Two-Tier Citation Checker (`QSP-WM v0.7`, `qiskit-ibm-runtime 0.52.1`, `mthree 3.0.0`, `qiskit-addon-obp`, `qiskit-addon-sqd`, `ffsim`) + 4 Live Physical QPU Jobs (`dc8jishh8vic73c9baeg`, `dc8jroniuias73adgv30`, `dc8jisph8vic73c9bafg`, `dc8jitfiuias73adga30` in `20.0s` active / `23.0s` total Open Plan <= `55s`, `$0.00` free tier)",

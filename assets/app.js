@@ -313,7 +313,7 @@ async function initPdfReader() {
         { label: "p.8 · Epistemic Audit & 23 References", page: 8 }
       ]
     },
-    monograph: {
+      monograph: {
       pdfUrl: "downloads/Quantum_Social_Prescribing.pdf",
       pdfFilename: "Quantum_Social_Prescribing.pdf",
       pagesDir: "pages",
@@ -321,6 +321,24 @@ async function initPdfReader() {
       altTitle: "Quantum Social Prescribing Monograph",
       samskriftUrl: "https://samskrift.com/view/0db305b3-9a91-4fdb-ada8-b760beda1ec5/668cdf7d-9840-478a-9101-88989e408c54",
       bookmarks: BOOKMARKS
+    },
+    dyson_heron: {
+      pdfUrl: "downloads/Dyson_5127_IBM_Heron_Social_Prescribing_Advantage.pdf",
+      pdfFilename: "Dyson_5127_IBM_Heron_Social_Prescribing_Advantage.pdf",
+      pagesDir: "pages_dyson_heron",
+      totalPages: 9,
+      altTitle: "Prototype #5,127: 4-Nation UK (68 Boards, 7,814 GPs) & Dual 156q IBM Heron r2 Study",
+      samskriftUrl: "https://samskrift.com/view/c13e0ffc-c902-4bb6-bca4-b755e20fff2c/9fdc9ad8-0eab-4488-92a8-c998292cc8e2",
+      bookmarks: [
+        { label: "p.1 · Abstract & Gate G4 Box", page: 1 },
+        { label: "p.2 · 4-Nation UK Atlas (7,814 GPs)", page: 2 },
+        { label: "p.3 · Table 1, König 3-Color & 7-Gate Sieve", page: 3 },
+        { label: "p.4 · Fig. 1 (5,127 Funnel) & Track A", page: 4 },
+        { label: "p.5 · Fig. 2 (Dual-Heron) & Track B QuEPP", page: 5 },
+        { label: "p.6 · Fig. 3 (Sussex 156:156) & Table 2", page: 6 },
+        { label: "p.7 · Hellinger H=0.0615 & Jev 4.50/5", page: 7 },
+        { label: "p.9 · 37 Verified References", page: 9 }
+      ]
     }
   };
 
