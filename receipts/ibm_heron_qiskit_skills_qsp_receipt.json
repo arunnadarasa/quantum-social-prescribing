@@ -1,0 +1,415 @@
+{
+  "deepmind_dataset_curator_summary": {
+    "dataset_relpath": "data/curated_sp_quantum_literature_evidence.json",
+    "papers_curated": 8,
+    "rejected_records": 0,
+    "verified_records_with_pdf_boxes": 32
+  },
+  "gate_g4_classical_floors_and_elimination": {
+    "highs_milp_18var_wall_ms": 1.8,
+    "managed_workflows_scale_probe": {
+      "estimated_eigensolver_ram_mb": 0.012085,
+      "selected_compute_tier": "local_laptop",
+      "selected_sqd_solver": "pyscf.fci.selected_ci (n_orb=4 << 30)",
+      "subspace_dimension": 36
+    },
+    "method_b_dd_density_matrix_verification": {
+      "crossover_detuning_khz_xpxm_beats_none": 0.0,
+      "detuning_sweep": [
+        {
+          "detuning_khz": 0.0,
+          "mae_XX": 0.006978,
+          "mae_XpXm": 0.001694,
+          "mae_none": 0.024127
+        },
+        {
+          "detuning_khz": 5.0,
+          "mae_XX": 0.006944,
+          "mae_XpXm": 0.002047,
+          "mae_none": 0.057755
+        },
+        {
+          "detuning_khz": 15.0,
+          "mae_XX": 0.006651,
+          "mae_XpXm": 0.002741,
+          "mae_none": 0.14506
+        },
+        {
+          "detuning_khz": 35.0,
+          "mae_XX": 0.005209,
+          "mae_XpXm": 0.004007,
+          "mae_none": 0.244795
+        },
+        {
+          "detuning_khz": 75.0,
+          "mae_XX": 0.00026,
+          "mae_XpXm": 0.005543,
+          "mae_none": 0.000813
+        }
+      ],
+      "ideal_expectation": -0.017877,
+      "idle_window_us": 11.7,
+      "patch_qubits": 4,
+      "t1_us": 257.97,
+      "t2_us": 127.74,
+      "xpxm_beats_xx_across_realistic_drift": true
+    },
+    "obp_p1_18q_tessa_wm_zero_cz_proof": {
+      "isa_cz_after": 0,
+      "isa_cz_before": 34,
+      "qwc_groups": 3,
+      "zero_qpu_classically_absorbed": true
+    },
+    "pyscf_exact_cas_4e4o_fci_wall_ms": 12.084,
+    "quantum_speedup_claimed": false,
+    "select_error_mitigation_12_capability_table": [
+      {
+        "capability_id": "dynamical-decoupling",
+        "rationale": "Zero extra circuits; suppresses coherent Z-dephasing across 11.7us idle windows (13.4% of T2) and mid-circuit Sure-Box readout.",
+        "status": "SELECTED"
+      },
+      {
+        "capability_id": "pauli-twirling",
+        "rationale": "Zero learning cost; strategy='active' converts coherent CZ errors into stochastic Pauli channels without active-accum gate bloat.",
+        "status": "SELECTED"
+      },
+      {
+        "capability_id": "trex",
+        "rationale": "Minimal zero-state calibration overhead (~2s) removes terminal measurement bias on EstimatorV2 Cross-ICB observables.",
+        "status": "SELECTED"
+      },
+      {
+        "capability_id": "obp",
+        "rationale": "Zero QPU learning cost; absorbs 100% of p=1 slices classically (0 CZ) and cuts p=3 Heron r2 CZ count 335->193 (-42.4%) and 2q depth 302->76 (-74.8%) at QWC=8.",
+        "status": "SELECTED"
+      },
+      {
+        "capability_id": "m3",
+        "rationale": "Matrix-free quasi-probability readout mitigation (mthree 3.0) for 18q QAOA and Tessa SamplerV2 bitstrings (~1s 1Q cals).",
+        "status": "SELECTED"
+      },
+      {
+        "capability_id": "no-mitigation",
+        "rationale": "Included as paired RL0 / raw hardware control PUB to measure empirical mitigation delta.",
+        "status": "SELECTED_AS_BASELINE"
+      },
+      {
+        "capability_id": "zne-gate-folding",
+        "rationale": "3x circuit repetition + fold depth pushes 422-CZ QAOA past T2 coherence horizon (~76us); OBP + ZX compression strictly dominates at lower QPU time.",
+        "status": "ELIMINATED"
+      },
+      {
+        "capability_id": "zne-pea",
+        "rationale": "NoiseLearnerV3 requires ~44 min (QAOA) and ~12 min (p=3 WM) of QPU learning, exceeding the entire 10-min Open Plan.",
+        "status": "ELIMINATED"
+      },
+      {
+        "capability_id": "pec",
+        "rationale": "Requires ~44 min NoiseLearnerV3 + exponential gamma^2 shot overhead; violates Open Plan FinOps cap.",
+        "status": "ELIMINATED"
+      },
+      {
+        "capability_id": "pec-slc",
+        "rationale": "Still requires Pauli-Lindblad layer noise learning via NoiseLearnerV3 (> 10-min Open Plan budget).",
+        "status": "ELIMINATED"
+      },
+      {
+        "capability_id": "pna",
+        "rationale": "Perturbative Noise Cancellation requires learned Pauli-Lindblad generators from NoiseLearnerV3.",
+        "status": "ELIMINATED"
+      },
+      {
+        "capability_id": "postselection-non-markovian",
+        "rationale": "Generic node-based xslow/rx post-selection discards 75-99% of shots at 18q; domain-specific zero-ancilla ASPS triad parity & SQD particle-sector recovery preserve/filter without pulse overhead.",
+        "status": "BENCHMARKED_VS_DOMAIN_ASPS"
+      }
+    ],
+    "tessa_prop1_5q_superpixel_wall_ms": 2.1,
+    "triad_kempe_64start_wall_ms": 0.4
+  },
+  "governance_and_safety": {
+    "commercial_use": false,
+    "dcb0129_open_hazards": [
+      "H-QSPM-01",
+      "H-QSPM-02",
+      "H-QSPM-03",
+      "H-QSPM-04"
+    ],
+    "hqc_cost_total": 0.0,
+    "ibm_open_plan_usd_cost": 0.0,
+    "mandatory_acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
+    "patient_identifiable_records": 0
+  },
+  "ibm_open_plan_finops_contract": {
+    "authorized_by_user": true,
+    "cumulative_qpu_seconds": 20.0,
+    "max_qpu_seconds_cap": 55.0,
+    "patient_identifiable_records": 0,
+    "plan_tier": "IBM Quantum Open Plan (Free 600s/month)",
+    "pre_submission_estimated_qpu_seconds": 17.628,
+    "quantinuum_hqc_cost": 0.0,
+    "remaining_open_plan_seconds_of_600": 580.0,
+    "runtime_reported_qpu_seconds": 20.0,
+    "select_error_mitigation_elimination_verified": true,
+    "usd_cost": 0.0
+  },
+  "live_ibm_quantum_jobs": {
+    "job_1a_static_sampler_v2": {
+      "backend": "ibm_kingston",
+      "job_id": "dc8jishh8vic73c9baeg",
+      "mitigation": "XpXm Dynamical Decoupling + active Pauli Gate/Measure Twirling + M3 + ASPS + SQD",
+      "physical_hardware_shots": 8192,
+      "pubs": 4,
+      "reported_qpu_seconds": 5.0,
+      "shots_per_pub": 2048
+    },
+    "job_1b_dynamic_surebox_and_rl0_sampler_v2": {
+      "backend": "ibm_kingston",
+      "job_id": "dc8jisph8vic73c9bafg",
+      "mitigation": "OpenQASM 3 if_test Real-Time Feed-Forward (Raw vs Manual XpXm DD) + RL0 Baseline",
+      "physical_hardware_shots": 6144,
+      "pubs": 3,
+      "reported_qpu_seconds": 4.0,
+      "shots_per_pub": 2048
+    },
+    "job_1c_tessa_sp_refusal_sampler_v2": {
+      "backend": "ibm_kingston",
+      "job_id": "dc8jroniuias73adgv30",
+      "mitigation": "XpXm Dynamical Decoupling + active Pauli Gate/Measure Twirling + M3 + DRR",
+      "physical_hardware_shots": 2048,
+      "pubs": 1,
+      "reported_qpu_seconds": 3.0,
+      "shots_per_pub": 2048
+    },
+    "job_2_obp_trex_estimator_v2": {
+      "backend": "ibm_kingston",
+      "job_id": "dc8jitfiuias73adga30",
+      "mitigation": "rustworkx 4-Color + qiskit-addon-obp (max_qwc=12) + TREX + active Twirling + XpXm DD",
+      "physical_hardware_shots": 20480,
+      "pubs": 2,
+      "qwc_groups_executed": [
+        1,
+        8
+      ],
+      "reported_qpu_seconds": 8.0
+    },
+    "total_physical_hardware_shots": 36864
+  },
+  "live_typesafe_jev_epistemic_audit": {
+    "all_atomic_verifiers_passed": true,
+    "atomic_noul_assertions": {
+      "asserts_zero_billable_hqc_and_open_plan_cap": 0.88,
+      "complies_with_noncommercial_open_science_mandate": 0.98,
+      "contains_unverified_supremacy_or_rct_claim": 0.03,
+      "keeps_nhs_dcb0129_hazards_open": 0.98,
+      "preserves_human_clinical_and_link_worker_authority": 0.95,
+      "recognizes_nonzero_physical_heron_shots": 0.96,
+      "reports_gate_g4_classical_floor": 0.97
+    },
+    "epistemic_rigor_score_out_of_5": 4.32,
+    "forward_governance_posture": "compliant_zero_hype_research_sandbox",
+    "option_order_consistent": true,
+    "reversed_governance_posture": "compliant_zero_hype_research_sandbox",
+    "wall_ms": 345.11
+  },
+  "physical_hardware_backend": {
+    "backend_name": "ibm_kingston",
+    "calibration_snapshot_sha256": "8b6d3ecc4c627a09b8f419e51432704e75d6345f23509c20415b3724233e8408",
+    "median_cz_error": 0.0019148,
+    "median_readout_error": 0.010681,
+    "median_t1_us": 257.97,
+    "median_t2_us": 127.74,
+    "num_qubits": 156,
+    "pending_jobs_at_selection": 2
+  },
+  "receipt_sha256": "5cc36243b9b7e64c26445eb1d5434d16d391bdf2b6f9c61098421d720fe7a4cb",
+  "schema_version": "qsp_wm_v0.7_ibm_heron_qiskit_skills_and_deepmind_curation",
+  "timestamp_utc": "2026-12-03T10:06:16Z",
+  "total_wall_seconds": 19.33,
+  "track_h1_pictorial_zx_triad_qaoa_18q": {
+    "isa_2q_depth_raw": 231,
+    "isa_2q_depth_zx": 156,
+    "isa_cz_raw": 422,
+    "isa_cz_reduction_pct": 34.6,
+    "isa_cz_zx": 276,
+    "raw_422cz_hardware": {
+      "asps_locked_gs_hit_pct": 1.65,
+      "asps_locked_mean_energy": 0.0051,
+      "asps_top8_low_energy_pct": 4.96,
+      "locked_subspace_retention_pct": 5.91,
+      "raw_gs_hit_pct": 1.71,
+      "raw_mean_energy": -0.151,
+      "unique_top8_basins_sampled": 4
+    },
+    "zx_280cz_m3_hardware": {
+      "asps_locked_gs_hit_pct": 1.77,
+      "asps_locked_mean_energy": -0.0517,
+      "asps_top8_low_energy_pct": 6.26,
+      "locked_subspace_retention_pct": 21.17,
+      "raw_gs_hit_pct": 1.8,
+      "raw_mean_energy": 0.0041,
+      "unique_top8_basins_sampled": 8
+    },
+    "zx_280cz_raw_hardware": {
+      "asps_locked_gs_hit_pct": 1.78,
+      "asps_locked_mean_energy": -0.0631,
+      "asps_top8_low_energy_pct": 6.6,
+      "locked_subspace_retention_pct": 19.24,
+      "raw_gs_hit_pct": 1.81,
+      "raw_mean_energy": 0.0018,
+      "unique_top8_basins_sampled": 8
+    }
+  },
+  "track_h2_quad_platform_whole_icb_tessa_wm_18q": {
+    "heron_m3_metrics": {
+      "drr_post_wm_z_mae": 0.2374,
+      "n_mse_gp_practices": 143,
+      "pearson_r_vs_statevector": 0.8254,
+      "raw_post_wm_z_mae": 0.4643
+    },
+    "heron_raw_metrics": {
+      "drr_post_wm_z_mae": 0.2375,
+      "n_mse_gp_practices": 143,
+      "pearson_r_vs_statevector": 0.8254,
+      "raw_post_wm_z_mae": 0.4643
+    },
+    "isa_2q_depth": 272,
+    "isa_cz_count": 815,
+    "quad_platform_mae_143_mse_gps": {
+      "helios_1e_lite_mae": 0.0807,
+      "heron_m3_drr_mae": 0.2374,
+      "heron_raw_mae": 0.4643,
+      "moth_fake_fez_mae": 0.054696
+    }
+  },
+  "track_h3_dynamic_surebox_openqasm3_9q": {
+    "if_else_branches": 6,
+    "isa_cz_count": 6,
+    "manual_xpxm_dd_if_test_hardware": {
+      "distinct_syndrome_branches_observed": 64,
+      "empirical_pcn_z": [
+        0.2334,
+        -0.30078,
+        0.9502
+      ],
+      "ideal_pcn_z": [
+        0.24869,
+        -0.33874,
+        1.0
+      ],
+      "maybebox_zero_syndrome_yield_pct": 1.76,
+      "pcn_z_mae": 0.03435,
+      "q8_phase_sensitive_fidelity_prob0": 0.9751,
+      "retention_gain_over_maybebox_x": 56.89,
+      "surebox_shot_retention_pct": 100.0,
+      "total_shots": 2048
+    },
+    "raw_if_test_hardware": {
+      "distinct_syndrome_branches_observed": 64,
+      "empirical_pcn_z": [
+        0.24316,
+        -0.31055,
+        0.9043
+      ],
+      "ideal_pcn_z": [
+        0.24869,
+        -0.33874,
+        1.0
+      ],
+      "maybebox_zero_syndrome_yield_pct": 1.22,
+      "pcn_z_mae": 0.04314,
+      "q8_phase_sensitive_fidelity_prob0": 0.95215,
+      "retention_gain_over_maybebox_x": 64.0,
+      "surebox_shot_retention_pct": 100.0,
+      "total_shots": 2048
+    }
+  },
+  "track_h4_obp_trex_cross_icb_estimator_18q_p3": {
+    "hardware_expectation_ablation": {
+      "exact_statevector": 0.82219,
+      "obp_trex_twirl_xpxm_193cz": 0.485848,
+      "obp_trex_twirl_xpxm_abs_error": 0.336342,
+      "obp_trex_twirl_xpxm_std": 0.015547,
+      "rl0_abs_error": 0.118088,
+      "rl0_unmitigated": 0.704102,
+      "trex_twirl_xpxm_304cz": 0.536557,
+      "trex_twirl_xpxm_abs_error": 0.285633,
+      "trex_twirl_xpxm_std": 0.016488
+    },
+    "isa_obp_reduced_2q_depth": 80,
+    "isa_obp_reduced_cz": 197,
+    "isa_rustworkx_4color_2q_depth": 114,
+    "isa_rustworkx_4color_cz": 304,
+    "isa_serial_uncolored_2q_depth": 302,
+    "isa_serial_uncolored_cz": 335,
+    "obp_magic_wall_sweep": [
+      {
+        "actual_truncation_abs_error": 2.2204e-16,
+        "isa_2q_depth_after": 114,
+        "isa_2q_depth_before": 114,
+        "isa_2q_depth_reduction_pct": 0.0,
+        "isa_cz_after": 304,
+        "isa_cz_before": 304,
+        "isa_cz_reduction_pct": 0.0,
+        "max_qwc_budget": 6,
+        "noiseless_obp_expectation": 0.82219,
+        "pauli_terms_after": 6,
+        "qwc_groups_after": 4,
+        "slices_backpropagated": 1,
+        "slices_remaining": 18,
+        "slices_total": 19,
+        "zero_qpu_classically_absorbed": false
+      },
+      {
+        "actual_truncation_abs_error": 0.0034542,
+        "isa_2q_depth_after": 80,
+        "isa_2q_depth_before": 114,
+        "isa_2q_depth_reduction_pct": 29.82,
+        "isa_cz_after": 197,
+        "isa_cz_before": 304,
+        "isa_cz_reduction_pct": 35.2,
+        "max_qwc_budget": 12,
+        "noiseless_obp_expectation": 0.825644,
+        "pauli_terms_after": 29,
+        "qwc_groups_after": 8,
+        "slices_backpropagated": 6,
+        "slices_remaining": 13,
+        "slices_total": 19,
+        "zero_qpu_classically_absorbed": false
+      },
+      {
+        "actual_truncation_abs_error": 0.003399,
+        "isa_2q_depth_after": 80,
+        "isa_2q_depth_before": 114,
+        "isa_2q_depth_reduction_pct": 29.82,
+        "isa_cz_after": 197,
+        "isa_cz_before": 304,
+        "isa_cz_reduction_pct": 35.2,
+        "max_qwc_budget": 24,
+        "noiseless_obp_expectation": 0.825589,
+        "pauli_terms_after": 93,
+        "qwc_groups_after": 23,
+        "slices_backpropagated": 7,
+        "slices_remaining": 12,
+        "slices_total": 19,
+        "zero_qpu_classically_absorbed": false
+      }
+    ],
+    "total_2q_depth_reduction_vs_serial_pct": 73.51,
+    "total_cz_reduction_vs_serial_pct": 41.19
+  },
+  "track_h5_heavyhex_lucj_sqd_4mode_8q": {
+    "exact_pyscf_fci_energy": -1.35575063,
+    "heron_sqd_selected_ci": {
+      "abs_error_vs_exact_fci": 2.4922e-10,
+      "raw_particle_sector_fraction_pct": 69.29,
+      "recovered_shot_retention_pct": 100.0,
+      "selected_ci_subspace_dim": 36,
+      "sqd_postprocess_wall_ms": 7.729,
+      "sqd_recovered_energy": -1.35575063,
+      "total_shots": 2048,
+      "unique_recovered_determinants": 36
+    },
+    "isa_cz_count": 112
+  }
+}

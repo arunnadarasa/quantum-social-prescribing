@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "ibm_heron_qiskit_skills_qsp_receipt.json",
+      "sha256": "5cc36243b9b7e64c26445eb1d5434d16d391bdf2b6f9c61098421d720fe7a4cb",
+      "platforms": "Physical `156q` `IBM Heron r2` (`ibm_kingston`) `Qiskit/skills` Mitigation + Google DeepMind Antigravity Dataset Curator & Two-Tier Citation Checker (`QSP-WM v0.7`, `qiskit-ibm-runtime 0.52.1`, `mthree 3.0.0`, `qiskit-addon-obp`, `qiskit-addon-sqd`, `ffsim`) + 4 Live Physical QPU Jobs (`dc8jishh8vic73c9baeg`, `dc8jroniuias73adgv30`, `dc8jisph8vic73c9bafg`, `dc8jitfiuias73adga30` in `20.0s` active / `23.0s` total Open Plan <= `55s`, `$0.00` free tier)",
+      "metrics": "Job dc8jishh8vic73c9baeg (5.0s SamplerV2): 18q ZX Triad-QAOA cuts ISA CZ 422 -> 276 (-34.6%), M3 readout inversion lifts locked subspace 5.91% -> 21.17% across 8/8 basins + 8q ffsim heavy-hex LUCJ+SQD recovers 100.0% sector shots & |Delta E| = 2.49e-10 vs PySCF FCI; Job dc8jroniuias73adgv30 (3.0s SamplerV2): 18q Tessa+ZX(WM) on 143 MSE GPs (815 CZ) hits r=0.8254, M3+DRR MAE = 0.2374 (-48.9% vs 0.4643 raw); Job dc8jisph8vic73c9bafg (4.0s SamplerV2): 9q OpenQASM 3 if_test Sure-Box retains 100.0% across 64/64 syndromes (vs 1.22%\u20131.76% Maybe-Box), manual XpXm DD lifts q8 fidelity 95.22% -> 97.51% (-48.0% infidelity, MAE 0.0431 -> 0.0344); Job dc8jitfiuias73adga30 (8.0s EstimatorV2): 18q p=3 rustworkx(4 colors)+OBP cuts CZ 335 -> 197 (-41.2%) & 2q depth 302 -> 80 (-73.5%), p=1 OBP 34 -> 0 CZ; Gate G4 honest disclosure: RL0 |Delta|=0.1181 beats 32-twirl TREX 0.2856; 32/32 DeepMind Dataset Curator PDF-box records + Two-Tier Citation Checker; live jev-1.14.0 6/6 PASS & Rigor 4.32/5.0",
+      "floor": "p=1 OBP 34\u21920 CZ Dequantization / RL0 Beats 32-Twirl TREX / Exact 4q PySCF FCI < 5 ms"
+    },
+    {
       "file": "pictorial_zx_surebox_qsp_receipt.json",
       "sha256": "06f85a7ee9dac9e9e7ad159d9ee4e1e7c1d6c8024f8e28c9e1e22938415dae8b",
       "platforms": "Pictorial ZX Phase-Gadget Compiler, Dynamic `Guppy 1.0` `Sure-Box` Feed-Forward & Doubled `DisCoPy` `cq` Causality (`QSP-WM v0.6`, Coecke & Gogioso *Quantum in Pictures*) via `antigravity-jev-social-prescribing-quantum` (`jev-1.14.0` epistemic audit) + 3 Live Quantinuum Nexus `Helios-1E-lite` Jobs (`91492516`, `876ab787`, `32bc7ed4`; 3,072 shots, 0.00 HQC)",

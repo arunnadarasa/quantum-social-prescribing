@@ -9,8 +9,9 @@ const BOOKMARKS = [
   { label: "p.7 · HQS Lindblad & Fig. 4", page: 7 },
   { label: "p.8 · Live AlphaGenome 2 & QProtSim", page: 8 },
   { label: "p.9 · FTQC Scaling & Jev 1.14", page: 9 },
-  { label: "p.10 · DCB0129 & References", page: 10 },
-  { label: "p.11 · Full Bibliography", page: 11 }
+  { label: "p.10 · DCB0129 & Heron r2 v0.7", page: 10 },
+  { label: "p.11 · References (Part I)", page: 11 },
+  { label: "p.12 · Full Bibliography", page: 12 }
 ];
 
 const CLINICAL_PRESETS = [
@@ -126,14 +127,14 @@ const BIBTEX_ENTRIES = {
   note    = {75 sparse CSC primary-integrality HiGHS MILP runs + 2,560 raw pre-postprocessing shots across 3 live Quantinuum Nexus Helios-1E-lite HUGR jobs (5a8a78bb, 0813dc16, faf7ccda); 55.57\% (12q) and 83.40\% (16q) Top-5\% concentration (3.09x LP rounding); 0 physical QPU shots}
 }`,
   world_model: `@article{nadarasa2026qspworldmodel,
-  title   = {A Counterfactual Quantum Social Prescribing World Model ({QSP-WM} v0.4): Rosenbaum-Hardened $3$-Wave {NHS} Order Falsification, Dyna Counterfactual Imagination, and Coupled-Triad {QAOA} + {ASPS} on {Quantinuum} {Helios-1E-lite}},
+  title   = {A Counterfactual Quantum Social Prescribing World Model ({QSP-WM} v0.7): Rosenbaum-Hardened $3$-Wave {NHS} Order Falsification, Dyna Imagination, Pictorial {ZX} \& Physical $156$q {IBM Heron} r2 Verification},
   author  = {Nadarasa, Arun},
   year    = {2026},
-  month   = nov,
+  month   = dec,
   journal = {Samskrift Counterfactual World Model Technical Study (Mid and South Essex NHS Foundation Trust \& ISPPA)},
-  pages   = {1--14},
+  pages   = {1--18},
   url     = {https://samskrift.com/view/828fbe1b-e53c-43ef-bbe2-81d0024deea8/e0639112-27a8-457f-9268-1cfc9e1bc14a},
-  note    = {Real 3-wave NHS England GP panel (5,661 GPs, +10.05 pp HC3 ANCOVA p=5.39e-27, +7.50 pp caliper ATT p=8.26e-12, Rosenbaum Gamma*(0.05)=2.6304, Gamma*_DiD=3.2594, 3/3 null placebos) + Sutton Dyna 7p 3q HQMM imagination (N=18 build regret 0.57 pp vs 10.66 pp Model-Free p=4.88e-4) + 64-Start Triad-Kempe (64.06\% GS in 13.3 ms, 3/8 basins) vs 18q Coherent Triad-Tunneling QAOA (8/8=100\% basins, live Job 0449cbac + ASPS 7.23\%->7.71\% GS, 93.75\% retention); 10 live Helios-1E-lite cloud jobs across v0.2-v0.4; 0 physical QPU shots}
+  note    = {Real 3-wave NHS England GP panel (5,661 GPs, +10.05 pp HC3 ANCOVA p=5.39e-27, Rosenbaum Gamma*(0.05)=2.6304) + Sutton Dyna HQMM imagination (0.57 pp regret) + Whole-ICB Tessa + Pictorial ZX (-55.6\% CX) + 4 real physical 156q IBM Heron r2 (ibm_kingston) jobs in 20.0s Open Plan (97.51\% XpXm Sure-Box across 64/64 syndromes, -73.5\% rustworkx+OBP 2q depth, 100\% ffsim LUCJ+SQD) + 32/32 Google DeepMind Dataset Curator & Citation Checker records}
 }`,
   swarmworld: `@article{nadarasa2026spswarmworld,
   title   = {Social Prescribing {SwarmWorld} ({SP-SwarmWorld} v0.2): Powered $2\times 2$ Mechanism Deconfounding, Zero-Shot $4$-{ICB} Topological Transfer, and Entangled $12$q/$18$q {MPS} vs {Helios-1E-lite} Evaluation},
@@ -149,11 +150,11 @@ const BIBTEX_ENTRIES = {
   title   = {Quantum Social Prescribing: Multi-Scale Quantum Algorithms, Psychoneuroimmunological Grounding, and Multi-Method Health {AI} Governance for Integrated Neighbourhood Care},
   author  = {Nadarasa, Arun},
   year    = {2026},
-  month   = nov,
+  month   = dec,
   journal = {Samskrift Open Monograph Preprint (Mid and South Essex NHS Foundation Trust \& ISPPA)},
-  pages   = {1--11},
+  pages   = {1--12},
   url     = {https://arunnadarasa.github.io/quantum-social-prescribing/},
-  note    = {0 physical QPU shots claimed; 12 SHA-256-verified receipts across Quantinuum Nexus Helios-1E-lite, H2-Emulator, Haiqu SDK v1.7.1, OpenJij, HiGHS MILP, Modal, Hugging Face, HQS, AlphaGenome 2 (v2.0.0), QProtSim, Text2WetLab, and TypeSafe Jev 1.14}
+  note    = {0.00 HQC Quantinuum spend + 20.0s free-tier physical 156q IBM Heron r2 (ibm_kingston); 23 SHA-256-verified JSON artifacts across Quantinuum Nexus Helios-1E-lite, IBM Quantum Heron r2, Moth Quantum API, Haiqu SDK v1.7.1, OpenJij, HiGHS MILP, Modal, Hugging Face, HQS, AlphaGenome 2 (v2.0.0), Google DeepMind Dataset Curator & Citation Checker, and TypeSafe Jev 1.14}
 }`,
   qspmlm: `@misc{nadarasa2026qspmlm,
   title        = {{QSPMLM}: 4-Qubit Frobenius Multi-Task Variational Quantum Classifier for Holistic Social Prescribing Triage \& Safety Escalation},
@@ -276,22 +277,22 @@ async function initPdfReader() {
       pdfUrl: "downloads/Quantum_Social_Prescribing_World_Model.pdf",
       pdfFilename: "Quantum_Social_Prescribing_World_Model.pdf",
       pagesDir: "pages_world_model",
-      totalPages: 16,
-      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.6 & 10 Jev Use Cases)",
+      totalPages: 18,
+      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.7 · Physical 156q IBM Heron r2 & DeepMind Curation)",
       samskriftUrl: "https://samskrift.com/view/828fbe1b-e53c-43ef-bbe2-81d0024deea8/e0639112-27a8-457f-9268-1cfc9e1bc14a",
       bookmarks: [
-        { label: "p.1 · Abstract (v0.1–v0.6)", page: 1 },
+        { label: "p.1 · Abstract (v0.1–v0.7)", page: 1 },
         { label: "p.2 · Gate G4 Floors & Layer 1 Jev", page: 2 },
         { label: "p.3 · Layer 2 HUGR, Prop. 1 & Fig. 1", page: 3 },
         { label: "p.5 · Sec. 3 (v0.2 MLE) & Fig. 2", page: 5 },
         { label: "p.7 · Sec. 4 (v0.3 NHS Panel) & Fig. 3", page: 7 },
         { label: "p.9 · Sec. 5 (v0.4 Rosenbaum Γ* & Dyna)", page: 9 },
         { label: "p.11 · Sec. 6 (v0.5 Tessa × Moth × Helios)", page: 11 },
-        { label: "p.12 · Fig. 5 & Table 7 (v0.5 Tessa)", page: 12 },
         { label: "p.13 · Sec. 7 (v0.6 Pictorial ZX & Sure-Box)", page: 13 },
-        { label: "p.14 · Fig. 6 (v0.6 4-Panel) & Sec. 9 Audit", page: 14 },
-        { label: "p.15 · Fig. 7 & Table 9 (UC-01..10)", page: 15 },
-        { label: "p.16 · Hardware Test, Ack & 34 Refs", page: 16 }
+        { label: "p.14 · Sec. 8 (v0.7 Physical 156q Heron r2)", page: 14 },
+        { label: "p.15 · Fig. 8 & Table 9 (ibm_kingston)", page: 15 },
+        { label: "p.16 · Sec. 10 Audit & Fig. 7 (UC-01..10)", page: 16 },
+        { label: "p.18 · FinOps, Ack & 38 Verified Refs", page: 18 }
       ]
     },
     swarmworld: {
@@ -316,7 +317,7 @@ async function initPdfReader() {
       pdfUrl: "downloads/Quantum_Social_Prescribing.pdf",
       pdfFilename: "Quantum_Social_Prescribing.pdf",
       pagesDir: "pages",
-      totalPages: 11,
+      totalPages: 12,
       altTitle: "Quantum Social Prescribing Monograph",
       samskriftUrl: "https://samskrift.com/view/0db305b3-9a91-4fdb-ada8-b760beda1ec5/668cdf7d-9840-478a-9101-88989e408c54",
       bookmarks: BOOKMARKS
