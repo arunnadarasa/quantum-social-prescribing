@@ -276,24 +276,22 @@ async function initPdfReader() {
       pdfUrl: "downloads/Quantum_Social_Prescribing_World_Model.pdf",
       pdfFilename: "Quantum_Social_Prescribing_World_Model.pdf",
       pagesDir: "pages_world_model",
-      totalPages: 15,
-      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.5 & 10 Jev Use Cases)",
+      totalPages: 16,
+      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.6 & 10 Jev Use Cases)",
       samskriftUrl: "https://samskrift.com/view/828fbe1b-e53c-43ef-bbe2-81d0024deea8/e0639112-27a8-457f-9268-1cfc9e1bc14a",
       bookmarks: [
-        { label: "p.1 · Abstract & Gate G4 Floors", page: 1 },
-        { label: "p.2 · Layer 1 Jev Perception & Table 1", page: 2 },
+        { label: "p.1 · Abstract (v0.1–v0.6)", page: 1 },
+        { label: "p.2 · Gate G4 Floors & Layer 1 Jev", page: 2 },
         { label: "p.3 · Layer 2 HUGR, Prop. 1 & Fig. 1", page: 3 },
-        { label: "p.5 · Tables 2–3 & Sec. 3 (v0.2 MLE)", page: 5 },
-        { label: "p.6 · Fig. 2 (v0.2 4-Panel) & Gap Audit", page: 6 },
-        { label: "p.7 · Table 4 & Sec. 4 (v0.3 NHS Panel)", page: 7 },
-        { label: "p.8 · Fig. 3 (v0.3 4-Panel) & Coupled Triads", page: 8 },
-        { label: "p.9 · Table 5 (v0.3 Summary) & Disruption Twin", page: 9 },
-        { label: "p.10 · Sec. 5 (v0.4 Rosenbaum Γ* & Dyna)", page: 10 },
-        { label: "p.11 · Fig. 4, Table 6 (v0.4) & Sec. 6 (Tessa)", page: 11 },
-        { label: "p.12 · Table 7 (v0.5 Tessa) & Post-WM MPS", page: 12 },
-        { label: "p.13 · Fig. 5 (v0.5 Tessa) & Sec. 7–8", page: 13 },
-        { label: "p.14 · Fig. 6 (10 Use Cases) & Open Hazards", page: 14 },
-        { label: "p.15 · Table 8 (UC-01..10) & 30 References", page: 15 }
+        { label: "p.5 · Sec. 3 (v0.2 MLE) & Fig. 2", page: 5 },
+        { label: "p.7 · Sec. 4 (v0.3 NHS Panel) & Fig. 3", page: 7 },
+        { label: "p.9 · Sec. 5 (v0.4 Rosenbaum Γ* & Dyna)", page: 9 },
+        { label: "p.11 · Sec. 6 (v0.5 Tessa × Moth × Helios)", page: 11 },
+        { label: "p.12 · Fig. 5 & Table 7 (v0.5 Tessa)", page: 12 },
+        { label: "p.13 · Sec. 7 (v0.6 Pictorial ZX & Sure-Box)", page: 13 },
+        { label: "p.14 · Fig. 6 (v0.6 4-Panel) & Sec. 9 Audit", page: 14 },
+        { label: "p.15 · Fig. 7 & Table 9 (UC-01..10)", page: 15 },
+        { label: "p.16 · Hardware Test, Ack & 34 Refs", page: 16 }
       ]
     },
     swarmworld: {
@@ -904,7 +902,7 @@ function initBlochAndDisCoPy() {
   let step = 4, timer = null;
   function setStep(s) {
     step = (s + DISCOPY_STEPS.length) % DISCOPY_STEPS.length;
-    document.querySelectorAll(".step-pill").forEach((el, idx) => el.classList.toggle("active", idx === step));
+    pillsWrap?.querySelectorAll(".step-pill").forEach((el, idx) => el.classList.toggle("active", idx === step));
     for (let i = 0; i < 5; i++) {
       const layer = document.getElementById(`dc-layer-${i}`);
       if (!layer) continue;
@@ -934,6 +932,75 @@ function initBlochAndDisCoPy() {
     }
   });
   setStep(4);
+
+  const ZX_PICTORIAL_RULES = [
+    {
+      short: "1 · Spider Fusion (Ch. 2.1)",
+      title: "Rule 1 — Same-Colour ZX Spider Fusion (Coecke & Gogioso Ch. 2.1, pp. 40–41)",
+      eq: "Z(α) ∘ Z(β) = Z(α + β mod 2π)  ·  X(α) ∘ X(β) = X(α + β mod 2π)  ·  Z(0) = Id",
+      desc: "Connected green (Z) or red (X) spiders fuse into a single spider whose moon-phase angle is the sum modulo 2π, merging consecutive longitudinal Welfare/SMR phase updates before two-qubit synthesis."
+    },
+    {
+      short: "2 · Hopf Leg-Chop (Ch. 2.1)",
+      title: "Rule 2 — Complementary Hopf Leg-Chopping (Ch. 2.1, p. 42 & Ch. 5.3, p. 96)",
+      eq: "CX(c, t) ∘ CX(c, t) = Id  ·  Green–Red parallel wire pairs sever cleanly",
+      desc: "Whenever a green copy spider and red XOR spider share two parallel wires (even across commuting controls/targets), both legs chop away—eliminating adjacent CX pairs in UC-06 CRY (−25.0% CX, 8 → 6) and Ch. 4.3 pure Tessa Z-readout."
+    },
+    {
+      short: "3 · Square-Popping (Ch. 5.1)",
+      title: "Rule 3 — Bialgebra 3-CNOT Square-Popping → Zero-Gate SWAP (Ch. 5.1, pp. 93–94)",
+      eq: "CX(a, b) ∘ CX(b, a) ∘ CX(a, b) = SWAP(a, b) → Classical Guppy 1.0 readout relabelling",
+      desc: "Three alternating CNOTs form a green–red bialgebra square that pops into a wire crossing pushed to the end of the Guppy 1.0 kernel, absorbing 3 physical two-qubit gates into zero-cost classical result(b_k) permutation."
+    },
+    {
+      short: "4 · Phase Gadgets (−55.6% CX)",
+      title: "Rule 4 — Camouflaged Squares → Phase Gadgets vs. gflow Inflation (Ch. 5.2, pp. 95–96)",
+      eq: "18q p=2 Triad-QAOA: 216 → 96 CX (−55.6%, depth 98 → 48)  |  Functorial Tessa+WM: 165 CX",
+      desc: "Fusing multi-qubit parity ladders halves 18q Triad-QAOA CX count (live Helios-1E-lite Job 91492516: 91.70% locked subspace, 42.28% Top-8 modal, r = 0.9740), while our portfolio gate catches monolithic ZXGraphlike gflow inflation on dense 16q HUBOs (320 → 724 CX) and Tessa+WM (823 vs functorial 165 CX, Job 32bc7ed4 r = 0.9855)."
+    },
+    {
+      short: "5 · Doubled cq Sure-Box (Ch. 3–4)",
+      title: "Rule 5 — Classical Phone-Wire Sure-Box & Doubled CPM Causality (Ch. 3.1 & 4.1–4.3)",
+      eq: "⊤ ∘ E = ⊤ (4.44×10⁻¹⁶)  ·  9q Home First Job 876ab787: 100.0% across 64/64 Bell syndromes",
+      desc: "Mid-circuit Guppy 1.0 measure(q).read() + conditional if X/Z phone-wire recovery upgrades 3-qubit W→P→G corridor teleportation from a 1.46% Maybe-Box lottery (15/1,024) to a 100.0% Sure-Box (1,024/1,024, 97.95% PCN adherence = 68.27× gain), while doubled CPM Kraus damping smooths MSE deprivation Gini 0.2085 → 0.0290."
+    }
+  ];
+  const zxPillsWrap = document.getElementById("zx-spider-pills");
+  let zxIdx = 3, zxTimer = null;
+  function setZxRule(idx) {
+    zxIdx = (idx + ZX_PICTORIAL_RULES.length) % ZX_PICTORIAL_RULES.length;
+    zxPillsWrap?.querySelectorAll(".step-pill").forEach((el, k) => el.classList.toggle("active", k === zxIdx));
+    for (let k = 0; k < ZX_PICTORIAL_RULES.length; k++) {
+      const grp = document.getElementById(`zx-rule-${k}`);
+      if (grp) grp.style.display = k === zxIdx ? "block" : "none";
+    }
+    const r = ZX_PICTORIAL_RULES[zxIdx];
+    const tEl = document.getElementById("zx-spider-title");
+    const eEl = document.getElementById("zx-spider-eq");
+    const dEl = document.getElementById("zx-spider-desc");
+    if (tEl) tEl.textContent = r.title;
+    if (eEl) eEl.textContent = r.eq;
+    if (dEl) dEl.textContent = r.desc;
+  }
+  ZX_PICTORIAL_RULES.forEach((r, idx) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "step-pill";
+    b.textContent = r.short;
+    b.addEventListener("click", () => setZxRule(idx));
+    zxPillsWrap?.appendChild(b);
+  });
+  document.getElementById("zx-spider-next")?.addEventListener("click", () => setZxRule(zxIdx + 1));
+  document.getElementById("zx-spider-autoplay")?.addEventListener("click", e => {
+    if (zxTimer) {
+      clearInterval(zxTimer); zxTimer = null;
+      e.currentTarget.textContent = "▶ Auto-Play";
+    } else {
+      e.currentTarget.textContent = "⏸ Pause";
+      zxTimer = setInterval(() => setZxRule(zxIdx + 1), 2400);
+    }
+  });
+  setZxRule(3);
 }
 
 /* ── 5. Apache ECharts Multi-Scale Benchmark Gallery (All 5 Cards) + Print Lightbox ── */

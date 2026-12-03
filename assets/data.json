@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "pictorial_zx_surebox_qsp_receipt.json",
+      "sha256": "06f85a7ee9dac9e9e7ad159d9ee4e1e7c1d6c8024f8e28c9e1e22938415dae8b",
+      "platforms": "Pictorial ZX Phase-Gadget Compiler, Dynamic `Guppy 1.0` `Sure-Box` Feed-Forward & Doubled `DisCoPy` `cq` Causality (`QSP-WM v0.6`, Coecke & Gogioso *Quantum in Pictures*) via `antigravity-jev-social-prescribing-quantum` (`jev-1.14.0` epistemic audit) + 3 Live Quantinuum Nexus `Helios-1E-lite` Jobs (`91492516`, `876ab787`, `32bc7ed4`; 3,072 shots, 0.00 HQC)",
+      "metrics": "Portfolio ZX (< 1.4e-14 statevector infidelity): 18q p=2 Coherent Triad-Tunneling QAOA compressed 216 -> 96 CX (-55.6%, depth 98 -> 48), live Helios-1E-lite Job 91492516 achieves 91.70% locked-subspace validity (vs 82.29% raw-216cx baseline) and 42.28% Top-8 modal hit (r=0.9740); Gate G4 gflow Inflation Warning: monolithic ZXGraphlike inflates 16q dense k=3 HUBO 320 -> 724 CX (+126.3% vs PauliSimp 266) and monolithic Tessa+WM 178 -> 823 CX vs functorial 165-CX Tessa+WM (live Job 32bc7ed4 r=0.9855, MAE=0.0807); Live 9q Dynamic Guppy 1.0 Sure-Box Teleportation (Job 876ab787): 100.0% shot retention (1,024/1,024) across all 64/64 observed Bell-syndrome branches (97.95% PCN adherence vs 1.46% Maybe-Box cap lottery = 68.27x shot efficiency); Doubled DisCoPy cq/CPM: Sure-Box causality Discard o E = Discard (4.44e-16), non-retrocausal TVD = 2.55e-16, Kraus-damped Gini 0.2085 -> 0.0290; live jev-1.14.0 6/6 PASS & Rigor 4.28/5.0",
+      "floor": "gflow 724/823 CX Inflation Warning / Zero-Ancilla ASPS Wins \u03bb \u2264 1\u00d7 / 0.26 ms CPM Floor"
+    },
+    {
       "file": "tessa_moth_helios_icb_receipt.json",
       "sha256": "b07d33e14163bd0b29e32cd074b6d543af1858bf56803bef7b5675eca52b3d5d",
       "platforms": "Whole-ICB Tessa State Preparation (`QSP-WM v0.5`, adapting Bultrini `arXiv:2611.18440v1`) via `antigravity-jev-social-prescribing-quantum` (`jev-1.14.0` epistemic audit) + 6 Live Moth Quantum Cloud API Emulator Jobs (`qpixl-v1` `873ebba3`/`f6c1675c`/`71d5285c`, `tessa-image-v1` `3a80d447`, `blur-core-v1` `c224c902`, `graph-v1` `3fd12283`; `mode='emu'`) + 3 Live `18q` Quantinuum Nexus `Helios-1E-lite` Jobs (`38f0213d`, `2596d13f`, `473b34f1`; 5,120 shots, 0.00 HQC)",
