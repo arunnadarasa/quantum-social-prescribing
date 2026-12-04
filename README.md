@@ -2,7 +2,7 @@
 
 Live GitHub Pages site: **https://arunnadarasa.github.io/quantum-social-prescribing/**
 
-**Author:** Arun Nadarasa (Innovation Fellow, Mid and South Essex NHS Foundation Trust; International Social Prescribing Pharmacy Association [ISPPA], London, UK)
+**Author:** Arun Nadarasa (Innovation Fellow [Cohort 5], Mid and South Essex NHS Foundation Trust; NHS Clinical Entrepreneur [Cohort 8]; QuESP [Quantum Entrepreneurial Skills Programme, Cohort 1]; International Social Prescribing Pharmacy Association [ISPPA], London, UK)
 
 ## 100% Non-Commercial Scientific Research & Public-Good NHS Mandate
 
