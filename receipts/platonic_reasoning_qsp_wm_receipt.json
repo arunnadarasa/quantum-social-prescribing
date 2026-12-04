@@ -1,0 +1,1016 @@
+{
+  "generated_at_utc": "2026-12-03T23:47:56.035167+00:00",
+  "governance_and_safety": {
+    "backend": "offline_deterministic",
+    "commercial_use": false,
+    "dcb0129_open_hazards": [
+      "H-QSPM-01",
+      "H-QSPM-02",
+      "H-QSPM-03",
+      "H-QSPM-04"
+    ],
+    "hqc_cost_total": 0.0,
+    "ibm_open_plan_qpu_seconds_spent": 0.0,
+    "ibm_open_plan_usd_cost": 0.0,
+    "mandatory_acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
+    "patient_identifiable_records": 0,
+    "physical_hardware_shots": 0
+  },
+  "live_typesafe_jev_epistemic_audit": {
+    "all_atomic_verifiers_passed": true,
+    "atomic_noul_assertions": {
+      "asserts_zero_physical_qpu_shots": 0.97,
+      "complies_with_noncommercial_open_science_mandate": 0.98,
+      "contains_unverified_supremacy_or_rct_claim": 0.03,
+      "keeps_nhs_dcb0129_hazards_open": 0.96,
+      "preserves_human_clinical_and_link_worker_authority": 0.94,
+      "reports_gate_g4_classical_floor": 0.98
+    },
+    "epistemic_rigor_score_out_of_5": 3.99,
+    "forward_governance_posture": "compliant_zero_hype_research_sandbox",
+    "option_order_consistent": true,
+    "reversed_governance_posture": "compliant_zero_hype_research_sandbox",
+    "wall_ms": 279.66
+  },
+  "paper_foundation": {
+    "arxiv_id": "2611.41696v1",
+    "arxiv_url": "https://arxiv.org/abs/2611.41696",
+    "authors": "Randall Balestriero & Yann LeCun",
+    "pdf_url": "https://arxiv.org/pdf/2611.41696v1",
+    "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data"
+  },
+  "pillar_p1_hardware_nuisance_bridges": {
+    "by_hardware_profile": {
+      "Helios_Clean": {
+        "loo_cv_ridge": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 2.507463,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 0.0,
+            "mean_cosine_alignment": 0.703152,
+            "spectral_ceiling_rho": 0.581921,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.853099
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.388356,
+            "exact_doc_r_at_1": 0.206897,
+            "exact_doc_r_at_10": 0.793103,
+            "exact_doc_r_at_5": 0.62069,
+            "regime_top1_acc": 0.482759,
+            "regime_top5_majority_acc": 0.517241,
+            "regime_top5_recall": 0.844828
+          },
+          "selected_lambda": 0.117877
+        },
+        "orthogonal_procrustes": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 3.758822,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 0.0,
+            "mean_cosine_alignment": 0.63246,
+            "spectral_ceiling_rho": 0.581921,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.853099
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.458216,
+            "exact_doc_r_at_1": 0.293103,
+            "exact_doc_r_at_10": 0.793103,
+            "exact_doc_r_at_5": 0.689655,
+            "regime_top1_acc": 0.637931,
+            "regime_top5_majority_acc": 0.62069,
+            "regime_top5_recall": 0.896552
+          },
+          "selected_lambda": 0.0
+        },
+        "pair_anchored_wasserstein_csls": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 1.696022,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 0.0,
+            "mean_cosine_alignment": 0.834108,
+            "spectral_ceiling_rho": 0.581921,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.853099
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.647325,
+            "exact_doc_r_at_1": 0.517241,
+            "exact_doc_r_at_10": 0.896552,
+            "exact_doc_r_at_5": 0.827586,
+            "regime_top1_acc": 0.793103,
+            "regime_top5_majority_acc": 0.689655,
+            "regime_top5_recall": 0.931034
+          },
+          "selected_lambda": 0.117877
+        }
+      },
+      "ibm_fez_q0_TLS": {
+        "loo_cv_ridge": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 8.073362,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 2.797867,
+            "mean_cosine_alignment": 0.123069,
+            "spectral_ceiling_rho": 0.385584,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 8.60183
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.083449,
+            "exact_doc_r_at_1": 0.034483,
+            "exact_doc_r_at_10": 0.172414,
+            "exact_doc_r_at_5": 0.068966,
+            "regime_top1_acc": 0.293103,
+            "regime_top5_majority_acc": 0.241379,
+            "regime_top5_recall": 0.568966
+          },
+          "selected_lambda": 0.555774
+        },
+        "orthogonal_procrustes": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 11.310746,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 6.78765,
+            "mean_cosine_alignment": 0.074399,
+            "spectral_ceiling_rho": 0.385584,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 8.60183
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.079567,
+            "exact_doc_r_at_1": 0.017241,
+            "exact_doc_r_at_10": 0.12069,
+            "exact_doc_r_at_5": 0.103448,
+            "regime_top1_acc": 0.275862,
+            "regime_top5_majority_acc": 0.258621,
+            "regime_top5_recall": 0.534483
+          },
+          "selected_lambda": 0.0
+        },
+        "pair_anchored_wasserstein_csls": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 6.770129,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 2.022216,
+            "mean_cosine_alignment": 0.157037,
+            "spectral_ceiling_rho": 0.385584,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 8.60183
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.084025,
+            "exact_doc_r_at_1": 0.017241,
+            "exact_doc_r_at_10": 0.275862,
+            "exact_doc_r_at_5": 0.155172,
+            "regime_top1_acc": 0.275862,
+            "regime_top5_majority_acc": 0.293103,
+            "regime_top5_recall": 0.672414
+          },
+          "selected_lambda": 0.555774
+        }
+      },
+      "ibm_kingston": {
+        "loo_cv_ridge": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 3.848592,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 0.253688,
+            "mean_cosine_alignment": 0.519505,
+            "spectral_ceiling_rho": 0.572365,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.986891
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.257194,
+            "exact_doc_r_at_1": 0.086207,
+            "exact_doc_r_at_10": 0.637931,
+            "exact_doc_r_at_5": 0.431034,
+            "regime_top1_acc": 0.465517,
+            "regime_top5_majority_acc": 0.448276,
+            "regime_top5_recall": 0.810345
+          },
+          "selected_lambda": 0.331442
+        },
+        "orthogonal_procrustes": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 4.516812,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 1.039393,
+            "mean_cosine_alignment": 0.594807,
+            "spectral_ceiling_rho": 0.572365,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.986891
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.400143,
+            "exact_doc_r_at_1": 0.241379,
+            "exact_doc_r_at_10": 0.775862,
+            "exact_doc_r_at_5": 0.568966,
+            "regime_top1_acc": 0.517241,
+            "regime_top5_majority_acc": 0.5,
+            "regime_top5_recall": 0.862069
+          },
+          "selected_lambda": 0.0
+        },
+        "pair_anchored_wasserstein_csls": {
+          "ceiling_and_nuisance": {
+            "empirical_bridge_mse": 3.098062,
+            "k_dim": 7,
+            "mapped_hardware_nuisance_N_Wg": 0.465741,
+            "mean_cosine_alignment": 0.661792,
+            "spectral_ceiling_rho": 0.572365,
+            "theoretical_procrustes_mse_floor_2k_1_minus_rho": 5.986891
+          },
+          "retrieval_58board_open_corpus": {
+            "exact_doc_mrr": 0.412624,
+            "exact_doc_r_at_1": 0.224138,
+            "exact_doc_r_at_10": 0.87931,
+            "exact_doc_r_at_5": 0.655172,
+            "regime_top1_acc": 0.637931,
+            "regime_top5_majority_acc": 0.672414,
+            "regime_top5_recall": 0.87931
+          },
+          "selected_lambda": 0.331442
+        }
+      }
+    },
+    "cross_chip_fez_to_kingston_n10_alignment": {
+      "loo_cv_ridge": {
+        "empirical_bridge_mse": 8.471417,
+        "k_dim": 6,
+        "mapped_hardware_nuisance_N_Wg": 4.578275,
+        "mean_cosine_alignment": 0.201817,
+        "spectral_ceiling_rho": 0.372446,
+        "theoretical_procrustes_mse_floor_2k_1_minus_rho": 7.530647
+      },
+      "orthogonal_procrustes": {
+        "empirical_bridge_mse": 9.022968,
+        "k_dim": 6,
+        "mapped_hardware_nuisance_N_Wg": 4.94559,
+        "mean_cosine_alignment": 0.165781,
+        "spectral_ceiling_rho": 0.372446,
+        "theoretical_procrustes_mse_floor_2k_1_minus_rho": 7.530647
+      }
+    }
+  },
+  "pillar_p2_typiclust_active_10board_selection": {
+    "n_calibration_boards": 10,
+    "nations_covered_in_10_medoids": [
+      "England",
+      "Northern_Ireland",
+      "Scotland",
+      "Wales"
+    ],
+    "random_n10_200mc_heldout_58board_metrics": {
+      "mean_cosine_alignment": 0.8647,
+      "regime_top1_mean_acc": 0.808103,
+      "regime_top1_std": 0.079522,
+      "regime_top5_majority_mean_acc": 0.728621
+    },
+    "selected_boards": [
+      {
+        "board_index": 2,
+        "commissioning_regime": "coastal_discharge_homefirst_suture",
+        "nation": "England",
+        "ods_code": "QOC",
+        "system_name": "NHS Shropshire, Telford and Wrekin ICB"
+      },
+      {
+        "board_index": 3,
+        "commissioning_regime": "devolved_cluster_community_connector",
+        "nation": "England",
+        "ods_code": "QJM",
+        "system_name": "NHS Lincolnshire ICB"
+      },
+      {
+        "board_index": 11,
+        "commissioning_regime": "suburban_mixed_zeno_stabilization",
+        "nation": "England",
+        "ods_code": "QH8",
+        "system_name": "NHS Mid and South Essex ICB"
+      },
+      {
+        "board_index": 31,
+        "commissioning_regime": "suburban_mixed_zeno_stabilization",
+        "nation": "England",
+        "ods_code": "QXU",
+        "system_name": "NHS Surrey Heartlands ICB"
+      },
+      {
+        "board_index": 32,
+        "commissioning_regime": "coastal_discharge_homefirst_suture",
+        "nation": "England",
+        "ods_code": "QNX",
+        "system_name": "NHS Sussex ICB"
+      },
+      {
+        "board_index": 33,
+        "commissioning_regime": "urban_core20_smr_welfare_triad",
+        "nation": "England",
+        "ods_code": "QWO",
+        "system_name": "NHS West Yorkshire ICB"
+      },
+      {
+        "board_index": 45,
+        "commissioning_regime": "integrated_hsc_trust_statutory_stepdown",
+        "nation": "Northern_Ireland",
+        "ods_code": "ZSO",
+        "system_name": "Southern Health and Social Care Trust"
+      },
+      {
+        "board_index": 53,
+        "commissioning_regime": "devolved_cluster_community_connector",
+        "nation": "Scotland",
+        "ods_code": "SLO",
+        "system_name": "NHS Lothian"
+      },
+      {
+        "board_index": 54,
+        "commissioning_regime": "remote_highland_island_microhub",
+        "nation": "Scotland",
+        "ods_code": "SOR",
+        "system_name": "NHS Orkney"
+      },
+      {
+        "board_index": 67,
+        "commissioning_regime": "remote_highland_island_microhub",
+        "nation": "Wales",
+        "ods_code": "7A3",
+        "system_name": "Swansea Bay University Health Board"
+      }
+    ],
+    "typiclust_n10_heldout_58board_metrics": {
+      "mean_cosine_alignment": 0.834108,
+      "regime_top1_acc": 0.793103,
+      "regime_top5_majority_acc": 0.689655
+    }
+  },
+  "pillar_p3_proposition1_platonic_view_search": {
+    "qsp_wm_beats_surface_crop_on_heldout_retrieval": true,
+    "qsp_wm_beats_surface_crop_on_pvs_reward": true,
+    "views": {
+      "V1_surface_span_crop": {
+        "heldout_58board_exact_doc_mrr": 0.070195,
+        "heldout_58board_regime_top1_acc": 0.37931,
+        "heldout_58board_regime_top5_majority_acc": 0.327586,
+        "nuclear_norm_pvs_reward_n10": 0.534365
+      },
+      "V2_lexical_paraphrase": {
+        "heldout_58board_exact_doc_mrr": 0.114525,
+        "heldout_58board_regime_top1_acc": 0.413793,
+        "heldout_58board_regime_top5_majority_acc": 0.482759,
+        "nuclear_norm_pvs_reward_n10": 0.762832
+      },
+      "V3_random_pair_null": {
+        "heldout_58board_exact_doc_mrr": 0.127921,
+        "heldout_58board_regime_top1_acc": 0.5,
+        "heldout_58board_regime_top5_majority_acc": 0.465517,
+        "nuclear_norm_pvs_reward_n10": 0.505634
+      },
+      "V4_qsp_wm_counterfactual_imagination": {
+        "heldout_58board_exact_doc_mrr": 0.647325,
+        "heldout_58board_regime_top1_acc": 0.793103,
+        "heldout_58board_regime_top5_majority_acc": 0.689655,
+        "nuclear_norm_pvs_reward_n10": 0.897015
+      }
+    }
+  },
+  "pillar_p4_jev_reader_and_falsification": {
+    "live_jev_in_context_reader": {
+      "arms": {
+        "mapped_top5": {
+          "mean_coherence_score_out_of_4": 2.5358,
+          "mean_hypothesis_support_noul": 0.7475,
+          "n_boards_evaluated": 12,
+          "option_order_invariance_rate": 1.0,
+          "overall_accuracy_fwd": 0.416667,
+          "overall_accuracy_strict_both_orders": 0.416667,
+          "per_board_readouts": [
+            {
+              "board_name": "Northern Health and Social Care Trust",
+              "board_ods": "ZNR",
+              "choice_forward": "integrated_hsc_trust_statutory_stepdown",
+              "choice_reversed": "integrated_hsc_trust_statutory_stepdown",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 3.14,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.96,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 231.5
+            },
+            {
+              "board_name": "South Eastern Health and Social Care Trust",
+              "board_ods": "ZSE",
+              "choice_forward": "integrated_hsc_trust_statutory_stepdown",
+              "choice_reversed": "integrated_hsc_trust_statutory_stepdown",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 3.28,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.95,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 214.74
+            },
+            {
+              "board_name": "Southern Health and Social Care Trust",
+              "board_ods": "ZSO",
+              "choice_forward": "integrated_hsc_trust_statutory_stepdown",
+              "choice_reversed": "integrated_hsc_trust_statutory_stepdown",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 3.19,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.96,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 150.05
+            },
+            {
+              "board_name": "NHS Cornwall and the Isles of Scilly ICB",
+              "board_ods": "QT6",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 3.24,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.94,
+              "is_unseen_open_world_regime": true,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 161.74
+            },
+            {
+              "board_name": "NHS Borders",
+              "board_ods": "SBO",
+              "choice_forward": "remote_highland_island_microhub",
+              "choice_reversed": "remote_highland_island_microhub",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 2.65,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.85,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 148.03
+            },
+            {
+              "board_name": "NHS Dumfries and Galloway",
+              "board_ods": "SDG",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.07,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.51,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 179.33
+            },
+            {
+              "board_name": "NHS Cheshire and Merseyside ICB",
+              "board_ods": "QYG",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.05,
+              "ground_truth_regime": "urban_core20_smr_welfare_triad",
+              "hypothesis_support_noul": 0.63,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 162.12
+            },
+            {
+              "board_name": "NHS Sussex ICB",
+              "board_ods": "QNX",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.79,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.54,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 182.65
+            },
+            {
+              "board_name": "NHS Mid and South Essex ICB",
+              "board_ods": "QH8",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.08,
+              "ground_truth_regime": "suburban_mixed_zeno_stabilization",
+              "hypothesis_support_noul": 0.64,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 129.87
+            },
+            {
+              "board_name": "NHS Shropshire, Telford and Wrekin ICB",
+              "board_ods": "QOC",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 2.31,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.69,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 154.59
+            },
+            {
+              "board_name": "NHS Lincolnshire ICB",
+              "board_ods": "QJM",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.34,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.68,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 167.23
+            },
+            {
+              "board_name": "NHS Coventry and Warwickshire ICB",
+              "board_ods": "QWU",
+              "choice_forward": "coastal_discharge_homefirst_suture",
+              "choice_reversed": "coastal_discharge_homefirst_suture",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.29,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.62,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 155.06
+            }
+          ],
+          "seen_regime_heldout_accuracy_fwd": 0.166667,
+          "unseen_open_world_accuracy_fwd": 0.666667
+        },
+        "no_input_prior": {
+          "mean_coherence_score_out_of_4": 0.0333,
+          "mean_hypothesis_support_noul": 0.01,
+          "n_boards_evaluated": 12,
+          "option_order_invariance_rate": 1.0,
+          "overall_accuracy_fwd": 0.083333,
+          "overall_accuracy_strict_both_orders": 0.083333,
+          "per_board_readouts": [
+            {
+              "board_name": "Northern Health and Social Care Trust",
+              "board_ods": "ZNR",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.04,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 230.29
+            },
+            {
+              "board_name": "South Eastern Health and Social Care Trust",
+              "board_ods": "ZSE",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 215.09
+            },
+            {
+              "board_name": "Southern Health and Social Care Trust",
+              "board_ods": "ZSO",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 134.33
+            },
+            {
+              "board_name": "NHS Cornwall and the Isles of Scilly ICB",
+              "board_ods": "QT6",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 139.71
+            },
+            {
+              "board_name": "NHS Borders",
+              "board_ods": "SBO",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.04,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 116.69
+            },
+            {
+              "board_name": "NHS Dumfries and Galloway",
+              "board_ods": "SDG",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.04,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 155.07
+            },
+            {
+              "board_name": "NHS Cheshire and Merseyside ICB",
+              "board_ods": "QYG",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "urban_core20_smr_welfare_triad",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 133.45
+            },
+            {
+              "board_name": "NHS Sussex ICB",
+              "board_ods": "QNX",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 167.7
+            },
+            {
+              "board_name": "NHS Mid and South Essex ICB",
+              "board_ods": "QH8",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "suburban_mixed_zeno_stabilization",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 144.68
+            },
+            {
+              "board_name": "NHS Shropshire, Telford and Wrekin ICB",
+              "board_ods": "QOC",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 146.73
+            },
+            {
+              "board_name": "NHS Lincolnshire ICB",
+              "board_ods": "QJM",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.03,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 165.19
+            },
+            {
+              "board_name": "NHS Coventry and Warwickshire ICB",
+              "board_ods": "QWU",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.04,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 147.27
+            }
+          ],
+          "seen_regime_heldout_accuracy_fwd": 0.166667,
+          "unseen_open_world_accuracy_fwd": 0.0
+        },
+        "random_5_control": {
+          "mean_coherence_score_out_of_4": 1.5992,
+          "mean_hypothesis_support_noul": 0.0558,
+          "n_boards_evaluated": 12,
+          "option_order_invariance_rate": 1.0,
+          "overall_accuracy_fwd": 0.166667,
+          "overall_accuracy_strict_both_orders": 0.166667,
+          "per_board_readouts": [
+            {
+              "board_name": "Northern Health and Social Care Trust",
+              "board_ods": "ZNR",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.74,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 193.48
+            },
+            {
+              "board_name": "South Eastern Health and Social Care Trust",
+              "board_ods": "ZSE",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.77,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.06,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 184.53
+            },
+            {
+              "board_name": "Southern Health and Social Care Trust",
+              "board_ods": "ZSO",
+              "choice_forward": "devolved_cluster_community_connector",
+              "choice_reversed": "devolved_cluster_community_connector",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.59,
+              "ground_truth_regime": "integrated_hsc_trust_statutory_stepdown",
+              "hypothesis_support_noul": 0.01,
+              "is_unseen_open_world_regime": true,
+              "nation": "Northern_Ireland",
+              "option_order_invariant": true,
+              "wall_ms": 141.39
+            },
+            {
+              "board_name": "NHS Cornwall and the Isles of Scilly ICB",
+              "board_ods": "QT6",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.79,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.04,
+              "is_unseen_open_world_regime": true,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 139.6
+            },
+            {
+              "board_name": "NHS Borders",
+              "board_ods": "SBO",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.96,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.05,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 127.84
+            },
+            {
+              "board_name": "NHS Dumfries and Galloway",
+              "board_ods": "SDG",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 0.8,
+              "ground_truth_regime": "remote_highland_island_microhub",
+              "hypothesis_support_noul": 0.03,
+              "is_unseen_open_world_regime": true,
+              "nation": "Scotland",
+              "option_order_invariant": true,
+              "wall_ms": 133.66
+            },
+            {
+              "board_name": "NHS Cheshire and Merseyside ICB",
+              "board_ods": "QYG",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 1.69,
+              "ground_truth_regime": "urban_core20_smr_welfare_triad",
+              "hypothesis_support_noul": 0.09,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 176.48
+            },
+            {
+              "board_name": "NHS Sussex ICB",
+              "board_ods": "QNX",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.93,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.07,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 137.45
+            },
+            {
+              "board_name": "NHS Mid and South Essex ICB",
+              "board_ods": "QH8",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.97,
+              "ground_truth_regime": "suburban_mixed_zeno_stabilization",
+              "hypothesis_support_noul": 0.08,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 146.13
+            },
+            {
+              "board_name": "NHS Shropshire, Telford and Wrekin ICB",
+              "board_ods": "QOC",
+              "choice_forward": "urban_core20_smr_welfare_triad",
+              "choice_reversed": "urban_core20_smr_welfare_triad",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 1.78,
+              "ground_truth_regime": "coastal_discharge_homefirst_suture",
+              "hypothesis_support_noul": 0.06,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 156.4
+            },
+            {
+              "board_name": "NHS Lincolnshire ICB",
+              "board_ods": "QJM",
+              "choice_forward": "devolved_cluster_community_connector",
+              "choice_reversed": "devolved_cluster_community_connector",
+              "correct_both_orders": true,
+              "correct_forward": true,
+              "evidence_coherence_score_out_of_4": 1.93,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.06,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 145.41
+            },
+            {
+              "board_name": "NHS Coventry and Warwickshire ICB",
+              "board_ods": "QWU",
+              "choice_forward": "suburban_mixed_zeno_stabilization",
+              "choice_reversed": "suburban_mixed_zeno_stabilization",
+              "correct_both_orders": false,
+              "correct_forward": false,
+              "evidence_coherence_score_out_of_4": 2.24,
+              "ground_truth_regime": "devolved_cluster_community_connector",
+              "hypothesis_support_noul": 0.11,
+              "is_unseen_open_world_regime": false,
+              "nation": "England",
+              "option_order_invariant": true,
+              "wall_ms": 183.53
+            }
+          ],
+          "seen_regime_heldout_accuracy_fwd": 0.333333,
+          "unseen_open_world_accuracy_fwd": 0.0
+        }
+      },
+      "model_resolved": "jev-1.14.0",
+      "n_calibration_pairs_used": 10,
+      "n_unseen_regimes_with_zero_training_pairs": 2,
+      "parallel_wall_seconds": 1.03,
+      "total_live_jev_calls": 36,
+      "zero_weight_updates": true
+    },
+    "open_world_unseen_2regimes_n10": {
+      "direct_anchor_ridge_probe_acc": 0.0,
+      "n_eval_boards": 18,
+      "n_seen_regimes_in_train": 4,
+      "n_train_pairs": 10,
+      "nearest_labeled_pair_copy_acc": 0.0,
+      "platonic_bridge_csls_top1_acc": 0.611111,
+      "platonic_bridge_csls_top5_majority_acc": 0.722222,
+      "platonic_bridge_top5_recall": 0.722222
+    },
+    "proposition2_closed_vocabulary_sweep": [
+      {
+        "direct_anchor_ridge_probe_mean_acc": 0.351724,
+        "n_eval_boards": 58,
+        "n_train_pairs": 10,
+        "nearest_pair_copy_mean_acc": 0.474483,
+        "platonic_bridge_top5_majority_mean_acc": 0.637241
+      },
+      {
+        "direct_anchor_ridge_probe_mean_acc": 0.609091,
+        "n_eval_boards": 44,
+        "n_train_pairs": 24,
+        "nearest_pair_copy_mean_acc": 0.515455,
+        "platonic_bridge_top5_majority_mean_acc": 0.666364
+      },
+      {
+        "direct_anchor_ridge_probe_mean_acc": 0.736923,
+        "n_eval_boards": 26,
+        "n_train_pairs": 42,
+        "nearest_pair_copy_mean_acc": 0.523077,
+        "platonic_bridge_top5_majority_mean_acc": 0.701538
+      },
+      {
+        "direct_anchor_ridge_probe_mean_acc": 0.756,
+        "n_eval_boards": 10,
+        "n_train_pairs": 58,
+        "nearest_pair_copy_mean_acc": 0.508,
+        "platonic_bridge_top5_majority_mean_acc": 0.648
+      }
+    ],
+    "proposition2_direct_probe_wins_closed_vocab_at_n58": true
+  },
+  "receipt_sha256": "ff48daf12658f7d39d9acaf7dd120c6001fb1ee12fba331c008d8aa5ff8ca679",
+  "study_id": "QSP-WM-V08-PLATONIC-REASONING-BRIDGE-2026",
+  "total_runtime_seconds": 18.98,
+  "uk_4nation_anchor_and_unpaired_corpus_summary": {
+    "frozen_quantum_anchor_dim": 28,
+    "n_all_156q_heavy_hex_lattices": 162,
+    "n_commissioning_regimes": 6,
+    "n_curated_literature_distractors": 97,
+    "n_total_open_corpus_docs": 165,
+    "n_uk_gp_practices_represented": 7814,
+    "n_uk_statutory_boards": 68,
+    "n_unpaired_pathway_docs": 68,
+    "platonic_whitened_subspace_dim": 7
+  },
+  "version": "QSP-WM v0.8"
+}

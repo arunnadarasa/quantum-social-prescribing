@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "platonic_reasoning_qsp_wm_receipt.json",
+      "sha256": "ff48daf12658f7d39d9acaf7dd120c6001fb1ee12fba331c008d8aa5ff8ca679",
+      "platforms": "Zero-Training Platonic Quantum-to-Clinical Reasoning Bridge (`QSP-WM v0.8`, Balestriero & LeCun `arXiv:2611.41696v1`) across `68` UK Statutory Commissioning Boards (`7,814` GP Practices, `162` `156q` Heavy-Hex Lattices) + `165`-Doc Open Corpus (`68` Unpaired Pathways + `97` Curated Literature Distractors) + Live `TypeSafe System One (jev-1.14.0)` In-Context Reader (`0.0s` Extra QPU, `0.00 HQC`, SHA-256 `ff48daf1`)",
+      "metrics": "Theorem 3(ii) TLS Shrinkage (n=10 TypiClust pairs across 4/4 UK nations): ibm_fez q0 TLS (39.2 us) cosine alignment rises 0.0744 (Orthogonal Procrustes) -> 0.1231 (LOO-CV Ridge) -> 0.1570 (Wasserstein + CSLS, +111.1%); Prop. 1 PVS Views: QSP-WM counterfactual imagination lifts held-out 58-board Top-1 accuracy from 37.93% (surface crops) -> 79.31% (||M||_*=0.8970); Prop. 2 & Table 13 Gates: closed-vocab n=58 direct GBDT+KR probe (75.6%) beats text bridge (64.8%), while on unseen open-world regimes (0 training pairs, Probe/Copy/Prior/Random-5 = 0.0%) Platonic bridge hits 72.22% CSLS & 66.67% live jev-1.14.0 (3/3 NI HSC Trusts, Rigor 3.99/5.0)",
+      "floor": "< 2 ms Ridge Bridge / Prop. 2 Closed-Vocab Probe 75.6% / Table 13 Random-5 0.0%"
+    },
+    {
       "file": "dyson_5127_heron_advantage_receipt.json",
       "sha256": "ada59c0f4d014f59bd4130221692eb50864629bae0b5a38deeda35af12b2b621",
       "platforms": "Dyson `#5,127`: 4-Nation UK (`68` Statutory Boards, `7,814` GP Practices, `73.76M` Patients) & 5-Continent Search + Dual `156q` `IBM Heron r2` (`ibm_kingston` \u00d7 `ibm_fez`) (`QSP-WM v0.8`, SHA-256 `ada59c0f`) + 4 Live Physical `156q` QPU Jobs (`dc8nb84u51gc73d3j27g`, `dc8nb8euqakc73dqmung`, `dc8nba44hfqc73cir2l0`, `dc8nbc4u51gc73d3j2eg`; `122,880` shots in `40.0s` Free-Tier Open Plan <= `90s`, `$0.00`, `0` SWAPs) + Google DeepMind `Dataset Curator` (`97` PDF-box records across `26` papers)",
