@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "sb_susy_qtda_care_cavities_receipt.json",
+      "sha256": "3d6c06d72483061e3f577326b2423b58a79ecd0777b83d505db82c4d3be7aa7d",
+      "platforms": "Toward Topological Social Prescribing Quantum Advantage (`SB-SUSY-QTDA` Care Cavities): Live Geriatric `OpenFDA` FAERS (`4,298,638` reports, `age 65\u2013105`) + `7,814` `OGL v3.0` UK GP Practices + Quantinuum Platform `v26.2` (`Guppy 1.3`, `[[8,6,2]]` `Iceberg` QED, `Guppy4H2` `QIR`) \u00d7 Serverless `Modal` `eu-west` (`1D MPS` `chi=1..64` & `16,000` `Selene` Shots, `0.0 MB` Local RAM) + Live `0.00 HQC` Nexus `Helios-1E-lite` (`027372af`) + Dual Physical `156q` `IBM Heron r2` (`ibm_kingston` `dcbj2pg6hquc73a965p0` \u00d7 `ibm_fez` `dcbj2po6hquc73a965pg`; `16,384` Zero-SWAP Shots in `8.00s` Open Plan `<= 16.0s`, `$0.00`, SHA-256 `3d6c06d7`)",
+      "metrics": "6q C6 SUSY Bridge (Job 027372af, 0.00 HQC): 9/9 Ind_2(C6) simplices, lambda_min 0.0000 -> 0.4296, [[8,6,2]] Iceberg QED p_2q=0.3% lifts fidelity 94.81% -> 97.97%; 60q Care-Cavity Identical Recovery (611.89 PiB ref, k=19, |S|=96): pre-Keystone ibm_fez 0.5060 & ibm_kingston 0.5906 defeat Lovasz-LP (5.6922), Greedy-MIS (6.7649), 8-replica PT-MCMC (7.2756), Uniform (8.3110), SA (8.4127) & Ripser (OOM) by 9.6x\u201316.6x while tracking Modal 1D MPS chi=64 (0.4130, 0.0 SVD discard -> Tier-1 Toward framing); Keystone Pharmacist SMR + Welfare opens lambda_min to 21.69/21.54 (Sussex 156:156), 22.53/22.09 (Cheshire #5,127), 21.49/21.28 (Mid & South Essex; Hellinger H=0.1249 < 0.1350 certified); 100q (16.000 QiB) Witten Echo: 0.6372 vs 0.6522 (|Delta|=0.0150, OBP truncates at 6/17 slices); live jev-1.14.0 7/7 PASS & Rigor 4.40/5.0",
+      "floor": "< 15 ms Ripser (k\u22643) / 540 ms Planar MPS (\u03c7=4) / 1D MPS \u03c7=64 (0.4130, 0.0 SVD Discard) Disclosed"
+    },
+    {
       "file": "quantinuum_v26_helios_h2_ft_qsp_receipt.json",
       "sha256": "e66302fe5101bbc0e492f0b242fceec60afbc3e87e62964939881d9532e2ad84",
       "platforms": "Toward Fault-Tolerant Trapped-Ion Social Prescribing Utility (`QSP-WM v0.9`): Quantinuum Platform `v26.2` (`Guppy 1.3.0`, `Guppy FT 0.7.2` `[[8,6,2]]` `Iceberg` QED, `Guppy4H2` `hugr-qir 0.4.1`, `tket 0.15.18` `KAK`/`TODD`, `Tierkreis 3.2.0`, `ResultVersions.RAW`) \u00d7 Serverless `Modal` `eu-west` Python 3.12 `Selene` (`0.0 MB` Local Mac RAM, `24,000` Air-Gapped Shots) + 3 Live `0.00 HQC` Quantinuum Nexus Jobs (`388c572f`, `7f48c022`, `1dd1d0c9`; SHA-256 `e66302fe`)",

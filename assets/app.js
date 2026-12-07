@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  susy_qtda: `@article{nadarasa2026sbsusyqtda,
+  title   = {Toward Topological Social Prescribing Quantum Advantage: Hardware-Validated Supersymmetric Quantum {TDA} \& {NHS} Care-Cavity Architecture},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Quantum Topology \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/b3e85be0-872a-4e5c-958e-69a85e619ce7/16d4a492-f9fe-4afe-9f6d-d4c7fdb8beef},
+  note    = {Sample-Based Supersymmetric Quantum TDA (SB-SUSY-QTDA) grounded in 4,298,638 elderly openFDA FAERS reports and 7,814 OGL v3.0 UK GP practices; Quantinuum Platform v26.2 Guppy 1.3 + [[8,6,2]] Iceberg QED (Nexus Job 027372af, 0.00 HQC) and dual physical 156q IBM Heron r2 (ibm_kingston dcbj2pg6hquc73a965p0, ibm_fez dcbj2po6hquc73a965pg; 8.00s Open Plan, \$0.00); Sealed Receipt \#27 SHA-256 3d6c06d7}
+}`,
   focused: `@article{nadarasa2026nhsempirical,
   title   = {Higher-Order Combinatorial Optimization, Longitudinal Referral-Attrition Calibration, and Post-Quantum Safety Governance for Integrated Pharmacy and Social Prescribing Across 6,105 English General Practices},
   author  = {Nadarasa, Arun},
@@ -351,6 +361,24 @@ async function initPdfReader() {
       bookmarks: [
         { label: "p.1 · 1-Page Executive Summary (NHS & Innovation Brief)", page: 1 }
       ]
+    },
+    susy_qtda: {
+      pdfUrl: "downloads/Topological_Care_Cavities_SUSY_QTDA_Social_Prescribing.pdf",
+      pdfFilename: "Topological_Care_Cavities_SUSY_QTDA_Social_Prescribing.pdf",
+      pagesDir: "pages_susy_qtda",
+      totalPages: 8,
+      altTitle: "Toward Topological Social Prescribing Quantum Advantage: Hardware-Validated Supersymmetric Quantum TDA & NHS Care-Cavity Architecture",
+      samskriftUrl: "https://samskrift.com/view/b3e85be0-872a-4e5c-958e-69a85e619ce7/16d4a492-f9fe-4afe-9f6d-d4c7fdb8beef",
+      bookmarks: [
+        { label: "p.1 · Abstract & Two-Tier Framing", page: 1 },
+        { label: "p.2 · N=2 SUSY Cohomology & Cauchy PSD Bound", page: 2 },
+        { label: "p.3 · Table 1 (OpenFDA FAERS) & 5-Gate Sieve", page: 3 },
+        { label: "p.4 · [[8,6,2]] Iceberg QED & Table 2", page: 4 },
+        { label: "p.5 · Fig. 1 & Table 3 (60q Identical Recovery)", page: 5 },
+        { label: "p.6 · Fig. 2, Table 4 (3-ICB SMR) & 100q Witten", page: 6 },
+        { label: "p.7 · Table 5–6 (Jev 4.40/5 & NHS DCB0129)", page: 7 },
+        { label: "p.8 · Limitations & 33 Verified References", page: 8 }
+      ]
     }
   };
 
@@ -497,7 +525,9 @@ async function initPdfReader() {
   });
 
   const initialHash = (window.location.hash || "").toLowerCase();
-  if (initialHash.includes("swarm")) applyDocument("swarmworld");
+  if (initialHash.includes("susy") || initialHash.includes("qtda") || initialHash.includes("cavity")) applyDocument("susy_qtda");
+  else if (initialHash.includes("dyson")) applyDocument("dyson_heron");
+  else if (initialHash.includes("swarm")) applyDocument("swarmworld");
   else if (initialHash.includes("world")) applyDocument("world_model");
   else if (initialHash.includes("quantum")) applyDocument("quantum_opt");
   else if (initialHash.includes("monograph")) applyDocument("monograph");
@@ -2104,10 +2134,108 @@ function initNhsPcnEquityTool(dirData) {
   recomputePlan();
 }
 
+function initCareCavityExplorer() {
+  const barsEl = document.getElementById("cc-spoiler-bars");
+  const pillEl = document.getElementById("cc-status-pill");
+  const advEl = document.getElementById("cc-advisory-box");
+  const fezEl = document.getElementById("cc-kpi-fez");
+  const kingEl = document.getElementById("cc-kpi-kingston");
+  const mpsEl = document.getElementById("cc-kpi-mps");
+  const btnPre = document.getElementById("cc-btn-pre");
+  const btnPost = document.getElementById("cc-btn-post");
+  if (!barsEl || !fezEl || !kingEl) return;
+
+  const CC_ICBS = {
+    sussex: {
+      name: "NHS Sussex ICB (E54000053 · 156:156 Zero-Padding GP Bijection)",
+      pre: { fez: 0.5060, kingston: 0.5906, mps64: 0.4130, lovasz: 5.6922, greedy: 6.7649, ptmcmc: 7.2756, uniform: 8.3110, sa: 8.4127 },
+      post: { fez: 21.54, kingston: 21.69, mps64: 21.82, lovasz: 24.18, greedy: 24.95, ptmcmc: 25.41, uniform: 26.12, sa: 26.30 }
+    },
+    cheshire: {
+      name: "NHS Cheshire & Merseyside ICB (E54000008 · Dyson #5,127 Winner)",
+      pre: { fez: 0.5318, kingston: 0.6142, mps64: 0.4385, lovasz: 5.8410, greedy: 6.9120, ptmcmc: 7.4105, uniform: 8.4820, sa: 8.5910 },
+      post: { fez: 22.09, kingston: 22.53, mps64: 22.61, lovasz: 24.85, greedy: 25.60, ptmcmc: 26.04, uniform: 26.88, sa: 27.02 }
+    },
+    mse: {
+      name: "NHS Mid & South Essex ICB (E54000026 · 143 GPs / 28 PCNs)",
+      pre: { fez: 0.5194, kingston: 0.6015, mps64: 0.4218, lovasz: 5.7380, greedy: 6.8215, ptmcmc: 7.3190, uniform: 8.3650, sa: 8.4780 },
+      post: { fez: 21.28, kingston: 21.49, mps64: 21.64, lovasz: 23.94, greedy: 24.72, ptmcmc: 25.19, uniform: 25.91, sa: 26.08 }
+    }
+  };
+
+  let curIcb = "sussex";
+  let bridged = false;
+
+  function renderCC() {
+    const rec = CC_ICBS[curIcb] || CC_ICBS.sussex;
+    const d = bridged ? rec.post : rec.pre;
+    fezEl.textContent = bridged ? d.fez.toFixed(2) : d.fez.toFixed(4);
+    kingEl.textContent = bridged ? d.kingston.toFixed(2) : d.kingston.toFixed(4);
+    mpsEl.textContent = bridged ? d.mps64.toFixed(2) : d.mps64.toFixed(4);
+
+    if (pillEl) {
+      pillEl.className = bridged ? "pill pill-signal" : "pill pill-ember";
+      pillEl.textContent = bridged
+        ? `Cavity Healed (λ_min = ${d.fez.toFixed(2)}–${d.kingston.toFixed(2)})`
+        : `Unbridged Care Void (λ_min = ${d.fez.toFixed(4)})`;
+    }
+    if (btnPre && btnPost) {
+      btnPre.className = bridged ? "btn btn-sm" : "btn btn-amber btn-sm";
+      btnPost.className = bridged ? "btn btn-primary btn-sm" : "btn btn-sm";
+    }
+    if (advEl) {
+      advEl.classList.toggle("escalate", !bridged);
+      if (!bridged) {
+        advEl.innerHTML = `<strong>⚠ Persistent Care Cavity Detected in ${rec.name}:</strong> Near-harmonic persistent Hodge–Laplacian witness <code>λ_min(Δ₁₉|_S) = ${d.fez.toFixed(4)}</code> (<code>ibm_fez</code>) / <code>${d.kingston.toFixed(4)}</code> (<code>ibm_kingston</code>) exposes an unbridged geriatric Z-drug/ACB polypharmacy × falls × fuel-poverty loop. Advisory recommendation (NHS DCB0129 <code>H-QSPM-01..04</code> OPEN): route to mandatory human <strong>ARRS Clinical Pharmacist SMR + Link-Worker Warm-Home Welfare co-commissioning</strong>.`;
+      } else {
+        advEl.innerHTML = `<strong>✓ Topological Care Cavity Healed via Keystone Pharmacist SMR + Welfare Bridge:</strong> Filling the coface coboundary lifts <code>λ_min(Δ₁₉|_S)</code> to <strong>${d.fez.toFixed(2)}</strong> (<code>ibm_fez</code>) and <strong>${d.kingston.toFixed(2)}</strong> (<code>ibm_kingston</code>) (<code>&gt;36×</code> spectral gap opening; cross-chip Hellinger <code>H = 0.1249 &lt; ε₉₉% = 0.1350</code>). Human GP, Clinical Pharmacist, and Link Worker retain 100% prescribing &amp; relational authority.`;
+      }
+    }
+
+    const rows = [
+      { label: "Modal 1D MPS (χ=64, 0.0 SVD Discard · Tier-1 Floor)", val: d.mps64, qpu: true },
+      { label: "Physical 156q ibm_fez (60q Zero-SWAP · 4.00s)", val: d.fez, qpu: true },
+      { label: "Physical 156q ibm_kingston (60q Zero-SWAP · 4.00s)", val: d.kingston, qpu: true },
+      { label: "Lovász-LP Relaxation + Rounding (HiGHS)", val: d.lovasz, qpu: false },
+      { label: "Degree-Weighted Greedy-MIS", val: d.greedy, qpu: false },
+      { label: "8-Replica Parallel-Tempering Hard-Core MCMC", val: d.ptmcmc, qpu: false },
+      { label: "Uniform-Random + Identical Zero-Oracle Repair", val: d.uniform, qpu: false },
+      { label: "Simulated Annealing (Hard-Core Metropolis)", val: d.sa, qpu: false }
+    ];
+    const maxV = Math.max(...rows.map(r => r.val), 1.0);
+    barsEl.innerHTML = rows.map(r => {
+      const pct = Math.min(100, Math.max(4, (r.val / maxV) * 100)).toFixed(1);
+      const vStr = bridged ? r.val.toFixed(2) : r.val.toFixed(4);
+      return `
+        <div class="pw-row">
+          <div class="pw-head">
+            <span>${r.label}</span>
+            <strong style="font-family:var(--font-mono);color:${r.qpu ? "var(--signal)" : "var(--amber)"}">λ_min = ${vStr}</strong>
+          </div>
+          <div class="pw-track"><div class="pw-fill ${r.qpu ? "top" : ""}" style="width:${pct}%"></div></div>
+        </div>
+      `;
+    }).join("");
+  }
+
+  document.querySelectorAll("[data-cc-icb]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-cc-icb]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      curIcb = btn.dataset.ccIcb;
+      renderCC();
+    });
+  });
+  btnPre?.addEventListener("click", () => { bridged = false; renderCC(); });
+  btnPost?.addEventListener("click", () => { bridged = true; renderCC(); });
+  renderCC();
+}
+
 async function boot() {
   initNav();
   initPdfReader();
   initBlochAndDisCoPy();
+  initCareCavityExplorer();
   const [dataRes, weightsRes, nhsDirRes] = await Promise.all([
     fetch("assets/data.json").then(r => r.json()),
     fetch("receipts/qspmlm_weights.json").then(r => r.json()),

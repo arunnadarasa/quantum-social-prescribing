@@ -40,6 +40,8 @@ Live GitHub Pages site: **https://arunnadarasa.github.io/quantum-social-prescrib
 ## External Cloud Links
 
 - **Free NHS PCN Core20 Equity Tool (Live Browser):** https://arunnadarasa.github.io/quantum-social-prescribing/#pcn-tool
+- **Samskrift Topological Care-Cavity Study (`SB-SUSY-QTDA` · 8 Pages):** https://samskrift.com/view/b3e85be0-872a-4e5c-958e-69a85e619ce7/16d4a492-f9fe-4afe-9f6d-d4c7fdb8beef
+- **Samskrift Dyson `#5,127` Dual-Heron Study (`QSP-WM v0.8` · 9 Pages):** https://samskrift.com/view/c13e0ffc-c902-4bb6-bca4-b755e20fff2c/9fdc9ad8-0eab-4488-92a8-c998292cc8e2
 - **Samskrift Focused Empirical NHS Paper (8 Pages):** https://samskrift.com/view/e6628414-9373-4a34-accd-cc8b6d46e0ce/7c7a2c96-238a-4e05-9d8d-230d04da8440
 - **Samskrift Focused Quantum Optimization Note (6 Pages):** https://samskrift.com/view/b2cef0ea-fbe0-4df7-8546-92b62c7498b3/6631fd61-d667-4328-a798-55b12b7a57fd
 - **Samskrift Social Prescribing SwarmWorld Paper (`SP-SwarmWorld v0.2` · 8 Pages):** https://samskrift.com/view/f13f8ee0-6355-466a-9259-4de72f18f499/b1fb1545-2a95-4aaa-96d8-210726b7ff92
