@@ -277,11 +277,11 @@ async function initPdfReader() {
       pdfUrl: "downloads/Quantum_Social_Prescribing_World_Model.pdf",
       pdfFilename: "Quantum_Social_Prescribing_World_Model.pdf",
       pagesDir: "pages_world_model",
-      totalPages: 19,
-      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.8 · Physical 156q IBM Heron r2 & Platonic Reasoning)",
+      totalPages: 21,
+      altTitle: "Counterfactual Quantum Social Prescribing World Model (QSP-WM v0.9 · Quantinuum v26.2 Iceberg FT, Physical 156q IBM Heron r2 & Platonic Reasoning)",
       samskriftUrl: "https://samskrift.com/view/828fbe1b-e53c-43ef-bbe2-81d0024deea8/e0639112-27a8-457f-9268-1cfc9e1bc14a",
       bookmarks: [
-        { label: "p.1 · Abstract (v0.1–v0.8)", page: 1 },
+        { label: "p.1 · Abstract (v0.1–v0.9)", page: 1 },
         { label: "p.2 · Gate G4 Floors & Layer 1 Jev", page: 2 },
         { label: "p.3 · Layer 2 HUGR, Prop. 1 & Fig. 1", page: 3 },
         { label: "p.5 · Sec. 3 (v0.2 MLE) & Fig. 2", page: 5 },
@@ -291,8 +291,9 @@ async function initPdfReader() {
         { label: "p.13 · Sec. 7 (v0.6 Pictorial ZX & Sure-Box)", page: 13 },
         { label: "p.14 · Sec. 8 (v0.7 Physical 156q Heron r2)", page: 14 },
         { label: "p.16 · Sec. 9 (v0.8 Platonic Bridge) & Table 10", page: 16 },
-        { label: "p.17 · Fig. 8 (Platonic Bridge) & Sec. 11 Audit", page: 17 },
-        { label: "p.19 · FinOps, Ack & 42 Verified Refs", page: 19 }
+        { label: "p.17 · Sec. 10 (v0.9 Quantinuum v26.2 Iceberg FT)", page: 17 },
+        { label: "p.18 · Fig. 9 & Table 11 (v26.2 × Modal Selene)", page: 18 },
+        { label: "p.21 · FinOps, Ack & 46 Verified Refs", page: 21 }
       ]
     },
     swarmworld: {
