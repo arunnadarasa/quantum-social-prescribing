@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  nonplanar_helios: `@article{nadarasa2026nonplanarhelios,
+  title   = {Toward Non-Planar Social Prescribing Quantum Advantage: All-to-All Trapped-Ion vs. Planar Heavy-Hex Crossover, 18-to-72 Logical {Iceberg} {QED} \& Tensor-Network Boundaries},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Quantum Architecture \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/714a7238-db87-4315-820c-c0254aff8509/feaa1c93-e258-46c3-bf14-afd44938d1c2},
+  note    = {Planar 156q heavy-hex treewidth proof (tw=4) vs non-planar Cross-ICB expanders (tw=8..25); 4 live 0.00 HQC Quantinuum Nexus jobs (e5e4b3db, dbcc0cd7, 9e3e6407, 1c1bc7a9), 8.00s dual physical 156q IBM Heron r2 (dcbrnu4aia7s73etfv00, dcbrnua47qes73bn89m0; OpenQASM 3 bridge vs SABRE SWAPs & 84q 0-SWAP), Modal MPS-256, and pre-compiled 12x[[8,6,2]] 72-logical / 98-ion Helios-1 HUGRs (c54c1404); Sealed Receipt \#28 SHA-256 67957cff}
+}`,
   susy_qtda: `@article{nadarasa2026sbsusyqtda,
   title   = {Toward Topological Social Prescribing Quantum Advantage: Hardware-Validated Supersymmetric Quantum {TDA} \& {NHS} Care-Cavity Architecture},
   author  = {Nadarasa, Arun},
@@ -379,6 +389,24 @@ async function initPdfReader() {
         { label: "p.7 · Table 5–6 (Jev 4.40/5 & NHS DCB0129)", page: 7 },
         { label: "p.8 · Limitations & 33 Verified References", page: 8 }
       ]
+    },
+    nonplanar_helios: {
+      pdfUrl: "downloads/NonPlanar_Expander_Helios_Heron_SUSY_QTDA_Crossover.pdf",
+      pdfFilename: "NonPlanar_Expander_Helios_Heron_SUSY_QTDA_Crossover.pdf",
+      pagesDir: "pages_nonplanar_helios",
+      totalPages: 8,
+      altTitle: "Toward Non-Planar Social Prescribing Quantum Advantage: All-to-All Trapped-Ion vs. Planar Heavy-Hex Crossover, 18-to-72 Logical Iceberg QED & Tensor-Network Boundaries",
+      samskriftUrl: "https://samskrift.com/view/714a7238-db87-4315-820c-c0254aff8509/feaa1c93-e258-46c3-bf14-afd44938d1c2",
+      bookmarks: [
+        { label: "p.1 · Abstract & Hardware Crossover", page: 1 },
+        { label: "p.2 · Table 1 (tw=4 vs tw=8..25) & Multi-Block Iceberg Eq. 1", page: 2 },
+        { label: "p.3 · Fig. 1 (4-Panel Crossover) & QASM3 Bridge", page: 3 },
+        { label: "p.4 · Tables 2–3 (18q Nexus & 24q Heron Crossover)", page: 4 },
+        { label: "p.5 · Table 4 (84q Heron vs MPS-256 & OBP)", page: 5 },
+        { label: "p.6 · Fig. 2, Table 5 (98-Ion Helios-1 HUGRs) & Table 6 (DCB0129)", page: 6 },
+        { label: "p.7 · References (Part I)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (35 Refs)", page: 8 }
+      ]
     }
   };
 
@@ -525,7 +553,8 @@ async function initPdfReader() {
   });
 
   const initialHash = (window.location.hash || "").toLowerCase();
-  if (initialHash.includes("susy") || initialHash.includes("qtda") || initialHash.includes("cavity")) applyDocument("susy_qtda");
+  if (initialHash.includes("nonplanar") || initialHash.includes("crossover") || initialHash.includes("helios")) applyDocument("nonplanar_helios");
+  else if (initialHash.includes("susy") || initialHash.includes("qtda") || initialHash.includes("cavity")) applyDocument("susy_qtda");
   else if (initialHash.includes("dyson")) applyDocument("dyson_heron");
   else if (initialHash.includes("swarm")) applyDocument("swarmworld");
   else if (initialHash.includes("world")) applyDocument("world_model");
@@ -2231,11 +2260,50 @@ function initCareCavityExplorer() {
   renderCC();
 }
 
+function initNonPlanarCrossoverExplorer() {
+  const twEl = document.getElementById("np-kpi-tw");
+  const gatesEl = document.getElementById("np-kpi-gates");
+  const survEl = document.getElementById("np-kpi-surv");
+  const iceEl = document.getElementById("np-kpi-ice");
+  const pillEl = document.getElementById("np-zone-pill");
+  const advEl = document.getElementById("np-advisory-box");
+  if (!twEl || !gatesEl) return;
+
+  const NP_LADDER = {
+    "18": { tw: 8, cut: 16, hel2q: 404, herCz: 1338, ratio: "3.31×", sHel: "72.4%", sHer: "5.3%", ice: "3×[[8,6,2]] = 26q", pill: "18q (tw=8 · Live Nexus e5e4b3db & dbcc0cd7)", note: "<strong>Live Hosted 0.00 HQC Nexus Completed:</strong> <code>Helios-1E-lite</code> (Job <code>e5e4b3db</code>) heals <code>λ_min = 0.0067 → 0.8978</code> (<code>134×</code>), replicated by <code>H2-Emulator</code> (Job <code>dbcc0cd7</code>, <code>0.0069</code>), plus live <code>2×[[8,6,2]]</code> <code>12L/18P</code> <code>Iceberg</code> QED (Job <code>9e3e6407</code>, <code>0.0087</code>)." },
+    "24": { tw: 12, cut: 20, hel2q: 546, herCz: 2290, ratio: "4.19×", sHel: "64.6%", sHer: "0.6%", ice: "4×[[8,6,2]] = 34q", pill: "24q (tw=12 · Dual Heron r2 + Exact SV Live)", note: "<strong>Live Dual 156q IBM Heron r2 Crossover (Jobs <code>dcbrnu4aia7s73etfv00</code> / <code>dcbrnua47qes73bn89m0</code>, 8.00s):</strong> Dynamic <code>OpenQASM 3</code> mid-circuit measurement teleportation (<code>51 CZ</code> + <code>12 if_else</code>, <code>λ_min = 0.0105 / 0.0108</code>) beats <code>1,053-CZ SABRE</code> unitary SWAPs (<code>0.0156 / 0.0138</code>), while <code>0</code>-SWAP $^{137}\text{Ba}^+$ reaches <code>0.0095</code> (exact 24q SV <code>0.0094</code>, Fiedler $S_{\mathrm{vN}} = 3.4868$ bits)." },
+    "36": { tw: 15, cut: 30, hel2q: 819, herCz: 4041, ratio: "4.93×", sHel: "51.9%", sHer: "0.01%", ice: "6×[[8,6,2]] = 50q", pill: "36q (tw=15 · Projected MPS χ ≥ 32,768)", note: "<strong>Beyond L3 Statevector Cache:</strong> Fiedler 1D bipartition cut reaches <code>30</code> edges (<code>1.15 TiB</code> projected exact MPS tensor), while planar heavy-hex <code>SABRE</code> inflates 2Q gates <code>4.93×</code> to <code>4,041 CZ</code>s." },
+    "48": { tw: 20, cut: 27, hel2q: 1092, herCz: 6168, ratio: "5.65×", sHel: "41.7%", sHer: "<0.01%", ice: "8×[[8,6,2]] = 66q", pill: "48q (tw=20 · Pre-Compiled 66-Ion Iceberg HUGR)", note: "<strong>Day-1 Physical Helios-1 HUGR Pre-Compiled (0.00 HQC):</strong> Both unencoded <code>48q</code> (<code>SHA-256: 7c4ddef9…</code>) and <code>8×[[8,6,2]]</code> (<code>48</code> logical qubits on <code>66/98</code> $^{137}\text{Ba}^+$ ions + ternary <code>measure_leaked</code> <code>H-QSPM-01</code> abort, <code>SHA-256: c2ab32e7…</code>) are compiled and ready." },
+    "72": { tw: 22, cut: 27, hel2q: 1638, herCz: 9733, ratio: "5.94×", sHel: "27.0%", sHer: "<0.01%", ice: "12×[[8,6,2]] = 98/98q", pill: "72q (tw=22 · 100% of 98-Ion Physical Helios-1!)", note: "<strong>100.0% Saturation of 98-Ion Physical Quantinuum Helios-1:</strong> <code>12×[[8,6,2]]</code> + <code>2</code> shared resettable ancillas = <strong>72 non-planar logical qubits on 98/98 physical $^{137}\text{Ba}^+$ ions</strong> (compiled <code>HUGR</code> <code>198,114 B</code>, <code>866</code> 2Q gates, <code>SHA-256: c54c1404…</code>, verified by <code>Tierkreis 3.2.0</code> DAG <code>01a25493</code>)." },
+    "96": { tw: 25, cut: 27, hel2q: 2184, herCz: 12470, ratio: "5.71×", sHel: "17.4%", sHer: "<0.01%", ice: "Unenc. 96/98q (16×=130q)", pill: "96q (tw=25 · 98% Unencoded Helios-1 Capacity)", note: "<strong>Maximum Unencoded 96q Non-Planar Cross-ICB Expander:</strong> Compiled <code>265,040 B</code> <code>Guppy 1.3 HUGR</code> (<code>SHA-256: 3494853d…</code>, <code>1,128</code> 2Q gates, <code>0 SWAPs</code> vs. <code>12,470 SABRE CZ</code>s on planar heavy-hex); NHS DCB0129 hazards <code>H-QSPM-01..04</code> remain OPEN." }
+  };
+
+  function renderNP(key) {
+    const r = NP_LADDER[key] || NP_LADDER["24"];
+    twEl.textContent = `tw = ${r.tw} (cut ${r.cut})`;
+    gatesEl.textContent = `${r.hel2q.toLocaleString()} vs ${r.herCz.toLocaleString()} (${r.ratio})`;
+    survEl.textContent = `${r.sHel} vs ${r.sHer}`;
+    iceEl.textContent = r.ice;
+    if (pillEl) pillEl.textContent = r.pill;
+    if (advEl) advEl.innerHTML = r.note;
+  }
+
+  document.querySelectorAll("[data-np-n]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-np-n]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderNP(btn.dataset.npN);
+    });
+  });
+  renderNP("24");
+}
+
 async function boot() {
   initNav();
   initPdfReader();
   initBlochAndDisCoPy();
   initCareCavityExplorer();
+  initNonPlanarCrossoverExplorer();
   const [dataRes, weightsRes, nhsDirRes] = await Promise.all([
     fetch("assets/data.json").then(r => r.json()),
     fetch("receipts/qspmlm_weights.json").then(r => r.json()),

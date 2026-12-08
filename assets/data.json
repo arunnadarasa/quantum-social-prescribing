@@ -1988,6 +1988,13 @@
   },
   "receipts_summary": [
     {
+      "file": "nonplanar_expander_helios_heron_crossover_receipt.json",
+      "sha256": "67957cffe94a9ff188b68d810acd1bdcb3c03cff911970010db21d4c393a2840",
+      "platforms": "Toward Non-Planar Social Prescribing Quantum Advantage (`Helios` vs. `Heron r2` Crossover & `12\u201372` Logical `[[8,6,2]]` `Iceberg` QED): Air-Gapped Serverless `Modal` `eu-west` (`Guppy 1.3 -> HUGR`, `Guppy4H2 -> QIR` `613dbad1`, `Tierkreis 3.2.0` DAG `01a25493`, `6,144` `Selene` Shots, Exact `24q` SV & Spectral-Fiedler `1D MPS` `chi=4..256`) + 4 Live `0.00 HQC` Quantinuum Nexus Jobs (`Helios-1E-lite` `e5e4b3db`, `1c1bc7a9`, `9e3e6407` & `H2-Emulator` `dbcc0cd7`) + Dual Physical `156q` `IBM Heron r2` (`ibm_kingston` `dcbrnu4aia7s73etfv00` \u00d7 `ibm_fez` `dcbrnua47qes73bn89m0`; `16,384` Shots in `8.00s` Open Plan `<= 12.0s`, `$0.00`, SHA-256 `67957cff`)",
+      "metrics": "Planar vs Non-Planar Treewidth Separation: Full 156q heavy-hex tw=4 (84q cut=6) vs 4-regular Cross-ICB expanders tw=8..25 (cut 16..30, 3.31x\u20136.22x SABRE CZ inflation); Live 18q (tw=8, 0 SWAPs): Helios-1E-lite 0.0067 -> 0.8978 (134x SMR healing) vs H2-Emulator 0.0069, live 2x[[8,6,2]] 12-logical Iceberg 0.0087 (retains 43/64, beats unencoded at p_2q=0.1%: 0.006895 vs 0.007092); Matched 24q (tw=12, Fiedler S_vN=3.4868b, 5.72x higher chi=256 SVD discard than 84q planar): OpenQASM 3 measurement bridge (51 CZ + 12 if_else, 0.0105/0.0108) beats 1,053-CZ SABRE SWAPs (0.0156/0.0138), 2D BP-TNS (0.0152) & PT-MCMC (0.0228), while 0-SWAP Ba-137 reaches 0.0095 (exact 24q SV 0.0094); 84q 0-SWAP Dual Heron r2: 0.7872 -> 25.65 / 0.8663 -> 26.25 (H=0.0997 < 0.1350); Day-1 Helios-1 HUGRs compiled up to 12x[[8,6,2]] (72L / 98P = 100% ions, c54c1404); live jev-1.14.0 7/7 PASS & Rigor 4.07/5.0",
+      "floor": "Exact 24q SV (0.0094) & Modal MPS \u03c7=256 (0.0097, SVD Disc. 10.51 vs 1.84 on 84q) Disclosed"
+    },
+    {
       "file": "sb_susy_qtda_care_cavities_receipt.json",
       "sha256": "3d6c06d72483061e3f577326b2423b58a79ecd0777b83d505db82c4d3be7aa7d",
       "platforms": "Toward Topological Social Prescribing Quantum Advantage (`SB-SUSY-QTDA` Care Cavities): Live Geriatric `OpenFDA` FAERS (`4,298,638` reports, `age 65\u2013105`) + `7,814` `OGL v3.0` UK GP Practices + Quantinuum Platform `v26.2` (`Guppy 1.3`, `[[8,6,2]]` `Iceberg` QED, `Guppy4H2` `QIR`) \u00d7 Serverless `Modal` `eu-west` (`1D MPS` `chi=1..64` & `16,000` `Selene` Shots, `0.0 MB` Local RAM) + Live `0.00 HQC` Nexus `Helios-1E-lite` (`027372af`) + Dual Physical `156q` `IBM Heron r2` (`ibm_kingston` `dcbj2pg6hquc73a965p0` \u00d7 `ibm_fez` `dcbj2po6hquc73a965pg`; `16,384` Zero-SWAP Shots in `8.00s` Open Plan `<= 16.0s`, `$0.00`, SHA-256 `3d6c06d7`)",

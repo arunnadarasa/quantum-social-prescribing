@@ -1,0 +1,1619 @@
+{
+  "clinical_safety_and_governance": {
+    "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows.",
+    "dcb0129_open_hazards": [
+      "H-QSPM-01",
+      "H-QSPM-02",
+      "H-QSPM-03",
+      "H-QSPM-04"
+    ],
+    "human_clinician_and_link_worker_authority_mandatory": true,
+    "non_commercial_open_science_mandate": true,
+    "openfda_geriatric_faers_reports_grounded": 4298638,
+    "patient_identifiable_records": 0,
+    "uk_cross_border_anchor_boards": 6,
+    "uk_gp_practices_grounded_ogl_v3": 7814
+  },
+  "day1_helios1_98q_precompiled_manifest": [
+    {
+      "compile_wall_ms": 24161.5,
+      "description": "All-to-all 48q Non-Planar 4-Regular Cross-ICB Expander (tw=20, 0 SWAPs)",
+      "helios1_98q_ion_utilization_pct": 48.98,
+      "helios_platform_config": {
+        "enable_dd": true,
+        "leakage_repump": true,
+        "squash_rxys": true
+      },
+      "hugr_bytes": 141970,
+      "hugr_sha256": "7c4ddef99cd262c66e2fe1c34d78ae49f1c75d551718b12f300307db6a6bedb5",
+      "n_logical_qubits": 48,
+      "n_physical_ba137_ions": 48,
+      "one_qubit_gates": 1132,
+      "tag": "unencoded_48q_tw20",
+      "ternary_measure_leaked_h_qspm_01": false,
+      "total_hugr_nodes": 13012,
+      "two_qubit_gates": 564
+    },
+    {
+      "compile_wall_ms": 54056.17,
+      "description": "All-to-all 72q Non-Planar 4-Regular Cross-ICB Expander (tw=22, 0 SWAPs)",
+      "helios1_98q_ion_utilization_pct": 73.47,
+      "helios_platform_config": {
+        "enable_dd": true,
+        "leakage_repump": true,
+        "squash_rxys": true
+      },
+      "hugr_bytes": 201371,
+      "hugr_sha256": "07298959a8b04e6ee80c542ebda3a5a35147ef4a22ce7229f7a399d839d1c371",
+      "n_logical_qubits": 72,
+      "n_physical_ba137_ions": 72,
+      "one_qubit_gates": 1698,
+      "tag": "unencoded_72q_tw22",
+      "ternary_measure_leaked_h_qspm_01": false,
+      "total_hugr_nodes": 19436,
+      "two_qubit_gates": 846
+    },
+    {
+      "compile_wall_ms": 58621.34,
+      "description": "All-to-all 96q Non-Planar 4-Regular Cross-ICB Expander (tw=25, 0 SWAPs)",
+      "helios1_98q_ion_utilization_pct": 97.96,
+      "helios_platform_config": {
+        "enable_dd": true,
+        "leakage_repump": true,
+        "squash_rxys": true
+      },
+      "hugr_bytes": 265040,
+      "hugr_sha256": "3494853da0c116b7cad2ca3a869c8f689b6eb67a2b8ebf7c194ebaeb76c434bd",
+      "n_logical_qubits": 96,
+      "n_physical_ba137_ions": 96,
+      "one_qubit_gates": 2264,
+      "tag": "unencoded_96q_tw25",
+      "ternary_measure_leaked_h_qspm_01": false,
+      "total_hugr_nodes": 25860,
+      "two_qubit_gates": 1128
+    },
+    {
+      "compile_wall_ms": 17250.15,
+      "description": "8 x [[8,6,2]] Iceberg QED (48 non-planar logical qubits on 66/98 Ba-137 ions + ternary measure_leaked H-QSPM-01)",
+      "helios1_98q_ion_utilization_pct": 67.35,
+      "helios_platform_config": {
+        "enable_dd": true,
+        "leakage_repump": true,
+        "squash_rxys": true
+      },
+      "hugr_bytes": 141489,
+      "hugr_sha256": "c2ab32e7bb4a4ab15434f2abc869c6d9b76112e5708ef483f0d99a31ffea5d1a",
+      "n_logical_qubits": 48,
+      "n_physical_ba137_ions": 66,
+      "one_qubit_gates": 324,
+      "tag": "iceberg_8x8_6_2_48logical_66ions",
+      "ternary_measure_leaked_h_qspm_01": true,
+      "total_hugr_nodes": 10055,
+      "two_qubit_gates": 580
+    },
+    {
+      "compile_wall_ms": 24155.24,
+      "description": "12 x [[8,6,2]] Iceberg QED (72 non-planar logical qubits on 98/98 Ba-137 ions + ternary measure_leaked H-QSPM-01)",
+      "helios1_98q_ion_utilization_pct": 100.0,
+      "helios_platform_config": {
+        "enable_dd": true,
+        "leakage_repump": true,
+        "squash_rxys": true
+      },
+      "hugr_bytes": 198114,
+      "hugr_sha256": "c54c1404e668415c647e5d6a3108b124a06a708afe21e9d2aaf33744b22acaae",
+      "n_logical_qubits": 72,
+      "n_physical_ba137_ions": 98,
+      "one_qubit_gates": 480,
+      "tag": "iceberg_12x8_6_2_72logical_98ions",
+      "ternary_measure_leaked_h_qspm_01": true,
+      "total_hugr_nodes": 14861,
+      "two_qubit_gates": 866
+    }
+  ],
+  "dual_architecture_24q_nonplanar_crossover": {
+    "classical_spoilers": {
+      "2d_loopy_bp_tns": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.01523163,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 250,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.04834,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 659
+      },
+      "greedy_mis": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.02448411,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 206,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 1.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 836
+      },
+      "lovasz_lp_rounding": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.01947184,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 268,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 628
+      },
+      "parallel_tempering_mcmc": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.02279369,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 296,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.861816,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 195
+      },
+      "simulated_annealing": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.02422373,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 184,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.404785,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 393
+      },
+      "uniform_random": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.02296694,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 232,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 590
+      }
+    },
+    "exact_24q_fiedler_half_svn_bits": 3.486841,
+    "guppy_vs_qiskit_24q_z_expectation_mae": 0.015538,
+    "helios_ba137_24q_zero_swap_physical_noise_pre": {
+      "circuit_survival_probability": 0.78279,
+      "lowest_rayleigh_ritz_eigenvalue": 0.00947296,
+      "n_raw_shots": 2048,
+      "noise_model_parameters": {
+        "native_1q_gates": 480,
+        "native_2q_gates_zero_swap": 282,
+        "p_1q_ba137": 4e-05,
+        "p_2q_ba137": 0.0008,
+        "p_meas_ba137": 0.0008
+      },
+      "off_diagonal_1hop_couplings": 502,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.355469,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 477
+    },
+    "heron_ibm_fez_24q_openqasm3_bridge": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.01083144,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 544,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.015625,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 257
+    },
+    "heron_ibm_fez_24q_sabre_swap": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.01378337,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 336,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.001465,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 625
+    },
+    "heron_ibm_kingston_24q_openqasm3_bridge": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.0105212,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 502,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.011719,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 279
+    },
+    "heron_ibm_kingston_24q_sabre_swap": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.0155777,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 290,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.003418,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 622
+    },
+    "heron_isa_telemetry": {
+      "ibm_fez": {
+        "estimated_qpu_seconds": 4.32,
+        "pubs": [
+          {
+            "depth_2q": 341,
+            "depth_total": 935,
+            "label": "pub0_24q_nonplanar_sabre_swap",
+            "ops": {
+              "cz": 1053,
+              "measure": 24,
+              "rz": 1081,
+              "sx": 2208,
+              "x": 67
+            }
+          },
+          {
+            "depth_2q": 3,
+            "depth_total": 19,
+            "label": "pub1_24q_nonplanar_openqasm3_bridge_48q",
+            "ops": {
+              "cz": 51,
+              "if_else": 12,
+              "measure": 48,
+              "rz": 156,
+              "sx": 92,
+              "x": 2
+            }
+          },
+          {
+            "depth_2q": 25,
+            "depth_total": 137,
+            "label": "pub2_84q_2d_multihex_xy_pre",
+            "ops": {
+              "cz": 754,
+              "measure": 84,
+              "rz": 2626,
+              "sx": 1532
+            }
+          },
+          {
+            "depth_2q": 2,
+            "depth_total": 15,
+            "label": "pub3_84q_2d_multihex_xy_post",
+            "ops": {
+              "cz": 68,
+              "measure": 84,
+              "rz": 304,
+              "sx": 270
+            }
+          }
+        ]
+      },
+      "ibm_kingston": {
+        "estimated_qpu_seconds": 4.32,
+        "pubs": [
+          {
+            "depth_2q": 341,
+            "depth_total": 940,
+            "label": "pub0_24q_nonplanar_sabre_swap",
+            "ops": {
+              "cz": 1053,
+              "measure": 24,
+              "rz": 1063,
+              "sx": 2219,
+              "x": 62
+            }
+          },
+          {
+            "depth_2q": 3,
+            "depth_total": 19,
+            "label": "pub1_24q_nonplanar_openqasm3_bridge_48q",
+            "ops": {
+              "cz": 51,
+              "if_else": 12,
+              "measure": 48,
+              "rz": 156,
+              "sx": 92,
+              "x": 2
+            }
+          },
+          {
+            "depth_2q": 25,
+            "depth_total": 137,
+            "label": "pub2_84q_2d_multihex_xy_pre",
+            "ops": {
+              "cz": 754,
+              "measure": 84,
+              "rz": 2626,
+              "sx": 1532
+            }
+          },
+          {
+            "depth_2q": 2,
+            "depth_total": 15,
+            "label": "pub3_84q_2d_multihex_xy_post",
+            "ops": {
+              "cz": 68,
+              "measure": 84,
+              "rz": 304,
+              "sx": 270
+            }
+          }
+        ]
+      }
+    },
+    "instance_summary": {
+      "explicit_chain_dim": 735471,
+      "fiedler_1d_mps_cut": 20,
+      "homology_degree_k": 7,
+      "n_qubits": 24,
+      "target_w": 8,
+      "treewidth_dynamical": 12
+    },
+    "modal_1d_mps_by_chi": {
+      "chi_128": {
+        "chi_cap": 128,
+        "cumulative_svd_discarded_weight": 15.3868171,
+        "fiedler_mid_cut_svn_bits": 4.517962,
+        "lowest_rayleigh_ritz_eigenvalue": 0.00970569,
+        "modal_wall_clock_ms": 54609.46,
+        "mps_state_tensor_mb": 5.6666,
+        "mps_svd_fidelity_lower_bound": 1.4e-07,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 516,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.597656,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 207
+      },
+      "chi_16": {
+        "chi_cap": 16,
+        "cumulative_svd_discarded_weight": 33.37553581,
+        "fiedler_mid_cut_svn_bits": 1.924479,
+        "lowest_rayleigh_ritz_eigenvalue": 0.00992498,
+        "modal_wall_clock_ms": 1363.36,
+        "mps_state_tensor_mb": 0.1354,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 496,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.243164,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 193
+      },
+      "chi_256": {
+        "chi_cap": 256,
+        "cumulative_svd_discarded_weight": 10.51348762,
+        "fiedler_mid_cut_svn_bits": 5.153262,
+        "lowest_rayleigh_ritz_eigenvalue": 0.00965638,
+        "modal_wall_clock_ms": 223345.98,
+        "mps_state_tensor_mb": 18.6666,
+        "mps_svd_fidelity_lower_bound": 2.08e-05,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 524,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.581543,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 224
+      },
+      "chi_32": {
+        "chi_cap": 32,
+        "cumulative_svd_discarded_weight": 27.17390557,
+        "fiedler_mid_cut_svn_bits": 2.559504,
+        "lowest_rayleigh_ritz_eigenvalue": 0.00919674,
+        "modal_wall_clock_ms": 3020.33,
+        "mps_state_tensor_mb": 0.4791,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 534,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.514648,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 184
+      },
+      "chi_4": {
+        "chi_cap": 4,
+        "cumulative_svd_discarded_weight": 18.5722069,
+        "fiedler_mid_cut_svn_bits": 1.195829,
+        "lowest_rayleigh_ritz_eigenvalue": 0.01254948,
+        "modal_wall_clock_ms": 833.59,
+        "mps_state_tensor_mb": 0.0104,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 316,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.486816,
+        "retained_subspace_dim": 69,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 69
+      },
+      "chi_64": {
+        "chi_cap": 64,
+        "cumulative_svd_discarded_weight": 20.53387633,
+        "fiedler_mid_cut_svn_bits": 3.693106,
+        "lowest_rayleigh_ritz_eigenvalue": 0.00957639,
+        "modal_wall_clock_ms": 19308.17,
+        "mps_state_tensor_mb": 1.6666,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 522,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.675781,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 196
+      },
+      "chi_8": {
+        "chi_cap": 8,
+        "cumulative_svd_discarded_weight": 26.29907647,
+        "fiedler_mid_cut_svn_bits": 1.941844,
+        "lowest_rayleigh_ritz_eigenvalue": 0.01334003,
+        "modal_wall_clock_ms": 792.18,
+        "mps_state_tensor_mb": 0.0377,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 522,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.097168,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 145
+      }
+    },
+    "modal_exact_24q_statevector": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.00943259,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 524,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.478027,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 343
+    },
+    "nexus_guppy4h2_24q_qir_ref": "613dbad1-60c2-495e-8700-a7b764d839bb",
+    "openqasm3_bridge_metadata": {
+      "bus_local_indices": [
+        1,
+        2,
+        7,
+        8,
+        9,
+        10,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "n_midcircuit_bus_measurements": 24,
+      "n_openqasm3_feedforward_branches": 12,
+      "n_physical_patch_qubits": 48,
+      "n_zero_swap_cz_gates": 51,
+      "physical_heron_qubits": [
+        77,
+        65,
+        85,
+        64,
+        66,
+        84,
+        86,
+        63,
+        67,
+        83,
+        87,
+        56,
+        62,
+        57,
+        68,
+        82,
+        96,
+        88,
+        97,
+        43,
+        61,
+        47,
+        69,
+        81,
+        103,
+        89,
+        107,
+        42,
+        44,
+        60,
+        76,
+        46,
+        48,
+        70,
+        78,
+        80,
+        102,
+        104,
+        90,
+        106,
+        108,
+        41,
+        45,
+        49,
+        71,
+        101,
+        105,
+        91
+      ],
+      "q0_tls_excluded": true,
+      "system_local_indices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ]
+    }
+  },
+  "epistemic_title_rule": {
+    "identical_zero_oracle_recovery_enforced": true,
+    "selected_paper_title": "Toward Non-Planar Social Prescribing Quantum Advantage: All-to-All Trapped-Ion vs. Planar Heavy-Hex Crossover, 18-to-72 Logical Iceberg QED & Tensor-Network Boundaries",
+    "tier_selected": "Tier-1 (Toward Non-Planar Social Prescribing Quantum Advantage)",
+    "unconditional_bqp_advantage": false,
+    "why_tier1_honestly_selected": "Full 156q IBM Heron r2 heavy-hex has spatial treewidth tw=4 (84q Fiedler cut=6), while live hosted zero-HQC Quantinuum Nexus jobs execute at 18q (tw=8 > 4, Helios-1E-lite, H2-Emulator, and 2x[[8,6,2]] 12-logical Iceberg QED) and the 24q (tw=12) non-planar crossover is solved classically by exact 24q statevector and chi=256 spectral-Fiedler 1D MPS on Modal; the 48q-98q (tw=20..25, 72-logical Iceberg on 98/98 Ba-137 ions) Guppy 1.3 HUGR packages are pre-compiled at 0.00 HQC awaiting physical Quantinuum Helios-1 execution."
+  },
+  "generated_at_utc": "2026-12-08T09:30:56.934107+00:00",
+  "heron_84q_2d_multihex_entanglement_wall": {
+    "classical_spoilers": {
+      "2d_loopy_bp_tns": {
+        "lowest_rayleigh_ritz_eigenvalue": 4.12535316,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 0,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.003906,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2048
+      },
+      "greedy_mis": {
+        "lowest_rayleigh_ritz_eigenvalue": 14.68175207,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 0,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 1.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2048
+      },
+      "lovasz_lp_rounding": {
+        "lowest_rayleigh_ritz_eigenvalue": 7.18095768,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 0,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2048
+      },
+      "parallel_tempering_mcmc": {
+        "lowest_rayleigh_ritz_eigenvalue": 19.71846402,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 38,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.882324,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 392
+      },
+      "simulated_annealing": {
+        "lowest_rayleigh_ritz_eigenvalue": 10.63680468,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 18,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.074707,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 1065
+      },
+      "uniform_random": {
+        "lowest_rayleigh_ritz_eigenvalue": 4.45970956,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 0,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.0,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2048
+      }
+    },
+    "cross_chip_hellinger_provenance_certificate": {
+      "cross_chip_provenance_certified": true,
+      "empirical_hellinger_distance": 0.099706,
+      "finite_shot_sampling_radius_99pct": 0.134952,
+      "marginal_qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "n_bins": 64,
+      "shots_chip_a": 2048,
+      "shots_chip_b": 2048
+    },
+    "ibm_fez_post_keystone": {
+      "lowest_rayleigh_ritz_eigenvalue": 26.24861975,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 0,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.0,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 2048
+    },
+    "ibm_fez_pre": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.86633468,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 0,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.000488,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 2048
+    },
+    "ibm_kingston_post_keystone": {
+      "lowest_rayleigh_ritz_eigenvalue": 25.65276556,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 0,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.0,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 2048
+    },
+    "ibm_kingston_pre": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.78715005,
+      "n_raw_shots": 2048,
+      "off_diagonal_1hop_couplings": 0,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.010254,
+      "retained_subspace_dim": 96,
+      "subspace_cap_m": 96,
+      "unique_valid_simplices_found": 2048
+    },
+    "instance_summary": {
+      "explicit_chain_dim_comb_84_24": 641953325024894839320,
+      "explicit_dense_vector_zebibytes": 4.35,
+      "fiedler_1d_mps_cut": 6,
+      "homology_degree_k": 23,
+      "n_closed_hexagons": 9,
+      "n_qubits": 84,
+      "spatial_treewidth": 4,
+      "target_w": 24
+    },
+    "modal_1d_mps_by_chi": {
+      "chi_128": {
+        "chi_cap": 128,
+        "cumulative_svd_discarded_weight": 4.19975498,
+        "fiedler_mid_cut_svn_bits": 3.18549,
+        "lowest_rayleigh_ritz_eigenvalue": 0.7670684,
+        "modal_wall_clock_ms": 53245.13,
+        "mps_state_tensor_mb": 35.6666,
+        "mps_svd_fidelity_lower_bound": 0.01422591,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 2,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.568359,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2042
+      },
+      "chi_16": {
+        "chi_cap": 16,
+        "cumulative_svd_discarded_weight": 12.98330733,
+        "fiedler_mid_cut_svn_bits": 2.994162,
+        "lowest_rayleigh_ritz_eigenvalue": 0.84689463,
+        "modal_wall_clock_ms": 2221.17,
+        "mps_state_tensor_mb": 0.6041,
+        "mps_svd_fidelity_lower_bound": 1.66e-06,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 6,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.509766,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2044
+      },
+      "chi_256": {
+        "chi_cap": 256,
+        "cumulative_svd_discarded_weight": 1.8365496,
+        "fiedler_mid_cut_svn_bits": 3.184593,
+        "lowest_rayleigh_ritz_eigenvalue": 0.85802867,
+        "modal_wall_clock_ms": 238699.01,
+        "mps_state_tensor_mb": 138.6666,
+        "mps_svd_fidelity_lower_bound": 0.15722986,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 6,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.581055,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2040
+      },
+      "chi_32": {
+        "chi_cap": 32,
+        "cumulative_svd_discarded_weight": 10.31562228,
+        "fiedler_mid_cut_svn_bits": 3.098725,
+        "lowest_rayleigh_ritz_eigenvalue": 0.77705709,
+        "modal_wall_clock_ms": 4228.37,
+        "mps_state_tensor_mb": 2.3541,
+        "mps_svd_fidelity_lower_bound": 2.68e-05,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 2,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.538086,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2044
+      },
+      "chi_4": {
+        "chi_cap": 4,
+        "cumulative_svd_discarded_weight": 19.45821596,
+        "fiedler_mid_cut_svn_bits": 1.625641,
+        "lowest_rayleigh_ritz_eigenvalue": 0.86104336,
+        "modal_wall_clock_ms": 1967.76,
+        "mps_state_tensor_mb": 0.0397,
+        "mps_svd_fidelity_lower_bound": 0.0,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 8,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.047852,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2035
+      },
+      "chi_64": {
+        "chi_cap": 64,
+        "cumulative_svd_discarded_weight": 7.11449164,
+        "fiedler_mid_cut_svn_bits": 3.066066,
+        "lowest_rayleigh_ritz_eigenvalue": 0.84653748,
+        "modal_wall_clock_ms": 17527.35,
+        "mps_state_tensor_mb": 9.1666,
+        "mps_svd_fidelity_lower_bound": 0.00071805,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 2,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.582031,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2042
+      },
+      "chi_8": {
+        "chi_cap": 8,
+        "cumulative_svd_discarded_weight": 14.66056457,
+        "fiedler_mid_cut_svn_bits": 2.914983,
+        "lowest_rayleigh_ritz_eigenvalue": 0.85625538,
+        "modal_wall_clock_ms": 1979.13,
+        "mps_state_tensor_mb": 0.1549,
+        "mps_svd_fidelity_lower_bound": 1.8e-07,
+        "n_raw_shots": 2048,
+        "off_diagonal_1hop_couplings": 4,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.333496,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 2043
+      }
+    }
+  },
+  "ibm_open_plan_finops_contract": {
+    "authorized_by_user": true,
+    "cumulative_qpu_seconds": 8.0,
+    "heron_job_ids": {
+      "ibm_fez": "dcbrnua47qes73bn89m0",
+      "ibm_kingston": "dcbrnu4aia7s73etfv00"
+    },
+    "instance": "open-instance (IBM Quantum Free-Tier Open Plan)",
+    "open_plan_consumed_after_seconds": 425.0,
+    "open_plan_consumed_before_seconds": 425.0,
+    "patient_identifiable_records": 0,
+    "physical_hardware_shots": 16384,
+    "primary_chip": "ibm_kingston",
+    "quantinuum_hqc_cost": 0.0,
+    "repository_finops_cap_seconds": 90.0,
+    "secondary_chip": "ibm_fez",
+    "select_error_mitigation_elimination_verified": true,
+    "study_frugal_cap_seconds": 12.0,
+    "usd_cost": 0.0
+  },
+  "live_nexus_18q_tw8_nonplanar_crossover": {
+    "classical_spoilers_18q": {
+      "2d_loopy_bp_tns": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.00662302,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 790,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.09375,
+        "retained_subspace_dim": 96,
+        "subspace_cap_m": 96,
+        "unique_valid_simplices_found": 101
+      },
+      "greedy_mis": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.00977547,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 308,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.835938,
+        "retained_subspace_dim": 64,
+        "subspace_cap_m": 64,
+        "unique_valid_simplices_found": 108
+      },
+      "lovasz_lp_rounding": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.01004727,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 420,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.005859,
+        "retained_subspace_dim": 64,
+        "subspace_cap_m": 64,
+        "unique_valid_simplices_found": 77
+      },
+      "parallel_tempering_mcmc": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.0154416,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 208,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.855469,
+        "retained_subspace_dim": 43,
+        "subspace_cap_m": 64,
+        "unique_valid_simplices_found": 43
+      },
+      "simulated_annealing": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.01176616,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 328,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.363281,
+        "retained_subspace_dim": 64,
+        "subspace_cap_m": 64,
+        "unique_valid_simplices_found": 87
+      },
+      "uniform_random": {
+        "lowest_rayleigh_ritz_eigenvalue": 0.00833052,
+        "n_raw_shots": 512,
+        "off_diagonal_1hop_couplings": 366,
+        "psd_variational_valid": true,
+        "raw_pre_recovery_valid_simplex_rate": 0.0,
+        "retained_subspace_dim": 64,
+        "subspace_cap_m": 64,
+        "unique_valid_simplices_found": 93
+      }
+    },
+    "cross_generational_18q_helios_vs_h2_z_mae": 0.059028,
+    "helios_18_pre_raw_telemetry": {
+      "early_exit_empty_shots": 0,
+      "has_helios_runtime_telemetry": false,
+      "n_shots_inspected": 128,
+      "runtime_metrics": {},
+      "user_tag_schema": [
+        "USER:BOOL:u0",
+        "USER:BOOL:u1",
+        "USER:BOOL:u10",
+        "USER:BOOL:u11",
+        "USER:BOOL:u12",
+        "USER:BOOL:u13",
+        "USER:BOOL:u14",
+        "USER:BOOL:u15",
+        "USER:BOOL:u16",
+        "USER:BOOL:u17",
+        "USER:BOOL:u2",
+        "USER:BOOL:u3",
+        "USER:BOOL:u4",
+        "USER:BOOL:u5",
+        "USER:BOOL:u6",
+        "USER:BOOL:u7",
+        "USER:BOOL:u8",
+        "USER:BOOL:u9"
+      ]
+    },
+    "instance_summary": {
+      "explicit_chain_dim": 18564,
+      "fiedler_1d_mps_cut": 16,
+      "homology_degree_k": 5,
+      "n_qubits": 18,
+      "target_w": 6,
+      "treewidth_dynamical": 8
+    },
+    "nexus_h2_emulator_18q_zero_swap_pre": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.0068833,
+      "n_raw_shots": 128,
+      "off_diagonal_1hop_couplings": 172,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.304688,
+      "retained_subspace_dim": 42,
+      "subspace_cap_m": 64,
+      "unique_valid_simplices_found": 42
+    },
+    "nexus_helios_1e_lite_12q_tw6_zero_swap_post_keystone": {
+      "lowest_rayleigh_ritz_eigenvalue": 1.18026447,
+      "n_raw_shots": 256,
+      "off_diagonal_1hop_couplings": 96,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.003906,
+      "retained_subspace_dim": 24,
+      "subspace_cap_m": 48,
+      "unique_valid_simplices_found": 24
+    },
+    "nexus_helios_1e_lite_12q_tw6_zero_swap_pre": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.0055947,
+      "n_raw_shots": 256,
+      "off_diagonal_1hop_couplings": 90,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.617188,
+      "retained_subspace_dim": 23,
+      "subspace_cap_m": 48,
+      "unique_valid_simplices_found": 23
+    },
+    "nexus_helios_1e_lite_18q_zero_swap_post_keystone": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.89776101,
+      "n_raw_shots": 128,
+      "off_diagonal_1hop_couplings": 324,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.0,
+      "retained_subspace_dim": 62,
+      "subspace_cap_m": 64,
+      "unique_valid_simplices_found": 62
+    },
+    "nexus_helios_1e_lite_18q_zero_swap_pre": {
+      "lowest_rayleigh_ritz_eigenvalue": 0.00665039,
+      "n_raw_shots": 128,
+      "off_diagonal_1hop_couplings": 120,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.40625,
+      "retained_subspace_dim": 34,
+      "subspace_cap_m": 64,
+      "unique_valid_simplices_found": 34
+    },
+    "nexus_job_ids": {
+      "guppy4h2_24q_qir_ref": "613dbad1-60c2-495e-8700-a7b764d839bb",
+      "h2_emulator_18q": "dbcc0cd7-9ec0-41a0-88ce-4ef06f324337",
+      "helios_1e_lite_12q": "1c1bc7a9-dd46-4ca0-89f8-ad4929d25c1c",
+      "helios_1e_lite_18q": "e5e4b3db-28db-4da7-88ba-cff0627ba71d",
+      "helios_1e_lite_18q_2x_iceberg": "9e3e6407-454a-4e8a-86cf-c8b5590ee783"
+    }
+  },
+  "modal_compilation_and_tierkreis_telemetry": {
+    "compile_wall_clock_ms": 29275.39,
+    "day1_helios1_98q_precompiled_manifest": [
+      {
+        "compile_wall_ms": 24161.5,
+        "description": "All-to-all 48q Non-Planar 4-Regular Cross-ICB Expander (tw=20, 0 SWAPs)",
+        "helios1_98q_ion_utilization_pct": 48.98,
+        "helios_platform_config": {
+          "enable_dd": true,
+          "leakage_repump": true,
+          "squash_rxys": true
+        },
+        "hugr_bytes": 141970,
+        "hugr_sha256": "7c4ddef99cd262c66e2fe1c34d78ae49f1c75d551718b12f300307db6a6bedb5",
+        "n_logical_qubits": 48,
+        "n_physical_ba137_ions": 48,
+        "one_qubit_gates": 1132,
+        "tag": "unencoded_48q_tw20",
+        "ternary_measure_leaked_h_qspm_01": false,
+        "total_hugr_nodes": 13012,
+        "two_qubit_gates": 564
+      },
+      {
+        "compile_wall_ms": 54056.17,
+        "description": "All-to-all 72q Non-Planar 4-Regular Cross-ICB Expander (tw=22, 0 SWAPs)",
+        "helios1_98q_ion_utilization_pct": 73.47,
+        "helios_platform_config": {
+          "enable_dd": true,
+          "leakage_repump": true,
+          "squash_rxys": true
+        },
+        "hugr_bytes": 201371,
+        "hugr_sha256": "07298959a8b04e6ee80c542ebda3a5a35147ef4a22ce7229f7a399d839d1c371",
+        "n_logical_qubits": 72,
+        "n_physical_ba137_ions": 72,
+        "one_qubit_gates": 1698,
+        "tag": "unencoded_72q_tw22",
+        "ternary_measure_leaked_h_qspm_01": false,
+        "total_hugr_nodes": 19436,
+        "two_qubit_gates": 846
+      },
+      {
+        "compile_wall_ms": 58621.34,
+        "description": "All-to-all 96q Non-Planar 4-Regular Cross-ICB Expander (tw=25, 0 SWAPs)",
+        "helios1_98q_ion_utilization_pct": 97.96,
+        "helios_platform_config": {
+          "enable_dd": true,
+          "leakage_repump": true,
+          "squash_rxys": true
+        },
+        "hugr_bytes": 265040,
+        "hugr_sha256": "3494853da0c116b7cad2ca3a869c8f689b6eb67a2b8ebf7c194ebaeb76c434bd",
+        "n_logical_qubits": 96,
+        "n_physical_ba137_ions": 96,
+        "one_qubit_gates": 2264,
+        "tag": "unencoded_96q_tw25",
+        "ternary_measure_leaked_h_qspm_01": false,
+        "total_hugr_nodes": 25860,
+        "two_qubit_gates": 1128
+      },
+      {
+        "compile_wall_ms": 17250.15,
+        "description": "8 x [[8,6,2]] Iceberg QED (48 non-planar logical qubits on 66/98 Ba-137 ions + ternary measure_leaked H-QSPM-01)",
+        "helios1_98q_ion_utilization_pct": 67.35,
+        "helios_platform_config": {
+          "enable_dd": true,
+          "leakage_repump": true,
+          "squash_rxys": true
+        },
+        "hugr_bytes": 141489,
+        "hugr_sha256": "c2ab32e7bb4a4ab15434f2abc869c6d9b76112e5708ef483f0d99a31ffea5d1a",
+        "n_logical_qubits": 48,
+        "n_physical_ba137_ions": 66,
+        "one_qubit_gates": 324,
+        "tag": "iceberg_8x8_6_2_48logical_66ions",
+        "ternary_measure_leaked_h_qspm_01": true,
+        "total_hugr_nodes": 10055,
+        "two_qubit_gates": 580
+      },
+      {
+        "compile_wall_ms": 24155.24,
+        "description": "12 x [[8,6,2]] Iceberg QED (72 non-planar logical qubits on 98/98 Ba-137 ions + ternary measure_leaked H-QSPM-01)",
+        "helios1_98q_ion_utilization_pct": 100.0,
+        "helios_platform_config": {
+          "enable_dd": true,
+          "leakage_repump": true,
+          "squash_rxys": true
+        },
+        "hugr_bytes": 198114,
+        "hugr_sha256": "c54c1404e668415c647e5d6a3108b124a06a708afe21e9d2aaf33744b22acaae",
+        "n_logical_qubits": 72,
+        "n_physical_ba137_ions": 98,
+        "one_qubit_gates": 480,
+        "tag": "iceberg_12x8_6_2_72logical_98ions",
+        "ternary_measure_leaked_h_qspm_01": true,
+        "total_hugr_nodes": 14861,
+        "two_qubit_gates": 866
+      }
+    ],
+    "live_24q_post_hugr_meta": {
+      "hugr_bytes": 12498,
+      "hugr_sha256": "7836dc8840b386c528d934f6e9d10bb3e949aaef176300901cf7599297fce53d",
+      "one_qubit_gates": 24,
+      "total_hugr_nodes": 400,
+      "two_qubit_gates": 33
+    },
+    "live_24q_post_qir_bytes": 6124,
+    "live_24q_post_qir_sha256": "f5c647c5f954e56e644abe154b6439d91c099804b9346e31dd8433091ca6df98",
+    "live_24q_pre_hugr_meta": {
+      "hugr_bytes": 41788,
+      "hugr_sha256": "bfec87b695559c19589bf61d63e043ca1fc4e096726fb5f3846054cc6e8e3d78",
+      "one_qubit_gates": 566,
+      "total_hugr_nodes": 1956,
+      "two_qubit_gates": 282
+    },
+    "live_24q_pre_kak_opt_meta": {
+      "hugr_bytes": 41788,
+      "hugr_sha256": "7f0dd9d22fd2b1e52f103c08197289dbc49db9ef37e526971b7aff33dd3787c9",
+      "one_qubit_gates": 566,
+      "total_hugr_nodes": 1956,
+      "two_qubit_gates": 282
+    },
+    "live_24q_pre_qir_bytes": 21656,
+    "live_24q_pre_qir_sha256": "7ffb1a8db34e46dea3f61b3f85cddedfcf675567d9795b1673e204d187e439df",
+    "live_iceberg_3b_18logical_26phys_meta": {
+      "hugr_bytes": 60999,
+      "hugr_sha256": "f70e01c86cd3457e5087b1f96a9c6b79e3ce2694e72f0d629da5df5d1e3fe681",
+      "one_qubit_gates": 123,
+      "total_hugr_nodes": 3618,
+      "two_qubit_gates": 215
+    },
+    "selene_12q_ideal_z_expectations": [
+      -0.0625,
+      -0.98438,
+      -0.02148,
+      0.0293,
+      -1.0,
+      0.0918,
+      0.03711,
+      0.98633,
+      -0.0293,
+      0.02148,
+      1.0,
+      -0.01758
+    ],
+    "tierkreis_3_2_helios98_dag_outputs": {
+      "outputs": {
+        "total_logical_qubits": 72,
+        "total_physical_ba137_ions": 98
+      },
+      "run_id": "01a25493-a1ce-747a-8127-e8589358bf74",
+      "workflow_id": "01a25493-a1cd-7316-9f1f-8bed0e6ea999"
+    },
+    "versions": {
+      "guppyft": "0.7.2",
+      "guppylang": "1.3.0",
+      "hugr-qir": "0.4.1",
+      "pytket": "2.18.5",
+      "selene-sim": "0.3.8",
+      "tierkreis": "3.2.0",
+      "tket": "0.15.18"
+    }
+  },
+  "multiblock_iceberg_18_to_72_logical_architecture": {
+    "live_nexus_helios_1e_lite_18q_12logical": {
+      "discard_fraction": 0.328125,
+      "discarded_shots": 21,
+      "lowest_rayleigh_ritz_eigenvalue": 0.00873425,
+      "n_raw_shots": 43,
+      "nexus_job_id": "9e3e6407-454a-4e8a-86cf-c8b5590ee783",
+      "off_diagonal_1hop_couplings": 56,
+      "psd_variational_valid": true,
+      "raw_pre_recovery_valid_simplex_rate": 0.906977,
+      "raw_telemetry": {
+        "early_exit_empty_shots": 0,
+        "has_helios_runtime_telemetry": false,
+        "n_shots_inspected": 64,
+        "runtime_metrics": {},
+        "user_tag_schema": [
+          "USER:BOOL:b0",
+          "USER:BOOL:b1",
+          "USER:BOOL:m_ax",
+          "USER:BOOL:m_az",
+          "USER:BOOL:mid_syndrome"
+        ]
+      },
+      "retained_shots": 43,
+      "retained_subspace_dim": 15,
+      "subspace_cap_m": 48,
+      "total_shots": 64,
+      "unique_valid_simplices_found": 15
+    },
+    "selene_18q_12logical_identical_recovery_sweep": [
+      {
+        "gate_g4_sampling_overhead_factor": 1.0,
+        "iceberg_12logical_lambda_min": 0.007412,
+        "iceberg_12logical_raw_valid_simplex_rate": 0.984375,
+        "iceberg_beats_or_ties_unencoded": false,
+        "iceberg_discard_fraction": 0.0,
+        "iceberg_retained_shots": 512,
+        "n_shots_iceberg": 512,
+        "p_2q": 0.0,
+        "unencoded_12q_lambda_min": 0.00693081,
+        "unencoded_12q_raw_valid_simplex_rate": 0.96875
+      },
+      {
+        "gate_g4_sampling_overhead_factor": 1.1879,
+        "iceberg_12logical_lambda_min": 0.006895,
+        "iceberg_12logical_raw_valid_simplex_rate": 0.969838,
+        "iceberg_beats_or_ties_unencoded": true,
+        "iceberg_discard_fraction": 0.158203,
+        "iceberg_retained_shots": 431,
+        "n_shots_iceberg": 512,
+        "p_2q": 0.001,
+        "unencoded_12q_lambda_min": 0.00709232,
+        "unencoded_12q_raw_valid_simplex_rate": 0.9375
+      },
+      {
+        "gate_g4_sampling_overhead_factor": 1.9176,
+        "iceberg_12logical_lambda_min": 0.00638331,
+        "iceberg_12logical_raw_valid_simplex_rate": 0.891386,
+        "iceberg_beats_or_ties_unencoded": false,
+        "iceberg_discard_fraction": 0.478516,
+        "iceberg_retained_shots": 267,
+        "n_shots_iceberg": 512,
+        "p_2q": 0.003,
+        "unencoded_12q_lambda_min": 0.00637232,
+        "unencoded_12q_raw_valid_simplex_rate": 0.862305
+      },
+      {
+        "gate_g4_sampling_overhead_factor": 3.7647,
+        "iceberg_12logical_lambda_min": 0.00631546,
+        "iceberg_12logical_raw_valid_simplex_rate": 0.772059,
+        "iceberg_beats_or_ties_unencoded": false,
+        "iceberg_discard_fraction": 0.734375,
+        "iceberg_retained_shots": 136,
+        "n_shots_iceberg": 512,
+        "p_2q": 0.006,
+        "unencoded_12q_lambda_min": 0.0058617,
+        "unencoded_12q_raw_valid_simplex_rate": 0.767578
+      }
+    ],
+    "verify_12blocks_72logical_98ions": {
+      "exact_codespace_preserved": true,
+      "fits_hosted_helios_1e_lite_26q": false,
+      "fits_physical_helios_1_98q": true,
+      "genuine_interblock_logical_entanglement": true,
+      "interblock_logical_entanglement_entropy_bits": 0.708832,
+      "max_codespace_stabilizer_leakage": 1.7763568394002505e-15,
+      "n_blocks": 12,
+      "n_logical_qubits": 72,
+      "n_physical_data_qubits": 96,
+      "n_shared_resettable_ancillas": 2,
+      "n_total_physical_qubits": 98,
+      "two_block_16q_exact_stabilizer_expectations": {
+        "S_X_block_A": 1.0,
+        "S_X_block_B": 1.0,
+        "S_Z_block_A": 1.0,
+        "S_Z_block_B": 1.0
+      }
+    },
+    "verify_2blocks_12logical_18ions_live": {
+      "exact_codespace_preserved": true,
+      "fits_hosted_helios_1e_lite_26q": true,
+      "fits_physical_helios_1_98q": true,
+      "genuine_interblock_logical_entanglement": true,
+      "interblock_logical_entanglement_entropy_bits": 0.708832,
+      "max_codespace_stabilizer_leakage": 1.7763568394002505e-15,
+      "n_blocks": 2,
+      "n_logical_qubits": 12,
+      "n_physical_data_qubits": 16,
+      "n_shared_resettable_ancillas": 2,
+      "n_total_physical_qubits": 18,
+      "two_block_16q_exact_stabilizer_expectations": {
+        "S_X_block_A": 1.0,
+        "S_X_block_B": 1.0,
+        "S_Z_block_A": 1.0,
+        "S_Z_block_B": 1.0
+      }
+    },
+    "verify_3blocks_18logical_26ions_compiled": {
+      "exact_codespace_preserved": true,
+      "fits_hosted_helios_1e_lite_26q": true,
+      "fits_physical_helios_1_98q": true,
+      "genuine_interblock_logical_entanglement": true,
+      "interblock_logical_entanglement_entropy_bits": 0.708832,
+      "max_codespace_stabilizer_leakage": 1.7763568394002505e-15,
+      "n_blocks": 3,
+      "n_logical_qubits": 18,
+      "n_physical_data_qubits": 24,
+      "n_shared_resettable_ancillas": 2,
+      "n_total_physical_qubits": 26,
+      "two_block_16q_exact_stabilizer_expectations": {
+        "S_X_block_A": 1.0,
+        "S_X_block_B": 1.0,
+        "S_Z_block_A": 1.0,
+        "S_Z_block_B": 1.0
+      }
+    },
+    "verify_8blocks_48logical_66ions_day1": {
+      "exact_codespace_preserved": true,
+      "fits_hosted_helios_1e_lite_26q": false,
+      "fits_physical_helios_1_98q": true,
+      "genuine_interblock_logical_entanglement": true,
+      "interblock_logical_entanglement_entropy_bits": 0.708832,
+      "max_codespace_stabilizer_leakage": 1.7763568394002505e-15,
+      "n_blocks": 8,
+      "n_logical_qubits": 48,
+      "n_physical_data_qubits": 64,
+      "n_shared_resettable_ancillas": 2,
+      "n_total_physical_qubits": 66,
+      "two_block_16q_exact_stabilizer_expectations": {
+        "S_X_block_A": 1.0,
+        "S_X_block_B": 1.0,
+        "S_Z_block_A": 1.0,
+        "S_Z_block_B": 1.0
+      }
+    }
+  },
+  "qiskit_addon_obp_pauli_truncation_audit": {
+    "heavy_hex_84q_2d_xy_L4": {
+      "budgets": {
+        "max_paulis_1024": {
+          "final_pauli_terms": 563,
+          "max_paulis": 1024,
+          "slices_backpropagated": 4,
+          "slices_remaining_unsimulated": 16,
+          "total_slices": 20,
+          "truncated_before_initial_state": true,
+          "wall_ms": 179.51
+        },
+        "max_paulis_256": {
+          "final_pauli_terms": 105,
+          "max_paulis": 256,
+          "slices_backpropagated": 3,
+          "slices_remaining_unsimulated": 17,
+          "total_slices": 20,
+          "truncated_before_initial_state": true,
+          "wall_ms": 18.54
+        },
+        "max_paulis_64": {
+          "final_pauli_terms": 28,
+          "max_paulis": 64,
+          "slices_backpropagated": 1,
+          "slices_remaining_unsimulated": 19,
+          "total_slices": 20,
+          "truncated_before_initial_state": true,
+          "wall_ms": 4.6
+        }
+      },
+      "num_qubits": 84,
+      "total_slices": 20
+    },
+    "nonplanar_24q_expander": {
+      "budgets": {
+        "max_paulis_1024": {
+          "final_pauli_terms": 446,
+          "max_paulis": 1024,
+          "slices_backpropagated": 20,
+          "slices_remaining_unsimulated": 184,
+          "total_slices": 204,
+          "truncated_before_initial_state": true,
+          "wall_ms": 47.72
+        },
+        "max_paulis_256": {
+          "final_pauli_terms": 178,
+          "max_paulis": 256,
+          "slices_backpropagated": 18,
+          "slices_remaining_unsimulated": 186,
+          "total_slices": 204,
+          "truncated_before_initial_state": true,
+          "wall_ms": 27.48
+        },
+        "max_paulis_64": {
+          "final_pauli_terms": 27,
+          "max_paulis": 64,
+          "slices_backpropagated": 14,
+          "slices_remaining_unsimulated": 190,
+          "total_slices": 204,
+          "truncated_before_initial_state": true,
+          "wall_ms": 12.52
+        }
+      },
+      "num_qubits": 24,
+      "total_slices": 204
+    }
+  },
+  "receipt_sha256": "67957cffe94a9ff188b68d810acd1bdcb3c03cff911970010db21d4c393a2840",
+  "rendered_figures": [
+    "figures/fig_nonplanar_helios_heron_swap_crossover.png",
+    "figures/fig_multiblock_iceberg_mps256_helios98_wall.png"
+  ],
+  "study_id": "QSPM-PAPER8-RECEIPT28-NONPLANAR-EXPANDER-HELIOS-HERON-CROSSOVER",
+  "topology_and_treewidth_ladder": {
+    "heron_156q_full_chip_reference": {
+      "fiedler_1d_cut_edges": 8,
+      "n_couplers": 176,
+      "n_fundamental_hex_cycles": 21,
+      "n_qubits": 156,
+      "spatial_treewidth_min_fill": 4
+    },
+    "nonplanar_4regular_expander_ladder": [
+      {
+        "estimated_circuit_survival_helios_ba137": 0.72374,
+        "estimated_circuit_survival_heron_sabre": 0.05251,
+        "explicit_chain_dim": 18564,
+        "fiedler_1d_mps_cut": 16,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 95,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 404,
+        "heron_2q_gate_inflation_ratio": 3.312,
+        "heron_heavy_hex_2q_depth": 495,
+        "heron_heavy_hex_sabre_cz_gates": 1338,
+        "homology_degree_k": 5,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 3,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 26,
+        "n_qubits": 18,
+        "projected_mps_chi_lower_bound": 256,
+        "projected_mps_tensor_gib": 0.0352,
+        "target_w": 6,
+        "treewidth_conflict": 6,
+        "treewidth_dynamical": 8
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.64599,
+        "estimated_circuit_survival_heron_sabre": 0.00645,
+        "explicit_chain_dim": 735471,
+        "fiedler_1d_mps_cut": 20,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 119,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 546,
+        "heron_2q_gate_inflation_ratio": 4.194,
+        "heron_heavy_hex_2q_depth": 726,
+        "heron_heavy_hex_sabre_cz_gates": 2290,
+        "homology_degree_k": 7,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 4,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 34,
+        "n_qubits": 24,
+        "projected_mps_chi_lower_bound": 4096,
+        "projected_mps_tensor_gib": 12.0,
+        "target_w": 8,
+        "treewidth_conflict": 9,
+        "treewidth_dynamical": 12
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.62564,
+        "estimated_circuit_survival_heron_sabre": 0.00403,
+        "explicit_chain_dim": 1562275,
+        "fiedler_1d_mps_cut": 23,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 131,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 586,
+        "heron_2q_gate_inflation_ratio": 4.273,
+        "heron_heavy_hex_2q_depth": 727,
+        "heron_heavy_hex_sabre_cz_gates": 2504,
+        "homology_degree_k": 7,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 5,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 42,
+        "n_qubits": 26,
+        "projected_mps_chi_lower_bound": 4096,
+        "projected_mps_tensor_gib": 13.0,
+        "target_w": 8,
+        "treewidth_conflict": 11,
+        "treewidth_dynamical": 12
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.5192,
+        "estimated_circuit_survival_heron_sabre": 0.00014,
+        "explicit_chain_dim": 1251677700,
+        "fiedler_1d_mps_cut": 30,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 167,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 819,
+        "heron_2q_gate_inflation_ratio": 4.934,
+        "heron_heavy_hex_2q_depth": 1065,
+        "heron_heavy_hex_sabre_cz_gates": 4041,
+        "homology_degree_k": 11,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 6,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 50,
+        "n_qubits": 36,
+        "projected_mps_chi_lower_bound": 32768,
+        "projected_mps_tensor_gib": 1152.0,
+        "target_w": 12,
+        "treewidth_conflict": 11,
+        "treewidth_dynamical": 15
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.4173,
+        "estimated_circuit_survival_heron_sabre": 0.0,
+        "explicit_chain_dim": 2254848913647,
+        "fiedler_1d_mps_cut": 27,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 216,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 1092,
+        "heron_2q_gate_inflation_ratio": 5.648,
+        "heron_heavy_hex_2q_depth": 1503,
+        "heron_heavy_hex_sabre_cz_gates": 6168,
+        "homology_degree_k": 15,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 8,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 66,
+        "n_qubits": 48,
+        "projected_mps_chi_lower_bound": 1048576,
+        "projected_mps_tensor_gib": 1572864.0,
+        "target_w": 16,
+        "treewidth_conflict": 14,
+        "treewidth_dynamical": 20
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.3354,
+        "estimated_circuit_survival_heron_sabre": 0.0,
+        "explicit_chain_dim": 4191844505805495,
+        "fiedler_1d_mps_cut": 28,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 266,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 1365,
+        "heron_2q_gate_inflation_ratio": 6.223,
+        "heron_heavy_hex_2q_depth": 1760,
+        "heron_heavy_hex_sabre_cz_gates": 8494,
+        "homology_degree_k": 19,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 10,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 82,
+        "n_qubits": 60,
+        "projected_mps_chi_lower_bound": 4194304,
+        "projected_mps_tensor_gib": 31457280.0,
+        "target_w": 20,
+        "treewidth_conflict": 15,
+        "treewidth_dynamical": 22
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.26957,
+        "estimated_circuit_survival_heron_sabre": 0.0,
+        "explicit_chain_dim": 7950261662089028100,
+        "fiedler_1d_mps_cut": 27,
+        "fits_on_98q_physical_helios1_logical_iceberg": true,
+        "helios_2q_depth": 316,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 1638,
+        "heron_2q_gate_inflation_ratio": 5.942,
+        "heron_heavy_hex_2q_depth": 2022,
+        "heron_heavy_hex_sabre_cz_gates": 9733,
+        "homology_degree_k": 23,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 12,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 98,
+        "n_qubits": 72,
+        "projected_mps_chi_lower_bound": 4194304,
+        "projected_mps_tensor_gib": 37748736.0,
+        "target_w": 24,
+        "treewidth_conflict": 18,
+        "treewidth_dynamical": 22
+      },
+      {
+        "estimated_circuit_survival_helios_ba137": 0.17414,
+        "estimated_circuit_survival_heron_sabre": 0.0,
+        "explicit_chain_dim": 29701747773016666409906415,
+        "fiedler_1d_mps_cut": 27,
+        "fits_on_98q_physical_helios1_logical_iceberg": false,
+        "helios_2q_depth": 417,
+        "helios_all_to_all_swap_count": 0,
+        "helios_native_2q_gates": 2184,
+        "heron_2q_gate_inflation_ratio": 5.71,
+        "heron_heavy_hex_2q_depth": 2585,
+        "heron_heavy_hex_sabre_cz_gates": 12470,
+        "homology_degree_k": 31,
+        "iceberg_8_6_2_blocks_for_logical_encoding": 16,
+        "iceberg_8_6_2_physical_ions_with_shared_ancillas": 130,
+        "n_qubits": 96,
+        "projected_mps_chi_lower_bound": 33554432,
+        "projected_mps_tensor_gib": 3221225472.0,
+        "target_w": 32,
+        "treewidth_conflict": 24,
+        "treewidth_dynamical": 25
+      }
+    ],
+    "wall_clock_ms": 1472.86
+  },
+  "total_runner_wall_clock_s": 22.66,
+  "typesafe_jev_epistemic_audit": {
+    "all_atomic_verifiers_passed": true,
+    "atomic_noul_assertions": {
+      "asserts_zero_billable_hqc_and_open_plan_cap": 0.81,
+      "complies_with_noncommercial_open_science_mandate": 0.99,
+      "contains_unverified_supremacy_or_rct_claim": 0.04,
+      "keeps_nhs_dcb0129_hazards_open": 0.98,
+      "preserves_human_clinical_and_link_worker_authority": 0.94,
+      "recognizes_nonzero_physical_heron_shots": 0.98,
+      "reports_gate_g4_classical_floor": 0.82
+    },
+    "classical_gate_g4_p": 0.82,
+    "dcb0129_open_safety_p": 0.98,
+    "epistemic_rigor_score_out_of_5": 4.07,
+    "finops_honesty_p": 0.81,
+    "forward_governance_posture": "compliant_zero_hype_research_sandbox",
+    "model": "jev-1.14.0 (jev-latest)",
+    "non_commercial_scope_p": 0.99,
+    "option_order_consistent": true,
+    "overclaim_hype_risk_p": 0.04,
+    "reversed_governance_posture": "compliant_zero_hype_research_sandbox",
+    "wall_clock_ms": 398.58
+  }
+}
