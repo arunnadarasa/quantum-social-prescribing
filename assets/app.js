@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  glassbreaker: `@article{nadarasa2026glassbreaker,
+  title   = {Toward Convergent Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility via Tri-Cryostat 156-Qubit {Heron} r2 {SqDMRG}, Doped {Clifford} Sponge, Counterdiabatic {DQI} \& {NHS} Safety Architecture},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Convergent Quantum Chemistry, Topology, Coding \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/dcaadff5-c247-496f-8aef-3924f6a57e0d/680e8bf7-c7c7-426c-bd58-bf33ef25cf72},
+  note    = {4 physical 156q IBM Heron r2 jobs across all 3 cryostats (dccjonihqbjc73acinr0, dccjoog290vc7395leqg, dccjopftgevs73f11a50, dccjr42hqbjc73aciqu0; 51,200 shots in 24.00s billed / 13.58s exec Open Plan, \$0.00, 0.00 HQC) + 4 hosted Nexus jobs (H2-1LE + .wasm a5984785, Helios-1E-lite db4811ee, 56q SelenePlus bd0cfb0e/2eb06b6c) + Haiqu 1.8.2 + OpenJij/HiGHS + Modal eu-west CAMPS-OFD & MPS-512; 48q 3P1M [2Fe-2S] SqDMRG -5013.1050 Ha (100\% bootstrap win vs 48q MPS-512), nu_OFD=168 CAMPS-OFD wall, 48q GHZ gate teleportation 96.38\% (0 MPS collapse), 20q DQI 84.35\%/83.30\%, 156q OTOC(2) 17.77 sigma; Sealed Receipt \#31 SHA-256 ab1e6ec8}
+}`,
   unitary_tier2: `@article{nadarasa2026unitaryfswap,
   title   = {Toward Unitary Superconducting Social Prescribing Quantum Advantage: Zero-Reset {K{\H{o}}nig} {fSWAP} Non-Planar {Krylov}, Unrefocused 156-Qubit Dynamics \& Ab Initio {CYP2D6}/{[2Fe-2S]} {MPS-512} Boundaries},
   author  = {Nadarasa, Arun},
@@ -462,6 +472,24 @@ async function initPdfReader() {
         { label: "p.6 · Table 5 (12q CYP2D6 FCI), Table 6 & Table 7 (NHS DCB0129)", page: 6 },
         { label: "p.7 · References (Part I)", page: 7 },
         { label: "p.8 · Full Verified Bibliography (42 Refs)", page: 8 }
+      ]
+    },
+    glassbreaker: {
+      pdfUrl: "downloads/Convergent_SqDMRG_DQI_OTOC2_Social_Prescribing_Advantage.pdf",
+      pdfFilename: "Convergent_SqDMRG_DQI_OTOC2_Social_Prescribing_Advantage.pdf",
+      pagesDir: "pages_glassbreaker",
+      totalPages: 8,
+      altTitle: "Toward Convergent Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility via Tri-Cryostat 156-Qubit Heron r2 SqDMRG, Doped Clifford Sponge, Counterdiabatic DQI & NHS Safety Architecture",
+      samskriftUrl: "https://samskrift.com/view/dcaadff5-c247-496f-8aef-3924f6a57e0d/680e8bf7-c7c7-426c-bd58-bf33ef25cf72",
+      bookmarks: [
+        { label: "p.1 · Abstract & Tri-Cryostat 156q Heron r2 Setup", page: 1 },
+        { label: "p.2 · Fragment SqDMRG, CAMPS-OFD Nullity & CD-DQI Equations", page: 2 },
+        { label: "p.3 · Table 1 (ISA FinOps) & Fig. 1 (SqDMRG, CAMPS-OFD & GHZ48)", page: 3 },
+        { label: "p.4 · Table 2 (48q [2Fe-2S] 100% Win vs MPS-512) & Engine 3", page: 4 },
+        { label: "p.5 · Fig. 2 (20q DQI .wasm, 156q BF-DCQO & OTOC(2)) & Table 3", page: 5 },
+        { label: "p.6 · Table 4 (NHS DCB0129), Table 5 (Synthesis) & References", page: 6 },
+        { label: "p.7 · References (Part II)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (44 Refs)", page: 8 }
       ]
     }
   };
