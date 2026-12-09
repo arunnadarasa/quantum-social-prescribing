@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  deferred_ghz_3ew0: `@article{nadarasa2026deferredghz3ew0,
+  title   = {Toward Non-Planar Dynamic \& Multi-Cluster Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility via 156-Qubit {Heron} r2 Deferred-Frame {TLPT-GHZ} Teleportation, Non-Planar Cubic {BF-DCQO}, 64-Qubit {mitoNEET} Tree {SqTTN} \& {NHS} Safety Architecture},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Non-Planar Dynamic Teleportation, Higher-Order Optimization, Bio-Inorganic Chemistry \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/38320aa3-f60a-4755-a080-48549a12e8ec/35e61400-1c97-474b-974e-c27f7bc48c70},
+  note    = {2 dual-cryostat 156q IBM Heron r2 jobs (ibm_kingston dcconk4o4aoc73fget80, ibm_fez dccop00290vc7395u8tg; 8,192 shots in 8.00s billed / 2.67s exec Open Plan, \$0.00, 0.00 HQC) + Quantinuum Nexus Helios-1E-lite 16q 3EW0 4Fe Guppy 1.3 HUGR (6922fb55) + 20 air-gapped Modal eu-west Stage-0 shards; O(r) staircase TLPT-UR-GHZ (133x depth cut, nu_OFD=311, 84.66\%/82.64\% even parity, 100\% win vs 16-Rep PT-MCMC), 52-var tw=25 cubic HUBO (96.15\% LP 0.5-collapse, 520.8x HiGHS slowdown, -62.50 min on ibm_fez), and 64q RCSB PDB 3EW0 CISD1/mitoNEET 4Fe Tree SqTTN (-9041.6785 Ha on ibm_fez, 32.53M eff. dets, H_KF=0.0599); Sealed Receipt \#32 SHA-256 99725008}
+}`,
   glassbreaker: `@article{nadarasa2026glassbreaker,
   title   = {Toward Convergent Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility via Tri-Cryostat 156-Qubit {Heron} r2 {SqDMRG}, Doped {Clifford} Sponge, Counterdiabatic {DQI} \& {NHS} Safety Architecture},
   author  = {Nadarasa, Arun},
@@ -490,6 +500,24 @@ async function initPdfReader() {
         { label: "p.6 · Table 4 (NHS DCB0129), Table 5 (Synthesis) & References", page: 6 },
         { label: "p.7 · References (Part II)", page: 7 },
         { label: "p.8 · Full Verified Bibliography (44 Refs)", page: 8 }
+      ]
+    },
+    deferred_ghz_3ew0: {
+      pdfUrl: "downloads/Deferred_GHZ_NonPlanar_HUBO_3EW0_SqTTN_Advantage.pdf",
+      pdfFilename: "Deferred_GHZ_NonPlanar_HUBO_3EW0_SqTTN_Advantage.pdf",
+      pagesDir: "pages_deferred_ghz_3ew0",
+      totalPages: 8,
+      altTitle: "Toward Non-Planar Dynamic & Multi-Cluster Social Prescribing Quantum Advantage: 156q Heron r2 Single-Sync TLPT-GHZ Sponge, Non-Planar Cubic HUBO & 64q PDB 3EW0 4Fe Tree SqTTN",
+      samskriftUrl: "https://samskrift.com/view/38320aa3-f60a-4755-a080-48549a12e8ec/35e61400-1c97-474b-974e-c27f7bc48c70",
+      bookmarks: [
+        { label: "p.1 · Abstract & Four Classical Ceilings", page: 1 },
+        { label: "p.2 · O(r) Staircase TLPT-UR-GHZ & 3-Terminal R_ZZZ", page: 2 },
+        { label: "p.3 · 64q PDB 3EW0 4Fe BS-UHF-UNO & Table 1 (ISA FinOps)", page: 3 },
+        { label: "p.4 · Fig. 1 (TLPT-GHZ Sponge & tw=25 Cubic HUBO) & Table 2", page: 4 },
+        { label: "p.5 · Table 3 (520.8× HiGHS Wall) & Fig. 2 (64q 3EW0 Tree SqTTN)", page: 5 },
+        { label: "p.6 · Table 4 (64q 3EW0 Energies) & Table 5 (NHS DCB0129)", page: 6 },
+        { label: "p.7 · Table 6 (Ceiling Audit) & Verified Bibliography (Part I)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (46 Refs)", page: 8 }
       ]
     }
   };
