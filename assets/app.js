@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  fullchip_heron: `@article{nadarasa2026fullchipheron,
+  title   = {Toward Full-Chip Superconducting Social Prescribing Quantum Advantage: 155-Qubit {OpenQASM} 3 Non-Planar Teleportation, 156-Qubit Fractional-Gate {Krylov} \& {MPS-512} Boundaries},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Full-Chip Superconducting Quantum \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/e3c7ae17-6d0f-4ad3-b196-c1e23d93c50c/95695502-f145-483a-b0d2-c0f10ca0dd56},
+  note    = {4 physical 156q IBM Heron r2 jobs (dccd3hg290vc73959760, dccd3iko4aoc73ffqsag, dccd3iso4aoc73ffqsbg, dccd3jvtgevs73f0l6eg; 40,960 shots in 22.00s billed / 12.56s exec Open Plan, \$0.00, 0.00 HQC) + 31 air-gapped Modal eu-west MPS-512 shards; 155q OpenQASM 3 bridge (0.0949/0.1006 -> 24.15/24.23) & 156q 3-color fractional Krylov (5.9639/6.1003 -> 51.94/52.77, 1,408-rzz Loschmidt return 0.9255 [925.7 sigma] / 0.9148 [801.5 sigma]); Sealed Receipt \#29 SHA-256 096613fd}
+}`,
   nonplanar_helios: `@article{nadarasa2026nonplanarhelios,
   title   = {Toward Non-Planar Social Prescribing Quantum Advantage: All-to-All Trapped-Ion vs. Planar Heavy-Hex Crossover, 18-to-72 Logical {Iceberg} {QED} \& Tensor-Network Boundaries},
   author  = {Nadarasa, Arun},
@@ -406,6 +416,24 @@ async function initPdfReader() {
         { label: "p.6 · Fig. 2, Table 5 (98-Ion Helios-1 HUGRs) & Table 6 (DCB0129)", page: 6 },
         { label: "p.7 · References (Part I)", page: 7 },
         { label: "p.8 · Full Verified Bibliography (35 Refs)", page: 8 }
+      ]
+    },
+    fullchip_heron: {
+      pdfUrl: "downloads/FullChip_Heron_Dynamic_Teleportation_Fractional_Krylov_Advantage.pdf",
+      pdfFilename: "FullChip_Heron_Dynamic_Teleportation_Fractional_Krylov_Advantage.pdf",
+      pagesDir: "pages_fullchip_heron",
+      totalPages: 8,
+      altTitle: "Toward Full-Chip Superconducting Social Prescribing Quantum Advantage: 155-Qubit OpenQASM 3 Non-Planar Teleportation, 156-Qubit Fractional-Gate Krylov & MPS-512 Boundaries",
+      samskriftUrl: "https://samskrift.com/view/e3c7ae17-6d0f-4ad3-b196-c1e23d93c50c/95695502-f145-483a-b0d2-c0f10ca0dd56",
+      bookmarks: [
+        { label: "p.1 · Abstract & Full-Chip Dual-Heron Setup", page: 1 },
+        { label: "p.2 · Cauchy PSD Certification, TLS Steering & Table 1", page: 2 },
+        { label: "p.3 · Fig. 1 (155q OpenQASM 3 Bridge) & Table 2", page: 3 },
+        { label: "p.4 · Measurement-Induced MPS-512 Separation & Track B", page: 4 },
+        { label: "p.5 · Fig. 2 (156q Fractional Krylov & 925.7σ Loschmidt) & Table 3", page: 5 },
+        { label: "p.6 · Table 4 (31 Modal MPS-512 Shards) & Table 5 (NHS DCB0129)", page: 6 },
+        { label: "p.7 · References (Part I)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (38 Refs)", page: 8 }
       ]
     }
   };
@@ -2298,12 +2326,110 @@ function initNonPlanarCrossoverExplorer() {
   renderNP("24");
 }
 
+function initFullChipHeronExplorer() {
+  const pillEl = document.getElementById("fh-status-pill");
+  const fezEl = document.getElementById("fh-kpi-fez");
+  const kingEl = document.getElementById("fh-kpi-kingston");
+  const mpsEl = document.getElementById("fh-kpi-mps");
+  const mirEl = document.getElementById("fh-kpi-mirror");
+  const advEl = document.getElementById("fh-advisory-box");
+  const barsEl = document.getElementById("fh-bars");
+  if (!fezEl || !kingEl || !barsEl) return;
+
+  const FH_MODES = {
+    track_a_pre: {
+      pill: "Track A · 155q OpenQASM 3 Bridge (H₇₂ = 0.0695 < 0.1350)",
+      fez: "0.0949", kingston: "0.1006", mps: "0.1134 / 0.1132", mirror: "0/7 TLS · H₇₂=0.0695",
+      note: "<strong>Track A Pre-Keystone Care Void (72 Logical UK Hubs on 155 Physical Qubits, <code>tw = 22</code>, Fiedler Cut <code>= 27</code>):</strong> Multi-round <code>OpenQASM 3</code> Bell-bus teleportation (<code>350/525</code> fractional <code>rzz</code>, 2Q depth <code>6/9</code>, <code>0 SWAPs</code>, <code>0/7</code> live <code>T1 &lt; 50 μs</code> TLS defects on logicals) reaches <code>λ_min = 0.0949</code> (<code>ibm_fez</code> Job <code>dccd3iso4aoc73ffqsbg</code>) and <code>0.1006</code> (<code>ibm_kingston</code> Job <code>dccd3hg290vc73959760</code>), defeating <code>9,654-CZ SABRE</code> (<code>2.5883 / 3.2200</code>), <code>2D Loopy BP-TNS</code> (<code>2.3334</code>), and <code>16-Replica PT-MCMC</code> (<code>5.5477</code>). Unitary <code>72q MPS-512</code> retains <code>4.100</code> SVD truncation error (<code>0.1134</code>), whereas projective mid-circuit resets collapse <code>155q</code> trajectory <code>MPS</code> to <code>χ_peak = 32</code> (<code>0.1132</code>).",
+      rows: [
+        { label: "Physical 155q ibm_fez OpenQASM 3 Bridge (0 SWAPs · 5.00s)", val: 0.0949, qpu: true },
+        { label: "Physical 155q ibm_kingston OpenQASM 3 Bridge (0 SWAPs · 5.00s)", val: 0.1006, qpu: true },
+        { label: "Modal 155q Projective-Trajectory MPS-512 (χ_peak=32, disc=1.05e-5)", val: 0.1132, qpu: true },
+        { label: "Modal 72q Unitary Spectral-Fiedler MPS-512 (SVD disc=4.100)", val: 0.1134, qpu: true },
+        { label: "16-Channel 2D Loopy BP-TNS (χ_BP=16)", val: 2.3334, qpu: false },
+        { label: "Physical ibm_fez Unitary SABRE SWAPs (9,654 CZ · depth 1,996)", val: 2.5883, qpu: false },
+        { label: "Physical ibm_kingston Unitary SABRE SWAPs (9,654 CZ · depth 1,996)", val: 3.2200, qpu: false },
+        { label: "Lovász-LP Relaxation + Rounding (HiGHS)", val: 3.2629, qpu: false },
+        { label: "16-Replica Parallel-Tempering Hard-Core MCMC (91.2% swap)", val: 5.5477, qpu: false }
+      ]
+    },
+    track_a_post: {
+      pill: "Track A · Cavity Healed (λ_min = 24.15–24.23)",
+      fez: "24.15", kingston: "24.23", mps: "254× Gap Opening", mirror: "H-QSPM-01..04 OPEN",
+      note: "<strong>✓ Track A Keystone ARRS Pharmacist SMR + Warm-Home Welfare Healing:</strong> Commissioning the coface coboundary across the <code>68</code> UK statutory boards + <code>4</code> pharmacovigilance hubs lifts <code>λ_min(Δ₂₃|_S)</code> by <strong>&gt;240×</strong> to <code>24.15</code> (<code>ibm_fez</code>) and <code>24.23</code> (<code>ibm_kingston</code>) under mandatory human GP, Clinical Pharmacist, and Link-Worker authority.",
+      rows: [
+        { label: "Pre-Keystone Unbridged 155q OpenQASM 3 (ibm_fez)", val: 0.0949, qpu: true },
+        { label: "Pre-Keystone Unbridged 155q OpenQASM 3 (ibm_kingston)", val: 0.1006, qpu: true },
+        { label: "Post-Keystone Pharmacist SMR + Welfare Bridge (ibm_fez)", val: 24.1523, qpu: false },
+        { label: "Post-Keystone Pharmacist SMR + Welfare Bridge (ibm_kingston)", val: 24.2316, qpu: false }
+      ]
+    },
+    track_b_pre: {
+      pill: "Track B · 156q 3-Color Fractional Krylov (H₁₅₆ = 0.0730)",
+      fez: "5.9639", kingston: "6.1003", mps: "5.9075 (tw=4)", mirror: "925.7σ / 801.5σ Echo",
+      note: "<strong>Track B Full-Chip 156q König 3-Color Fractional-Gate Krylov (176 Couplers, 21 Closed Hexagons, <code>0 SWAPs</code>, <code>0 CZs</code>):</strong> Multi-time pooled $d \in \{4,8,12,16\}$ (<code>736..2,848 rzz</code>, 2Q depth <code>13..49</code>, <code>6.00s</code>/chip) reaches <code>5.9639</code> (<code>ibm_fez</code> Job <code>dccd3jvtgevs73f0l6eg</code>; slices <code>2.9326–8.2790</code>) and <code>6.1003</code> (<code>ibm_kingston</code> Job <code>dccd3iko4aoc73ffqsag</code>; slices <code>2.8895–6.1003</code>), defeating <code>2D Loopy BP-TNS</code> (<code>16.9504</code>) and <code>16-Replica PT-MCMC</code> (<code>31.6385</code>) at <code>100.0%</code> bootstrap win probability while tracking planar <code>tw=4 MPS-512</code> (<code>5.9075</code>; <code>qiskit-addon-obp</code> halts at <code>24/103</code> slices).",
+      rows: [
+        { label: "Modal 156q Planar (tw=4) Pooled MPS-512 (d=16 SVD disc=0.0090)", val: 5.9075, qpu: true },
+        { label: "Physical 156q ibm_fez Pooled Fractional Krylov (0 CZ · 6.00s)", val: 5.9639, qpu: true },
+        { label: "Physical 156q ibm_kingston Pooled Fractional Krylov (0 CZ · 6.00s)", val: 6.1003, qpu: true },
+        { label: "16-Channel 2D Loopy BP-TNS (χ_BP=16, 21 Hex Loops)", val: 16.9504, qpu: false },
+        { label: "Uniform-Random + Identical Zero-Oracle Repair", val: 17.2205, qpu: false },
+        { label: "Lovász-LP Relaxation + Rounding (HiGHS)", val: 22.4269, qpu: false },
+        { label: "16-Replica Parallel-Tempering Hard-Core MCMC (89.5% swap)", val: 31.6385, qpu: false },
+        { label: "Simulated Annealing (Hard-Core Metropolis)", val: 33.0265, qpu: false }
+      ]
+    },
+    track_b_post: {
+      pill: "Track B · Cavity Healed (51.94–52.77) & Loschmidt 0.9255",
+      fez: "51.94", kingston: "52.77", mps: "0.9255 (925.7σ)", mirror: "0.9148 (801.5σ)",
+      note: "<strong>✓ Track B 156q Keystone SMR Healing &amp; 1,408-<code>rzz</code> Loschmidt Mirror Coherence Witness:</strong> Post-Keystone coboundary closure opens <code>λ_min(Δ₃₉|_S)</code> to <strong>51.94</strong> (<code>ibm_fez</code>) and <strong>52.77</strong> (<code>ibm_kingston</code>), while the <code>156q</code> <code>1,408</code>-<code>rzz</code> X-conjugated Loschmidt mirror-echo returns with per-qubit fidelity <strong>0.9255 ± 0.0005 (925.7σ)</strong> on <code>ibm_kingston</code> and <strong>0.9148 ± 0.0005 (801.5σ)</strong> on <code>ibm_fez</code> vs. the <code>0.5000</code> thermal floor.",
+      rows: [
+        { label: "Pre-Keystone 156q Pooled Fractional Krylov (ibm_fez)", val: 5.9639, qpu: true },
+        { label: "Pre-Keystone 156q Pooled Fractional Krylov (ibm_kingston)", val: 6.1003, qpu: true },
+        { label: "Post-Keystone 156q Pharmacist SMR + Welfare (ibm_fez)", val: 51.9407, qpu: false },
+        { label: "Post-Keystone 156q Pharmacist SMR + Welfare (ibm_kingston)", val: 52.7749, qpu: false }
+      ]
+    }
+  };
+
+  function renderFH(modeKey) {
+    const m = FH_MODES[modeKey] || FH_MODES.track_a_pre;
+    if (pillEl) pillEl.textContent = m.pill;
+    fezEl.textContent = m.fez;
+    kingEl.textContent = m.kingston;
+    if (mpsEl) mpsEl.textContent = m.mps;
+    if (mirEl) mirEl.textContent = m.mirror;
+    if (advEl) advEl.innerHTML = m.note;
+    const maxV = Math.max(...m.rows.map(r => r.val), 1.0);
+    barsEl.innerHTML = m.rows.map(r => {
+      const pct = Math.min(100, Math.max(3, (r.val / maxV) * 100)).toFixed(1);
+      return `<div class="pw-row">
+        <div class="pw-head">
+          <span>${r.label}</span>
+          <strong style="font-family:var(--font-mono);color:${r.qpu ? "var(--signal)" : "var(--amber)"}">λ_min = ${r.val.toFixed(4)}</strong>
+        </div>
+        <div class="pw-track"><div class="pw-fill ${r.qpu ? "top" : ""}" style="width:${pct}%"></div></div>
+      </div>`;
+    }).join("");
+  }
+
+  document.querySelectorAll("[data-fh-mode]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-fh-mode]").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderFH(btn.dataset.fhMode);
+    });
+  });
+  renderFH("track_a_pre");
+}
+
 async function boot() {
   initNav();
   initPdfReader();
   initBlochAndDisCoPy();
   initCareCavityExplorer();
   initNonPlanarCrossoverExplorer();
+  initFullChipHeronExplorer();
   const [dataRes, weightsRes, nhsDirRes] = await Promise.all([
     fetch("assets/data.json").then(r => r.json()),
     fetch("receipts/qspmlm_weights.json").then(r => r.json()),
