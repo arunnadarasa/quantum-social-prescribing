@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  unitary_tier2: `@article{nadarasa2026unitaryfswap,
+  title   = {Toward Unitary Superconducting Social Prescribing Quantum Advantage: Zero-Reset {K{\H{o}}nig} {fSWAP} Non-Planar {Krylov}, Unrefocused 156-Qubit Dynamics \& Ab Initio {CYP2D6}/{[2Fe-2S]} {MPS-512} Boundaries},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Unitary Quantum Chemistry, Topology \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/3753f996-b290-4704-ae1e-6676e62841c3/c2ab6432-e596-48e9-bd39-8fceaa3082ba},
+  note    = {2 unified 10-PUB zero-reset 156q IBM Heron r2 jobs (dcchhhntgevs73f0tuo0, dcchhiko4aoc73fg35ag; 40,960 shots in 16.00s billed / 10.73s exec Open Plan, \$0.00, 0.00 HQC, 0 resets, 0 CZs) + 34 air-gapped Modal eu-west PySCF/DMRG/MPS-512 shards; 72q fSWAP (63,700x SVD discard jump, 0.4291/0.4298 -> 21.55/22.07), 156q unrefocused fSWAP (11.1495 discard, 3.1941/5.1388 vs 5.8336 MPS-512, 572.6 sigma / 488.6 sigma Loschmidt mirror) & RCSB PDB 3P1M [2Fe-2S] 48q CAS(24e,24o) (-5013.0491 Ha on ibm_fez) / 4WNU CYP2D6 12q CAS(6e,6o); Sealed Receipt \#30 SHA-256 c4ac67a0}
+}`,
   fullchip_heron: `@article{nadarasa2026fullchipheron,
   title   = {Toward Full-Chip Superconducting Social Prescribing Quantum Advantage: 155-Qubit {OpenQASM} 3 Non-Planar Teleportation, 156-Qubit Fractional-Gate {Krylov} \& {MPS-512} Boundaries},
   author  = {Nadarasa, Arun},
@@ -434,6 +444,24 @@ async function initPdfReader() {
         { label: "p.6 · Table 4 (31 Modal MPS-512 Shards) & Table 5 (NHS DCB0129)", page: 6 },
         { label: "p.7 · References (Part I)", page: 7 },
         { label: "p.8 · Full Verified Bibliography (38 Refs)", page: 8 }
+      ]
+    },
+    unitary_tier2: {
+      pdfUrl: "downloads/Unitary_fSWAP_AbInitio_CYP2D6_Fe2S2_Heron_Advantage.pdf",
+      pdfFilename: "Unitary_fSWAP_AbInitio_CYP2D6_Fe2S2_Heron_Advantage.pdf",
+      pagesDir: "pages_unitary_tier2",
+      totalPages: 8,
+      altTitle: "Toward Unitary Superconducting Social Prescribing Quantum Advantage: Zero-Reset König fSWAP Non-Planar Krylov, Unrefocused 156-Qubit Dynamics & Ab Initio CYP2D6/[2Fe-2S] MPS-512 Boundaries",
+      samskriftUrl: "https://samskrift.com/view/3753f996-b290-4704-ae1e-6676e62841c3/c2ab6432-e596-48e9-bd39-8fceaa3082ba",
+      bookmarks: [
+        { label: "p.1 · Abstract & Zero-Reset Dual-Heron Setup", page: 1 },
+        { label: "p.2 · Cartan 3-RZZ fSWAP, Cauchy/Slater–Condon & Table 1", page: 2 },
+        { label: "p.3 · Fig. 1 (72q/156q Zero-Reset fSWAP vs MPS-512) & Table 2", page: 3 },
+        { label: "p.4 · Track B (156q Unrefocused Krylov & 572.6σ Mirror) & Table 3", page: 4 },
+        { label: "p.5 · Fig. 2 (RCSB PDB 3P1M [2Fe-2S] & 4WNU CYP2D6) & Table 4", page: 5 },
+        { label: "p.6 · Table 5 (12q CYP2D6 FCI), Table 6 & Table 7 (NHS DCB0129)", page: 6 },
+        { label: "p.7 · References (Part I)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (42 Refs)", page: 8 }
       ]
     }
   };
