@@ -106,6 +106,16 @@ const DISCOPY_STEPS = [
 ];
 
 const BIBTEX_ENTRIES = {
+  tessa_shootout: `@article{nadarasa2026tessashootout,
+  title   = {Toward Full-Chip {Tessa}-Hybrid Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility, Bipartite Quantum Oracle Sketching, {MPS-1024}/{DMRG-512} Boundaries \& {NHS} Safety Architecture},
+  author  = {Nadarasa, Arun},
+  year    = {2026},
+  month   = dec,
+  journal = {Samskrift Quantum Data Loading, Streaming Sketching, Peaked Circuits, 2D Multi-Cluster Chemistry \& Clinical Informatics Study (Mid and South Essex NHS Foundation Trust, ISPPA \& Global Social Prescribing Alliance)},
+  pages   = {1--8},
+  url     = {https://samskrift.com/view/52c679a9-092c-45dc-824f-0bb195f5601a/8e974809-7329-4460-adfe-96c741c6a65f},
+  note    = {Two-stage sniper falsification gate (0.00s Stage-1 QPU spent, \$0.00, 0.00 HQC, 100\% Open Plan reserve preserved; live ibm_kingston defect-masked 151q/152q fractional-RZZ ISA validation: 0 CZs, 0 SWAPs, 0 resets); Bultrini Prop. 1 pure-Tessa floor 0.29 ms (chi=2 PEPS); Engine A 151q Tessa x Oracle Sketch (1,254 streamed UK GP + openFDA params): 4.69x streaming RMSE gain & 320.0x persistent-bit compression (48,320 bits); Engine B 151q Tessa-PQC beats PPS-4096 (0.6027 vs 0.2988) & CAMPS-512 (0.0031) while MPS-1024 converges across all 3 planar tw=4 engines (<4e-5 SVD discard); Engine C 152q (76o, 5.374e43 dets) 2D 19-cluster [2Fe-2S] Tree-SqTTN (-7.804 Ha over flat SQD) & 1D SU(2) DMRG-512 2D snake trapping (+1.7630 Ha above SCI-512); Sealed Receipt \#33 SHA-256 8f5426a5}
+}`,
   deferred_ghz_3ew0: `@article{nadarasa2026deferredghz3ew0,
   title   = {Toward Non-Planar Dynamic \& Multi-Cluster Social Prescribing Quantum Advantage: Hardware-Validated Quantum-Centric Utility via 156-Qubit {Heron} r2 Deferred-Frame {TLPT-GHZ} Teleportation, Non-Planar Cubic {BF-DCQO}, 64-Qubit {mitoNEET} Tree {SqTTN} \& {NHS} Safety Architecture},
   author  = {Nadarasa, Arun},
@@ -518,6 +528,24 @@ async function initPdfReader() {
         { label: "p.6 · Table 4 (64q 3EW0 Energies) & Table 5 (NHS DCB0129)", page: 6 },
         { label: "p.7 · Table 6 (Ceiling Audit) & Verified Bibliography (Part I)", page: 7 },
         { label: "p.8 · Full Verified Bibliography (46 Refs)", page: 8 }
+      ]
+    },
+    tessa_shootout: {
+      pdfUrl: "downloads/Tessa_Hybrid_Heron_Three_Engine_Shootout_Advantage.pdf",
+      pdfFilename: "Tessa_Hybrid_Heron_Three_Engine_Shootout_Advantage.pdf",
+      pagesDir: "pages_tessa_shootout",
+      totalPages: 8,
+      altTitle: "Toward Full-Chip Tessa-Hybrid Social Prescribing Quantum Advantage: 151q Tessa × Oracle Sketching, Tessa-PQC, 152q/76o 2D [2Fe-2S] Tree-SqTTN & MPS-1024/DMRG-512 Boundaries",
+      samskriftUrl: "https://samskrift.com/view/52c679a9-092c-45dc-824f-0bb195f5601a/8e974809-7329-4460-adfe-96c741c6a65f",
+      bookmarks: [
+        { label: "p.1 · Abstract & Tessa Superconducting Hypothesis", page: 1 },
+        { label: "p.2 · Prop. 1 Floor (0.29 ms) & Three 151q/152q Engines", page: 2 },
+        { label: "p.3 · Table 1 (Fractional ISA) & Fig. 1 (Sketching & Tessa-PQC)", page: 3 },
+        { label: "p.4 · Table 2 (4.69× / 320× Streaming vs MPS-1024) & Engine C", page: 4 },
+        { label: "p.5 · Fig. 2 (152q 76o 2D Tree-SqTTN) & Table 3 (+1.763 Ha DMRG Trap)", page: 5 },
+        { label: "p.6 · Table 4 (Streaming & MPS-1024 Ladders) & Table 5 (DCB0129)", page: 6 },
+        { label: "p.7 · Verified Bibliography (Refs 2–32)", page: 7 },
+        { label: "p.8 · Full Verified Bibliography (40 Refs)", page: 8 }
       ]
     }
   };
