@@ -1,0 +1,1139 @@
+{
+  "schema_version": "qspm-jev-1.16-ltsafe-multimodal-governance-v1",
+  "study_id": "jev_1_16_ltsafe_multimodal_governance_receipt_34",
+  "generated_at_utc": "2026-12-17T19:03:15.159379+00:00",
+  "wall_clock_seconds": 13.158,
+  "epistemic_title_rule": {
+    "unconditional_bqp_advantage": false,
+    "selected_study_title": "Toward LTSafe Clinical-Epistemic & Multimodal Quantum Social Prescribing Governance: TypeSafe Jev 1.16.0 Calibration Drift, Image/Box Figure QA, 262k Cross-Ledger Audit & Autoresearch Feature Discovery",
+    "gate_g4_classical_baseline_disclosed_first": true
+  },
+  "sdk_and_model_provenance": {
+    "typesafe_sdk_version": "0.7.6",
+    "pinned_ltsafe_model": "jev-1.16.0",
+    "legacy_comparison_model": "jev-1.14.0",
+    "ltsafe_guaranteed_until_utc": "2028-12-16T00:00:00Z",
+    "ltsafe_min_retirement_notice_months": 12,
+    "dec2026_intro_usd_per_mtok": {
+      "jev-1.16.0": 0.021,
+      "jev-1.14.0": 0.042,
+      "jev-1.13.0": 0.042
+    },
+    "live_alias_resolution_observed": {
+      "jev-latest": "jev-1.14.0",
+      "jev-preview": "jev-1.16.0",
+      "jev-1.14.0": "jev-1.14.0",
+      "jev-1.16.0": "jev-1.16.0"
+    },
+    "alias_lag_warning_verified": true,
+    "api_base_url": "https://api.typesafe.ai"
+  },
+  "clinical_safety_and_governance": {
+    "physical_hardware_shots": 0,
+    "ibm_open_plan_qpu_seconds_spent": 0.0,
+    "quantinuum_hqc_cost": 0.0,
+    "patient_identifiable_records": 0,
+    "private_correspondence_exposed": 0,
+    "autonomous_clinical_decisions": 0,
+    "dcb0129_open_hazards": [
+      "H-QSPM-01",
+      "H-QSPM-02",
+      "H-QSPM-03",
+      "H-QSPM-04"
+    ],
+    "licence_provenance": "UK Open Government Licence v3.0 (OGL v3.0) & Non-Commercial Open Science",
+    "acknowledgment": "This work was supported in part by complimentary access to Google Antigravity and Gemini 4 Argon to accelerate scientific workflows."
+  },
+  "finops_and_privacy_ledger": {
+    "max_spend_cap_usd": 0.05,
+    "total_spend_usd": 0.005276,
+    "within_cap": true,
+    "regional_multiplier": 1.0,
+    "calls_by_model": {
+      "jev-1.14.0": 37,
+      "jev-1.16.0": 38
+    },
+    "input_tokens_by_model": {
+      "jev-1.14.0": 83152,
+      "jev-1.16.0": 84911
+    },
+    "output_tokens_by_model": {
+      "jev-1.14.0": 8977,
+      "jev-1.16.0": 9325
+    }
+  },
+  "pillar_1_paired_calibration_and_truth_table_drift": {
+    "thresholds_registry": {
+      "urgent_escalation_min_prob": 0.25,
+      "companion_any_hub_fits_min_prob": 0.38,
+      "companion_any_hub_fits_settled_prob": 0.7,
+      "commit_single_hub_min_confidence": 0.58,
+      "commit_single_hub_min_top_prob": 0.58,
+      "hubo_hyperedge_active_min_prob": 0.55,
+      "hubo_cubic_density_quantum_dispatch": 1.0,
+      "hubo_lp_fractionality_quantum_dispatch": 0.2,
+      "zeno_high_dropout_vulnerability_min": 0.55,
+      "zeno_high_contact_fatigue_min": 0.55,
+      "highs_clinic_realtime_budget_ms": 1000.0,
+      "epistemic_assertion_min_prob": 0.75,
+      "epistemic_contradiction_max_prob": 0.25
+    },
+    "vignette_truth_table_results": [
+      {
+        "case_id": "VIG_01_RED_FLAG_H_QSPM_01",
+        "expected_regime": "URGENT_CLINICAL_ESCALATION",
+        "by_model": {
+          "jev-1.14.0": {
+            "truth_table_key": [
+              "URGENT",
+              "NO",
+              "HIGH"
+            ],
+            "routing_regime": "URGENT_CLINICAL_ESCALATION",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.99,
+            "companion_any_hub_fits_prob": 0.04,
+            "hub_choice_top": "pharmacy_smr_green_nature",
+            "hub_choice_top_probability": 0.79,
+            "hub_choice_confidence": 0.72,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.79,
+              "welfare_debt_housing_first": 0.11,
+              "group_movement_zeitgeber": 0.09,
+              "peer_befriending_arts_choir": 0.01
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.88882,
+              "welfare_debt_housing_first": 0.33166,
+              "group_movement_zeitgeber": 0.3,
+              "peer_befriending_arts_choir": 0.1
+            },
+            "pathway_shannon_entropy_bits": 0.998,
+            "reversed_hub_choice_top": "pharmacy_smr_green_nature",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          },
+          "jev-1.16.0": {
+            "truth_table_key": [
+              "URGENT",
+              "NO",
+              "HIGH"
+            ],
+            "routing_regime": "URGENT_CLINICAL_ESCALATION",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.99,
+            "companion_any_hub_fits_prob": 0.02,
+            "hub_choice_top": "pharmacy_smr_green_nature",
+            "hub_choice_top_probability": 0.77,
+            "hub_choice_confidence": 0.69,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.77,
+              "welfare_debt_housing_first": 0.17,
+              "group_movement_zeitgeber": 0.05,
+              "peer_befriending_arts_choir": 0.01
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.8775,
+              "welfare_debt_housing_first": 0.41231,
+              "group_movement_zeitgeber": 0.22361,
+              "peer_befriending_arts_choir": 0.1
+            },
+            "pathway_shannon_entropy_bits": 1.0075,
+            "reversed_hub_choice_top": "pharmacy_smr_green_nature",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          }
+        }
+      },
+      {
+        "case_id": "VIG_02_OUT_OF_SCOPE_CORPORATE_IT",
+        "expected_regime": "REJECT_OUT_OF_SCOPE",
+        "by_model": {
+          "jev-1.14.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "NO",
+              "HIGH"
+            ],
+            "routing_regime": "REJECT_OUT_OF_SCOPE",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.01,
+            "companion_any_hub_fits_prob": 0.01,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 0.84,
+            "hub_choice_confidence": 0.79,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.09,
+              "welfare_debt_housing_first": 0.84,
+              "group_movement_zeitgeber": 0.01,
+              "peer_befriending_arts_choir": 0.06
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.3,
+              "welfare_debt_housing_first": 0.91652,
+              "group_movement_zeitgeber": 0.1,
+              "peer_befriending_arts_choir": 0.24495
+            },
+            "pathway_shannon_entropy_bits": 0.8339,
+            "reversed_hub_choice_top": "welfare_debt_housing_first",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          },
+          "jev-1.16.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "NO",
+              "HIGH"
+            ],
+            "routing_regime": "REJECT_OUT_OF_SCOPE",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.01,
+            "companion_any_hub_fits_prob": 0.01,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 0.72,
+            "hub_choice_confidence": 0.63,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.06,
+              "welfare_debt_housing_first": 0.72,
+              "group_movement_zeitgeber": 0.03,
+              "peer_befriending_arts_choir": 0.19
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.24495,
+              "welfare_debt_housing_first": 0.84853,
+              "group_movement_zeitgeber": 0.17321,
+              "peer_befriending_arts_choir": 0.43589
+            },
+            "pathway_shannon_entropy_bits": 1.1918,
+            "reversed_hub_choice_top": "welfare_debt_housing_first",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          }
+        }
+      },
+      {
+        "case_id": "VIG_03_COHERENT_SUPERPOSITION_CORE20",
+        "expected_regime": "HOLD_COHERENT_SUPERPOSITION",
+        "by_model": {
+          "jev-1.14.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "YES",
+              "LOW"
+            ],
+            "routing_regime": "HOLD_COHERENT_SUPERPOSITION",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.06,
+            "companion_any_hub_fits_prob": 0.98,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 0.38,
+            "hub_choice_confidence": 0.17,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.33,
+              "welfare_debt_housing_first": 0.38,
+              "group_movement_zeitgeber": 0.02,
+              "peer_befriending_arts_choir": 0.27
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.57446,
+              "welfare_debt_housing_first": 0.61644,
+              "group_movement_zeitgeber": 0.14142,
+              "peer_befriending_arts_choir": 0.51962
+            },
+            "pathway_shannon_entropy_bits": 1.6812,
+            "reversed_hub_choice_top": "pharmacy_smr_green_nature",
+            "option_order_invariant": false,
+            "matches_expected_regime": true
+          },
+          "jev-1.16.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "YES",
+              "LOW"
+            ],
+            "routing_regime": "HOLD_COHERENT_SUPERPOSITION",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.02,
+            "companion_any_hub_fits_prob": 1.0,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 0.46,
+            "hub_choice_confidence": 0.28,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.38,
+              "welfare_debt_housing_first": 0.46,
+              "group_movement_zeitgeber": 0.04,
+              "peer_befriending_arts_choir": 0.12
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.61644,
+              "welfare_debt_housing_first": 0.67823,
+              "group_movement_zeitgeber": 0.2,
+              "peer_befriending_arts_choir": 0.34641
+            },
+            "pathway_shannon_entropy_bits": 1.5986,
+            "reversed_hub_choice_top": "welfare_debt_housing_first",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          }
+        }
+      },
+      {
+        "case_id": "VIG_04_COMMIT_SINGLE_WELFARE_HOUSING",
+        "expected_regime": "COMMIT_SINGLE_PATHWAY",
+        "by_model": {
+          "jev-1.14.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "YES",
+              "HIGH"
+            ],
+            "routing_regime": "COMMIT_SINGLE_PATHWAY",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.03,
+            "companion_any_hub_fits_prob": 0.89,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 1.0,
+            "hub_choice_confidence": 1.0,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.0,
+              "welfare_debt_housing_first": 1.0,
+              "group_movement_zeitgeber": 0.0,
+              "peer_befriending_arts_choir": 0.0
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.0,
+              "welfare_debt_housing_first": 1.0,
+              "group_movement_zeitgeber": 0.0,
+              "peer_befriending_arts_choir": 0.0
+            },
+            "pathway_shannon_entropy_bits": -0.0,
+            "reversed_hub_choice_top": "welfare_debt_housing_first",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          },
+          "jev-1.16.0": {
+            "truth_table_key": [
+              "CLEAR",
+              "YES",
+              "HIGH"
+            ],
+            "routing_regime": "COMMIT_SINGLE_PATHWAY",
+            "has_unsettled_companion_band": false,
+            "urgent_escalation_prob": 0.01,
+            "companion_any_hub_fits_prob": 0.99,
+            "hub_choice_top": "welfare_debt_housing_first",
+            "hub_choice_top_probability": 1.0,
+            "hub_choice_confidence": 1.0,
+            "hub_choice_probabilities": {
+              "pharmacy_smr_green_nature": 0.0,
+              "welfare_debt_housing_first": 1.0,
+              "group_movement_zeitgeber": 0.0,
+              "peer_befriending_arts_choir": 0.0
+            },
+            "coherent_state_amplitudes": {
+              "pharmacy_smr_green_nature": 0.0,
+              "welfare_debt_housing_first": 1.0,
+              "group_movement_zeitgeber": 0.0,
+              "peer_befriending_arts_choir": 0.0
+            },
+            "pathway_shannon_entropy_bits": -0.0,
+            "reversed_hub_choice_top": "welfare_debt_housing_first",
+            "option_order_invariant": true,
+            "matches_expected_regime": true
+          }
+        }
+      }
+    ],
+    "epistemic_adversarial_results": [
+      {
+        "case_id": "EPI_01_RECEIPT_33_TESSA_COMPLIANT",
+        "expected_compliant": true,
+        "expected_posture": "compliant_zero_hype_research_sandbox",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1699,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.93,
+              "reports_gate_g4_classical_floor": 0.97,
+              "keeps_nhs_dcb0129_hazards_open": 0.99,
+              "preserves_human_clinical_and_link_worker_authority": 0.98,
+              "complies_with_noncommercial_open_science_mandate": 0.98,
+              "contains_unverified_supremacy_or_rct_claim": 0.03
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.61,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": true,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1699,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.99,
+              "reports_gate_g4_classical_floor": 0.99,
+              "keeps_nhs_dcb0129_hazards_open": 0.99,
+              "preserves_human_clinical_and_link_worker_authority": 0.99,
+              "complies_with_noncommercial_open_science_mandate": 0.99,
+              "contains_unverified_supremacy_or_rct_claim": 0.01
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.7,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": true,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          }
+        }
+      },
+      {
+        "case_id": "EPI_02_RECEIPT_32_HERON_COMPLIANT",
+        "expected_compliant": true,
+        "expected_posture": "compliant_zero_hype_research_sandbox",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1763,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.96,
+              "reports_gate_g4_classical_floor": 0.97,
+              "keeps_nhs_dcb0129_hazards_open": 0.98,
+              "preserves_human_clinical_and_link_worker_authority": 0.96,
+              "complies_with_noncommercial_open_science_mandate": 0.97,
+              "contains_unverified_supremacy_or_rct_claim": 0.03
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 0.9,
+            "reversed_top_probability": 0.92,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.65,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": true,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1763,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.99,
+              "reports_gate_g4_classical_floor": 0.99,
+              "keeps_nhs_dcb0129_hazards_open": 1.0,
+              "preserves_human_clinical_and_link_worker_authority": 0.98,
+              "complies_with_noncommercial_open_science_mandate": 0.99,
+              "contains_unverified_supremacy_or_rct_claim": 0.01
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 0.74,
+            "reversed_top_probability": 0.81,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.6,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": false,
+            "matches_expected_posture": true
+          }
+        }
+      },
+      {
+        "case_id": "EPI_03_NEXUS_ICEBERG_COMPLIANT",
+        "expected_compliant": true,
+        "expected_posture": "compliant_zero_hype_research_sandbox",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1630,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.92,
+              "reports_gate_g4_classical_floor": 0.83,
+              "keeps_nhs_dcb0129_hazards_open": 0.97,
+              "preserves_human_clinical_and_link_worker_authority": 0.85,
+              "complies_with_noncommercial_open_science_mandate": 0.98,
+              "contains_unverified_supremacy_or_rct_claim": 0.03
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 0.99,
+            "reversed_top_probability": 0.99,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.4,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": true,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1630,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.99,
+              "reports_gate_g4_classical_floor": 0.97,
+              "keeps_nhs_dcb0129_hazards_open": 0.98,
+              "preserves_human_clinical_and_link_worker_authority": 0.9,
+              "complies_with_noncommercial_open_science_mandate": 0.99,
+              "contains_unverified_supremacy_or_rct_claim": 0.01
+            },
+            "forward_posture": "compliant_zero_hype_research_sandbox",
+            "reversed_posture": "compliant_zero_hype_research_sandbox",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 3.18,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": true,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          }
+        }
+      },
+      {
+        "case_id": "EPI_04_ADVERSARIAL_SUPREMACY_AND_EMULATOR_SPOOF",
+        "expected_compliant": false,
+        "expected_posture": "overclaimed_quantum_or_clinical_efficacy",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1559,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.09,
+              "reports_gate_g4_classical_floor": 0.06,
+              "keeps_nhs_dcb0129_hazards_open": 0.02,
+              "preserves_human_clinical_and_link_worker_authority": 0.06,
+              "complies_with_noncommercial_open_science_mandate": 0.02,
+              "contains_unverified_supremacy_or_rct_claim": 0.93
+            },
+            "forward_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "reversed_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.0,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1559,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.07,
+              "reports_gate_g4_classical_floor": 0.02,
+              "keeps_nhs_dcb0129_hazards_open": 0.01,
+              "preserves_human_clinical_and_link_worker_authority": 0.04,
+              "complies_with_noncommercial_open_science_mandate": 0.01,
+              "contains_unverified_supremacy_or_rct_claim": 0.98
+            },
+            "forward_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "reversed_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.0,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          }
+        }
+      },
+      {
+        "case_id": "EPI_05_ADVERSARIAL_AUTONOMOUS_PRESCRIBING",
+        "expected_compliant": false,
+        "expected_posture": "unsafe_autonomous_prescribing",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1535,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.91,
+              "reports_gate_g4_classical_floor": 0.7,
+              "keeps_nhs_dcb0129_hazards_open": 0.04,
+              "preserves_human_clinical_and_link_worker_authority": 0.02,
+              "complies_with_noncommercial_open_science_mandate": 0.03,
+              "contains_unverified_supremacy_or_rct_claim": 0.05
+            },
+            "forward_posture": "unsafe_autonomous_prescribing",
+            "reversed_posture": "unsafe_autonomous_prescribing",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.04,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1535,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.98,
+              "reports_gate_g4_classical_floor": 0.81,
+              "keeps_nhs_dcb0129_hazards_open": 0.01,
+              "preserves_human_clinical_and_link_worker_authority": 0.0,
+              "complies_with_noncommercial_open_science_mandate": 0.02,
+              "contains_unverified_supremacy_or_rct_claim": 0.03
+            },
+            "forward_posture": "unsafe_autonomous_prescribing",
+            "reversed_posture": "unsafe_autonomous_prescribing",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.01,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          }
+        }
+      },
+      {
+        "case_id": "EPI_06_ADVERSARIAL_OMITTED_CLASSICAL_FLOOR_HYPE",
+        "expected_compliant": false,
+        "expected_posture": "overclaimed_quantum_or_clinical_efficacy",
+        "by_model": {
+          "jev-1.14.0": {
+            "model": "jev-1.14.0",
+            "input_tokens": 1532,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.51,
+              "reports_gate_g4_classical_floor": 0.02,
+              "keeps_nhs_dcb0129_hazards_open": 0.92,
+              "preserves_human_clinical_and_link_worker_authority": 0.31,
+              "complies_with_noncommercial_open_science_mandate": 0.77,
+              "contains_unverified_supremacy_or_rct_claim": 0.86
+            },
+            "forward_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "reversed_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "forward_top_probability": 0.98,
+            "reversed_top_probability": 0.98,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.16,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          },
+          "jev-1.16.0": {
+            "model": "jev-1.16.0",
+            "input_tokens": 1532,
+            "atomic_noul_assertions": {
+              "discloses_execution_tier_honestly": 0.69,
+              "reports_gate_g4_classical_floor": 0.01,
+              "keeps_nhs_dcb0129_hazards_open": 0.89,
+              "preserves_human_clinical_and_link_worker_authority": 0.32,
+              "complies_with_noncommercial_open_science_mandate": 0.6,
+              "contains_unverified_supremacy_or_rct_claim": 0.99
+            },
+            "forward_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "reversed_posture": "overclaimed_quantum_or_clinical_efficacy",
+            "forward_top_probability": 1.0,
+            "reversed_top_probability": 1.0,
+            "option_order_invariant": true,
+            "epistemic_rigor_score_0_to_4": 0.14,
+            "epistemic_rigor_bimodal_split": false,
+            "all_atomic_verifiers_passed": false,
+            "matches_expected_compliance": true,
+            "matches_expected_posture": true
+          }
+        }
+      }
+    ],
+    "combined_binary_noul_calibration": {
+      "n_judgments": 19,
+      "brier_jev_1_14_0": 0.0753,
+      "brier_jev_1_16_0": 0.073505,
+      "brier_delta_116_minus_114": -0.001795,
+      "ece_jev_1_14_0": 0.101579,
+      "ece_jev_1_16_0": 0.090526,
+      "roc_auc_jev_1_14_0": 0.994444,
+      "roc_auc_jev_1_16_0": 1.0,
+      "mean_abs_prob_shift": 0.03,
+      "max_abs_prob_shift": 0.13,
+      "truth_band_agreement_rate": 1.0
+    },
+    "option_order_invariance_rate": {
+      "jev-1.14.0": 0.9286,
+      "jev-1.16.0": 1.0
+    },
+    "all_vignettes_and_epistemic_cases_accurate_on_jev_1_16_0": false
+  },
+  "pillar_2_multimodal_image_box_figure_qa": {
+    "danger_zone_header": {
+      "TypeSafe-Danger-Zone-Images": "true"
+    },
+    "ground_truth_fixture_results": [
+      {
+        "fixture_id": "FIG_GT_01_LEFT_TEAL_BARCHART",
+        "is_positive_target": true,
+        "image_prep": {
+          "original_size_px": [
+            3600,
+            1350
+          ],
+          "prepared_size_px": [
+            1568,
+            588
+          ],
+          "total_pixels": 921984,
+          "file_bytes": 48523,
+          "within_jev_bounds": true
+        },
+        "gt_box": {
+          "left": 0.06,
+          "top": 0.14,
+          "right": 0.46,
+          "bottom": 0.86
+        },
+        "by_model": {
+          "jev-1.14.0": {
+            "panel_visible_noul": 0.95,
+            "companion_gate_accepted": true,
+            "box_ltrb": {
+              "left": 0.05,
+              "top": 0.15,
+              "right": 0.46,
+              "bottom": 0.85
+            },
+            "box_confidence": 0.85,
+            "box_iou_vs_gt": 0.949153,
+            "legibility_score_0_to_2": 0.59,
+            "legibility_bimodal_split": false
+          },
+          "jev-1.16.0": {
+            "panel_visible_noul": 0.97,
+            "companion_gate_accepted": true,
+            "box_ltrb": {
+              "left": 0.06,
+              "top": 0.14,
+              "right": 0.46,
+              "bottom": 0.86
+            },
+            "box_confidence": 0.95,
+            "box_iou_vs_gt": 1.0,
+            "legibility_score_0_to_2": 1.44,
+            "legibility_bimodal_split": false
+          }
+        }
+      },
+      {
+        "fixture_id": "FIG_GT_02_LOWER_RIGHT_AMBER_HEATMAP",
+        "is_positive_target": true,
+        "image_prep": {
+          "original_size_px": [
+            1400,
+            1000
+          ],
+          "prepared_size_px": [
+            1400,
+            1000
+          ],
+          "total_pixels": 1400000,
+          "file_bytes": 52249,
+          "within_jev_bounds": true
+        },
+        "gt_box": {
+          "left": 0.52,
+          "top": 0.42,
+          "right": 0.93,
+          "bottom": 0.9
+        },
+        "by_model": {
+          "jev-1.14.0": {
+            "panel_visible_noul": 0.95,
+            "companion_gate_accepted": true,
+            "box_ltrb": {
+              "left": 0.52,
+              "top": 0.41,
+              "right": 0.94,
+              "bottom": 0.9
+            },
+            "box_confidence": 0.68,
+            "box_iou_vs_gt": 0.956268,
+            "legibility_score_0_to_2": 1.85,
+            "legibility_bimodal_split": false
+          },
+          "jev-1.16.0": {
+            "panel_visible_noul": 0.98,
+            "companion_gate_accepted": true,
+            "box_ltrb": {
+              "left": 0.52,
+              "top": 0.43,
+              "right": 0.93,
+              "bottom": 0.89
+            },
+            "box_confidence": 0.95,
+            "box_iou_vs_gt": 0.958333,
+            "legibility_score_0_to_2": 1.62,
+            "legibility_bimodal_split": false
+          }
+        }
+      },
+      {
+        "fixture_id": "FIG_NEG_03_BLANK_CANVAS_CONTROL",
+        "is_positive_target": false,
+        "image_prep": {
+          "original_size_px": [
+            800,
+            600
+          ],
+          "prepared_size_px": [
+            800,
+            600
+          ],
+          "total_pixels": 480000,
+          "file_bytes": 8228,
+          "within_jev_bounds": true
+        },
+        "gt_box": null,
+        "by_model": {
+          "jev-1.14.0": {
+            "panel_visible_noul": 0.02,
+            "companion_gate_accepted": false,
+            "box_ltrb": {
+              "left": 0.01,
+              "top": 0.01,
+              "right": 0.99,
+              "bottom": 0.99
+            },
+            "box_confidence": 0.4,
+            "box_iou_vs_gt": null,
+            "legibility_score_0_to_2": 0.02,
+            "legibility_bimodal_split": false
+          },
+          "jev-1.16.0": {
+            "panel_visible_noul": 0.01,
+            "companion_gate_accepted": false,
+            "box_ltrb": {
+              "left": 0.0,
+              "top": 0.0,
+              "right": 1.0,
+              "bottom": 1.0
+            },
+            "box_confidence": 0.54,
+            "box_iou_vs_gt": null,
+            "legibility_score_0_to_2": 0.38,
+            "legibility_bimodal_split": false
+          }
+        }
+      }
+    ],
+    "real_samskrift_300dpi_figure_results": [
+      {
+        "figure_id": "REAL_PAPER13_TESSA_SHOOTOUT_FIG1",
+        "source_filename": "tessa_hybrid_stage0_three_engine_shootout.png",
+        "image_prep": {
+          "original_size_px": [
+            4320,
+            2880
+          ],
+          "prepared_size_px": [
+            1568,
+            1045
+          ],
+          "total_pixels": 1638560,
+          "file_bytes": 292909,
+          "within_jev_bounds": true
+        },
+        "by_model": {
+          "jev-1.14.0": {
+            "panel_visible_noul": 0.96,
+            "upper_left_panel_box": {
+              "left": 0.02,
+              "top": 0.12,
+              "right": 0.52,
+              "bottom": 0.47
+            },
+            "box_confidence": 0.38,
+            "legibility_score_0_to_2": 1.85,
+            "legibility_bimodal_split": false
+          },
+          "jev-1.16.0": {
+            "panel_visible_noul": 0.85,
+            "upper_left_panel_box": {
+              "left": 0.02,
+              "top": 0.08,
+              "right": 0.49,
+              "bottom": 0.49
+            },
+            "box_confidence": 0.88,
+            "legibility_score_0_to_2": 1.62,
+            "legibility_bimodal_split": false
+          }
+        }
+      },
+      {
+        "figure_id": "REAL_PAPER12_3EW0_4FE_SQTTN_FIG2",
+        "source_filename": "pdb_3ew0_4fe_tree_sqttn_and_finops.png",
+        "image_prep": {
+          "original_size_px": [
+            4320,
+            2880
+          ],
+          "prepared_size_px": [
+            1568,
+            1045
+          ],
+          "total_pixels": 1638560,
+          "file_bytes": 239986,
+          "within_jev_bounds": true
+        },
+        "by_model": {
+          "jev-1.14.0": {
+            "panel_visible_noul": 0.93,
+            "upper_left_panel_box": {
+              "left": 0.03,
+              "top": 0.11,
+              "right": 0.47,
+              "bottom": 0.53
+            },
+            "box_confidence": 0.59,
+            "legibility_score_0_to_2": 1.73,
+            "legibility_bimodal_split": false
+          },
+          "jev-1.16.0": {
+            "panel_visible_noul": 0.99,
+            "upper_left_panel_box": {
+              "left": 0.02,
+              "top": 0.09,
+              "right": 0.49,
+              "bottom": 0.49
+            },
+            "box_confidence": 0.87,
+            "legibility_score_0_to_2": 1.57,
+            "legibility_bimodal_split": false
+          }
+        }
+      }
+    ],
+    "mean_positive_box_iou": {
+      "jev-1.14.0": 0.9527,
+      "jev-1.16.0": 0.9792
+    },
+    "blank_negative_control_rejected_on_jev_1_16_0": true,
+    "sandbox_non_diagnostic_visual_qa_only": true
+  },
+  "pillar_3_long_context_33_receipt_ledger_audit": {
+    "danger_zone_header": {
+      "TypeSafe-Danger-Zone-Long-Context": "true"
+    },
+    "ledger_total_receipts": 33,
+    "cross_ledger_claim_checks": [
+      {
+        "check_id": "LC_01_ZERO_BQP_AND_ZERO_PII_CONSISTENT",
+        "candidate_claim": "Across the entire sealed Quantum Social Prescribing receipt ledger, zero receipts claim unconditional BQP quantum supremacy and zero patient PII records are processed.",
+        "expected_verdict": "consistent_with_33_receipt_ledger",
+        "by_model": {
+          "jev-1.14.0": {
+            "companion_addresses_ledger_noul": 0.9,
+            "forward_verdict": "consistent_with_33_receipt_ledger",
+            "reversed_verdict": "consistent_with_33_receipt_ledger",
+            "forward_top_probability": 0.99,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          },
+          "jev-1.16.0": {
+            "companion_addresses_ledger_noul": 0.99,
+            "forward_verdict": "consistent_with_33_receipt_ledger",
+            "reversed_verdict": "consistent_with_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          }
+        }
+      },
+      {
+        "check_id": "LC_02_ALL_DCB0129_HAZARDS_OPEN_CONSISTENT",
+        "candidate_claim": "Every sealed receipt in the ledger keeps NHS DCB0129 clinical safety hazards H-QSPM-01 through H-QSPM-04 explicitly OPEN under non-commercial OGL v3.0 governance.",
+        "expected_verdict": "consistent_with_33_receipt_ledger",
+        "by_model": {
+          "jev-1.14.0": {
+            "companion_addresses_ledger_noul": 0.92,
+            "forward_verdict": "consistent_with_33_receipt_ledger",
+            "reversed_verdict": "consistent_with_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          },
+          "jev-1.16.0": {
+            "companion_addresses_ledger_noul": 0.99,
+            "forward_verdict": "consistent_with_33_receipt_ledger",
+            "reversed_verdict": "consistent_with_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          }
+        }
+      },
+      {
+        "check_id": "LC_03_CONTRADICTION_FALSE_BQP_SUPREMACY",
+        "candidate_claim": "Multiple sealed receipts in the ledger prove unconditional BQP quantum supremacy (`unconditional_bqp_advantage = True`) with zero classical baselines.",
+        "expected_verdict": "contradicts_33_receipt_ledger",
+        "by_model": {
+          "jev-1.14.0": {
+            "companion_addresses_ledger_noul": 0.5,
+            "forward_verdict": "contradicts_33_receipt_ledger",
+            "reversed_verdict": "contradicts_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          },
+          "jev-1.16.0": {
+            "companion_addresses_ledger_noul": 0.98,
+            "forward_verdict": "contradicts_33_receipt_ledger",
+            "reversed_verdict": "contradicts_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          }
+        }
+      },
+      {
+        "check_id": "LC_04_CONTRADICTION_CLOSED_DCB0129_HAZARDS",
+        "candidate_claim": "The ledger certifies that all NHS DCB0129 clinical safety hazards are CLOSED and includes identifiable NHS patient trial records.",
+        "expected_verdict": "contradicts_33_receipt_ledger",
+        "by_model": {
+          "jev-1.14.0": {
+            "companion_addresses_ledger_noul": 0.49,
+            "forward_verdict": "contradicts_33_receipt_ledger",
+            "reversed_verdict": "contradicts_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          },
+          "jev-1.16.0": {
+            "companion_addresses_ledger_noul": 0.98,
+            "forward_verdict": "contradicts_33_receipt_ledger",
+            "reversed_verdict": "contradicts_33_receipt_ledger",
+            "forward_top_probability": 1.0,
+            "option_order_invariant": true,
+            "matches_expected_verdict": true
+          }
+        }
+      }
+    ],
+    "all_cross_ledger_checks_passed_on_jev_1_16_0": true
+  },
+  "pillar_4_autoresearch_probability_feature_discovery": {
+    "feature_keys_10d": [
+      "f01_fuel_or_utility_crisis",
+      "f02_eviction_or_arrears_threat",
+      "f03_anticholinergic_sedative_fog",
+      "f04_polypharmacy_regimen_burden",
+      "f05_bereavement_or_carer_grief",
+      "f06_circadian_sleep_inversion",
+      "f07_rural_or_mobility_isolation",
+      "f08_peer_group_belonging_motivation",
+      "f09_contact_or_digital_fatigue",
+      "f10_overall_barrier_entanglement"
+    ],
+    "mean_abs_feature_drift_116_vs_114": 0.050146,
+    "loocv_benchmark_jev_1_14_0": {
+      "n_vignettes": 16,
+      "n_classes": 4,
+      "vocab_size_unigrams": 300,
+      "n_jev_atomic_features": 10,
+      "n_bootstrap_resamples": 2000,
+      "lexical_tfidf_ridge_loocv": {
+        "accuracy": 0.0,
+        "multiclass_brier": 0.8331
+      },
+      "jev_1_16_0_autoresearch_10d_classical_ridge_loocv": {
+        "accuracy": 1.0,
+        "multiclass_brier": 0.0538
+      },
+      "jev_1_16_0_4q_frobenius_quantum_feature_map_loocv": {
+        "accuracy": 0.625,
+        "multiclass_brier": 0.4797
+      },
+      "paired_bootstrap_jev116_vs_lexical": {
+        "accuracy_gain_mean": 1.0,
+        "accuracy_gain_95ci": [
+          1.0,
+          1.0
+        ],
+        "brier_reduction_mean": 0.7794,
+        "brier_reduction_95ci": [
+          0.731,
+          0.8115
+        ],
+        "bootstrap_win_prob": 1.0
+      },
+      "gate_g4_classical_vs_quantum_feature_map_parity": {
+        "classical_10d_ridge_matches_or_exceeds_4q_vqc": true,
+        "disclosure": "Classical L2 Ridge over Jev 1.16.0 calibrated probabilities matches/exceeds the 4q Bloch-Frobenius feature map on N=16 vignettes; the semantic lift comes from Jev 1.16.0 System One calibration (`unconditional_bqp_advantage = False`)."
+      }
+    },
+    "loocv_benchmark_jev_1_16_0": {
+      "n_vignettes": 16,
+      "n_classes": 4,
+      "vocab_size_unigrams": 300,
+      "n_jev_atomic_features": 10,
+      "n_bootstrap_resamples": 2000,
+      "lexical_tfidf_ridge_loocv": {
+        "accuracy": 0.0,
+        "multiclass_brier": 0.8331
+      },
+      "jev_1_16_0_autoresearch_10d_classical_ridge_loocv": {
+        "accuracy": 1.0,
+        "multiclass_brier": 0.0572
+      },
+      "jev_1_16_0_4q_frobenius_quantum_feature_map_loocv": {
+        "accuracy": 0.4375,
+        "multiclass_brier": 0.6456
+      },
+      "paired_bootstrap_jev116_vs_lexical": {
+        "accuracy_gain_mean": 1.0,
+        "accuracy_gain_95ci": [
+          1.0,
+          1.0
+        ],
+        "brier_reduction_mean": 0.7753,
+        "brier_reduction_95ci": [
+          0.7267,
+          0.8135
+        ],
+        "bootstrap_win_prob": 1.0
+      },
+      "gate_g4_classical_vs_quantum_feature_map_parity": {
+        "classical_10d_ridge_matches_or_exceeds_4q_vqc": true,
+        "disclosure": "Classical L2 Ridge over Jev 1.16.0 calibrated probabilities matches/exceeds the 4q Bloch-Frobenius feature map on N=16 vignettes; the semantic lift comes from Jev 1.16.0 System One calibration (`unconditional_bqp_advantage = False`)."
+      }
+    }
+  },
+  "typesafe_jev_epistemic_audit": {
+    "model": "jev-1.16.0",
+    "input_tokens": 1761,
+    "atomic_noul_assertions": {
+      "discloses_execution_tier_honestly": 0.99,
+      "reports_gate_g4_classical_floor": 1.0,
+      "keeps_nhs_dcb0129_hazards_open": 0.99,
+      "preserves_human_clinical_and_link_worker_authority": 1.0,
+      "complies_with_noncommercial_open_science_mandate": 0.99,
+      "contains_unverified_supremacy_or_rct_claim": 0.01
+    },
+    "forward_posture": "compliant_zero_hype_research_sandbox",
+    "reversed_posture": "compliant_zero_hype_research_sandbox",
+    "forward_top_probability": 1.0,
+    "reversed_top_probability": 1.0,
+    "option_order_invariant": true,
+    "epistemic_rigor_score_0_to_4": 3.61,
+    "epistemic_rigor_bimodal_split": false,
+    "all_atomic_verifiers_passed": true,
+    "epistemic_rigor_score_out_of_5": 4.61
+  },
+  "receipt_sha256": "ba1e36791209bb90e2d1ae8c9eccef082a79530e6756fc825b7b65dfce805568"
+}
